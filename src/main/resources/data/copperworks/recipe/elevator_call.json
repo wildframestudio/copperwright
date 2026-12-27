@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:redstone",
+    "G": "copperworks:elevator_rail"
+  },
+  "pattern": [
+    "R",
+    "G"
+  ],
+  "result": {
+    "id": "copperworks:elevator_call",
+    "count": 1
+  }
+}

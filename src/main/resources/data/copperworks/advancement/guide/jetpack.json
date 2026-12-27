@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/mech",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:jetpack"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.jetpack.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.jetpack.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

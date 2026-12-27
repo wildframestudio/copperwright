@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "copperworks:copper_plate",
+  "result": {
+    "id": "copperworks:ceiling_hook",
+    "count": 2
+  }
+}

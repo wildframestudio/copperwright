@@ -1,0 +1,771 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "lamp_cage": "copperworks:block/deco/lamp_cage",
+    "iron_trim": "copperworks:block/deco/iron_trim",
+    "lamp_shade": "copperworks:block/deco/lamp_shade",
+    "glass": "copperworks:block/deco/lamp_glass",
+    "particle": "copperworks:block/deco/lamp_cage"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        3,
+        5
+      ],
+      "to": [
+        5.5,
+        9,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10.5,
+            7,
+            11.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            7,
+            5.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "east": {
+          "uv": [
+            10,
+            7,
+            11,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            5,
+            7,
+            6,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            10,
+            5.5,
+            11
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        3,
+        5
+      ],
+      "to": [
+        11.5,
+        9,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            7,
+            5.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            10.5,
+            7,
+            11.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "east": {
+          "uv": [
+            10,
+            7,
+            11,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            5,
+            7,
+            6,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            10,
+            11.5,
+            11
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        3,
+        11
+      ],
+      "to": [
+        5.5,
+        9,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10.5,
+            7,
+            11.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            7,
+            5.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "east": {
+          "uv": [
+            4,
+            7,
+            5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            11,
+            7,
+            12,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            4,
+            5.5,
+            5
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        3,
+        11
+      ],
+      "to": [
+        11.5,
+        9,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            7,
+            5.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            10.5,
+            7,
+            11.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "east": {
+          "uv": [
+            4,
+            7,
+            5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            11,
+            7,
+            12,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            4,
+            11.5,
+            5
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        3,
+        5
+      ],
+      "to": [
+        10.5,
+        4,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            12,
+            10.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            12,
+            10.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            5,
+            10.5,
+            6
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            10,
+            10.5,
+            11
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        3,
+        11
+      ],
+      "to": [
+        10.5,
+        4,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            12,
+            10.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            12,
+            10.5,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            11,
+            10.5,
+            12
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            4,
+            10.5,
+            5
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        3,
+        6
+      ],
+      "to": [
+        5.5,
+        4,
+        11
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5,
+            12,
+            10,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            6,
+            12,
+            11,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            6,
+            5.5,
+            11
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            5,
+            5.5,
+            10
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        3,
+        6
+      ],
+      "to": [
+        11.5,
+        4,
+        11
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5,
+            12,
+            10,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "west": {
+          "uv": [
+            6,
+            12,
+            11,
+            13
+          ],
+          "texture": "#lamp_cage"
+        },
+        "up": {
+          "uv": [
+            10.5,
+            6,
+            11.5,
+            11
+          ],
+          "texture": "#lamp_cage"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            5,
+            11.5,
+            10
+          ],
+          "texture": "#lamp_cage"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2.5,
+        7.5
+      ],
+      "to": [
+        9,
+        3.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            12.5,
+            9,
+            13.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "south": {
+          "uv": [
+            7,
+            12.5,
+            9,
+            13.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            12.5,
+            8.5,
+            13.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            12.5,
+            9.5,
+            13.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            7,
+            7.5,
+            9,
+            9.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            7,
+            6.5,
+            9,
+            8.5
+          ],
+          "texture": "#iron_trim"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        4,
+        6.5
+      ],
+      "to": [
+        10,
+        9,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            7,
+            10,
+            12
+          ],
+          "texture": "#glass"
+        },
+        "south": {
+          "uv": [
+            6,
+            7,
+            10,
+            12
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            7,
+            9.5,
+            12
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            7,
+            10.5,
+            12
+          ],
+          "texture": "#glass"
+        },
+        "down": {
+          "uv": [
+            6,
+            5.5,
+            10,
+            9.5
+          ],
+          "texture": "#glass"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        9,
+        4.5
+      ],
+      "to": [
+        12,
+        11,
+        12.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            5,
+            12,
+            7
+          ],
+          "texture": "#lamp_shade"
+        },
+        "south": {
+          "uv": [
+            4,
+            5,
+            12,
+            7
+          ],
+          "texture": "#lamp_shade"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            5,
+            11.5,
+            7
+          ],
+          "texture": "#lamp_shade"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            5,
+            12.5,
+            7
+          ],
+          "texture": "#lamp_shade"
+        },
+        "up": {
+          "uv": [
+            4,
+            4.5,
+            12,
+            12.5
+          ],
+          "texture": "#lamp_shade"
+        },
+        "down": {
+          "uv": [
+            4,
+            3.5,
+            12,
+            11.5
+          ],
+          "texture": "#lamp_shade"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        5,
+        15
+      ],
+      "to": [
+        10,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            3,
+            10,
+            11
+          ],
+          "texture": "#iron_trim"
+        },
+        "east": {
+          "uv": [
+            0,
+            3,
+            1,
+            11
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            15,
+            3,
+            16,
+            11
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            6,
+            15,
+            10,
+            16
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            10,
+            1
+          ],
+          "texture": "#iron_trim"
+        },
+        "south": {
+          "uv": [
+            6,
+            3,
+            10,
+            11
+          ],
+          "texture": "#iron_trim"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        11.5,
+        9
+      ],
+      "to": [
+        8.5,
+        12.5,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            3.5,
+            8.5,
+            4.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "east": {
+          "uv": [
+            1,
+            3.5,
+            7,
+            4.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            9,
+            3.5,
+            15,
+            4.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            15
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            7
+          ],
+          "texture": "#iron_trim"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

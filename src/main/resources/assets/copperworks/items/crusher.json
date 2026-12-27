@@ -1,0 +1,19 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/crusher"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/rotor_roller_a"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/rotor_roller_b"
+   }
+  ]
+ }
+}

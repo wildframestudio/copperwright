@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/steam_engine",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:redstone_engine"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.redstone_engine.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.redstone_engine.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

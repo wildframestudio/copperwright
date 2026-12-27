@@ -1,0 +1,29 @@
+{
+ "category": "energia",
+ "icon": "copperworks:copper_crank",
+ "order": 4,
+ "items": [
+  "copper_crank"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_crank"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.manivela.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_crank",
+   "title": "manual.copperworks.entry.manivela.2"
+  }
+ ],
+ "related": [
+  "eje",
+  "rueda"
+ ]
+}

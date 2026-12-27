@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "copperworks:blueprint_table",
+          "properties": {
+            "part": "center"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "copperworks:blueprint_table"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "copperworks:blocks/blueprint_table"
+}

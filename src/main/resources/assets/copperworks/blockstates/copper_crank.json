@@ -1,0 +1,108 @@
+{
+ "variants": {
+  "facing=up,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base"
+  },
+  "facing=down,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base",
+   "x": 180
+  },
+  "facing=north,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base",
+   "x": 90
+  },
+  "facing=east,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,oxidation=0": {
+   "model": "copperworks:block/copper_crank_base",
+   "x": 90,
+   "y": 270
+  },
+  "facing=up,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1"
+  },
+  "facing=down,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1",
+   "x": 180
+  },
+  "facing=north,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1",
+   "x": 90
+  },
+  "facing=east,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,oxidation=1": {
+   "model": "copperworks:block/copper_crank_base_ox1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=up,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2"
+  },
+  "facing=down,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2",
+   "x": 180
+  },
+  "facing=north,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2",
+   "x": 90
+  },
+  "facing=east,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,oxidation=2": {
+   "model": "copperworks:block/copper_crank_base_ox2",
+   "x": 90,
+   "y": 270
+  },
+  "facing=up,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3"
+  },
+  "facing=down,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3",
+   "x": 180
+  },
+  "facing=north,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3",
+   "x": 90
+  },
+  "facing=east,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,oxidation=3": {
+   "model": "copperworks:block/copper_crank_base_ox3",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

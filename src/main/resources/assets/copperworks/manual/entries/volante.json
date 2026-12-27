@@ -1,0 +1,33 @@
+{
+ "category": "energia",
+ "icon": "copperworks:flywheel",
+ "order": 11,
+ "items": [
+  "flywheel"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "flywheel"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.volante.1"
+  },
+  {
+   "type": "data",
+   "item": "flywheel",
+   "title": "manual.copperworks.entry.volante.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "flywheel",
+   "title": "manual.copperworks.entry.volante.3"
+  }
+ ],
+ "related": [
+  "giro"
+ ]
+}

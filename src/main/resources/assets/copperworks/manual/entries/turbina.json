@@ -1,0 +1,34 @@
+{
+ "category": "energia",
+ "icon": "copperworks:air_turbine",
+ "order": 9,
+ "items": [
+  "air_turbine"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "air_turbine"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.turbina.1"
+  },
+  {
+   "type": "data",
+   "item": "air_turbine",
+   "title": "manual.copperworks.entry.turbina.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "air_turbine",
+   "title": "manual.copperworks.entry.turbina.3"
+  }
+ ],
+ "related": [
+  "aire",
+  "compresor"
+ ]
+}

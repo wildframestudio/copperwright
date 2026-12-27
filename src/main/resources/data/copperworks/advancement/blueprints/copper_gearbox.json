@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/copper_shaft",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_gearbox"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_gearbox"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_gearbox"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.copper_gearbox.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.copper_gearbox.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

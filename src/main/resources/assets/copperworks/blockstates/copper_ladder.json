@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "copperworks:block/deco/copper_ladder"
+    },
+    "facing=east": {
+      "model": "copperworks:block/deco/copper_ladder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "copperworks:block/deco/copper_ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "copperworks:block/deco/copper_ladder",
+      "y": 270
+    }
+  }
+}

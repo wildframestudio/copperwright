@@ -1,0 +1,62 @@
+{
+ "category": "jefes",
+ "icon": "copperworks:knight_portal",
+ "order": 50,
+ "items": [
+  "knight_portal",
+  "ruins_compass"
+ ],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ruinas.1"
+  },
+  {
+   "type": "spotlight",
+   "item": "knight_portal"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ruinas.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "ruins_compass"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ruinas.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.ruinas.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/broken_sword",
+     "text": "manual.copperworks.entry.ruinas.5"
+    },
+    {
+     "advancement": "copperworks:guide/challenge",
+     "text": "manual.copperworks.entry.ruinas.6"
+    },
+    {
+     "advancement": "copperworks:guide/knight",
+     "text": "manual.copperworks.entry.ruinas.7"
+    },
+    {
+     "advancement": "copperworks:guide/essence",
+     "text": "manual.copperworks.entry.ruinas.8"
+    },
+    {
+     "advancement": "copperworks:guide/knight_armor",
+     "text": "manual.copperworks.entry.ruinas.9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ritual"
+ ]
+}

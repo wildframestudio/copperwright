@@ -1,0 +1,94 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_core"
+      },
+      "when": {
+        "joint": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_mid"
+      },
+      "when": {
+        "joint": "false",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_mid",
+        "y": 90
+      },
+      "when": {
+        "joint": "false",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_mid",
+        "x": 90
+      },
+      "when": {
+        "joint": "false",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm",
+        "y": 90
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm",
+        "y": 180
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm",
+        "y": 270
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm",
+        "x": 270
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/deco_pipe_arm",
+        "x": 90
+      },
+      "when": {
+        "down": "true"
+      }
+    }
+  ]
+}

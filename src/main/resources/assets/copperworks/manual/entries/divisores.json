@@ -1,0 +1,44 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:belt_splitter",
+ "order": 24,
+ "items": [
+  "belt_splitter",
+  "belt_merger",
+  "smart_splitter",
+  "belt_filter"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "belt_splitter",
+    "belt_merger",
+    "smart_splitter",
+    "belt_filter"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.divisores.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "splitter",
+   "title": "manual.copperworks.entry.divisores.2"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.divisores.3",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/smart_splitter",
+     "text": "manual.copperworks.entry.divisores.4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "cinta"
+ ]
+}

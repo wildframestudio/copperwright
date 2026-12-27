@@ -1,0 +1,146 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "rail_copper": "copperworks:block/deco/rail_copper",
+    "particle": "copperworks:block/deco/rail_copper"
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        13,
+        0
+      ],
+      "to": [
+        8.5,
+        15,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            3
+          ],
+          "texture": "#rail_copper"
+        },
+        "east": {
+          "uv": [
+            9,
+            1,
+            16,
+            3
+          ],
+          "texture": "#rail_copper"
+        },
+        "west": {
+          "uv": [
+            0,
+            1,
+            7,
+            3
+          ],
+          "texture": "#rail_copper"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            7
+          ],
+          "texture": "#rail_copper"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            16
+          ],
+          "texture": "#rail_copper"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            3
+          ],
+          "texture": "#rail_copper"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        7,
+        0
+      ],
+      "to": [
+        8.5,
+        8.5,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            9
+          ],
+          "texture": "#rail_copper"
+        },
+        "east": {
+          "uv": [
+            9,
+            7.5,
+            16,
+            9
+          ],
+          "texture": "#rail_copper"
+        },
+        "west": {
+          "uv": [
+            0,
+            7.5,
+            7,
+            9
+          ],
+          "texture": "#rail_copper"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            7
+          ],
+          "texture": "#rail_copper"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            16
+          ],
+          "texture": "#rail_copper"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            9
+          ],
+          "texture": "#rail_copper"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

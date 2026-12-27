@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/motor",
+  "criteria": {
+    "has_circuit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:circuit"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:circuit"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.circuit.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.circuit.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

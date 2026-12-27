@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "PIP",
+    " P "
+  ],
+  "result": {
+    "id": "copperworks:quarry_beam",
+    "count": 8
+  }
+}

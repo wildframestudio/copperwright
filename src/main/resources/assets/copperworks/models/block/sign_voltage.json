@@ -1,0 +1,6 @@
+{
+  "parent": "copperworks:block/deco/warning_sign",
+  "textures": {
+    "face": "copperworks:block/deco/sign_voltage"
+  }
+}

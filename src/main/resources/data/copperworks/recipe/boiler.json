@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "copperworks:iron_plate",
+    "F": "minecraft:furnace"
+  },
+  "pattern": [
+    "CIC",
+    "C C",
+    "IFI"
+  ],
+  "result": {
+    "id": "copperworks:boiler"
+  }
+}

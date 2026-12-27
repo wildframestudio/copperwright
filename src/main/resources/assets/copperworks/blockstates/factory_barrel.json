@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "copperworks:block/deco/barrel"
+    },
+    "facing=east": {
+      "model": "copperworks:block/deco/barrel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "copperworks:block/deco/barrel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "copperworks:block/deco/barrel",
+      "y": 270
+    }
+  }
+}

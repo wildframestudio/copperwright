@@ -1,0 +1,1009 @@
+{
+ "variants": {
+  "part=wheel": {
+   "model": "copperworks:block/rotor_wheel"
+  },
+  "part=roller_a": {
+   "model": "copperworks:block/rotor_roller_a"
+  },
+  "part=roller_b": {
+   "model": "copperworks:block/rotor_roller_b"
+  },
+  "part=roller_a_lit": {
+   "model": "copperworks:block/rotor_roller_a_lit"
+  },
+  "part=roller_b_lit": {
+   "model": "copperworks:block/rotor_roller_b_lit"
+  },
+  "part=shaft": {
+   "model": "copperworks:block/rotor_shaft"
+  },
+  "part=shaft_1": {
+   "model": "copperworks:block/rotor_shaft_ox1"
+  },
+  "part=shaft_2": {
+   "model": "copperworks:block/rotor_shaft_ox2"
+  },
+  "part=shaft_3": {
+   "model": "copperworks:block/rotor_shaft_ox3"
+  },
+  "part=wheel_1": {
+   "model": "copperworks:block/rotor_wheel_ox1"
+  },
+  "part=wheel_2": {
+   "model": "copperworks:block/rotor_wheel_ox2"
+  },
+  "part=wheel_3": {
+   "model": "copperworks:block/rotor_wheel_ox3"
+  },
+  "part=press_head": {
+   "model": "copperworks:block/rotor_press_head"
+  },
+  "part=drill_bit": {
+   "model": "copperworks:block/rotor_drill_bit"
+  },
+  "part=gear": {
+   "model": "copperworks:block/rotor_gear"
+  },
+  "part=gear_1": {
+   "model": "copperworks:block/rotor_gear_ox1"
+  },
+  "part=gear_2": {
+   "model": "copperworks:block/rotor_gear_ox2"
+  },
+  "part=gear_3": {
+   "model": "copperworks:block/rotor_gear_ox3"
+  },
+  "part=belt_roller": {
+   "model": "copperworks:block/rotor_belt_roller"
+  },
+  "part=arm_turret": {
+   "model": "copperworks:block/rotor_arm_turret"
+  },
+  "part=arm_lower": {
+   "model": "copperworks:block/rotor_arm_lower"
+  },
+  "part=arm_upper": {
+   "model": "copperworks:block/rotor_arm_upper"
+  },
+  "part=arm_hand": {
+   "model": "copperworks:block/rotor_arm_hand"
+  },
+  "part=arm_finger": {
+   "model": "copperworks:block/rotor_arm_finger"
+  },
+  "part=elbow_arm": {
+   "model": "copperworks:block/rotor_elbow_arm"
+  },
+  "part=elbow_arm_1": {
+   "model": "copperworks:block/rotor_elbow_arm_ox1"
+  },
+  "part=elbow_arm_2": {
+   "model": "copperworks:block/rotor_elbow_arm_ox2"
+  },
+  "part=elbow_arm_3": {
+   "model": "copperworks:block/rotor_elbow_arm_ox3"
+  },
+  "part=elbow_arm_b": {
+   "model": "copperworks:block/rotor_elbow_arm_b"
+  },
+  "part=elbow_arm_b_1": {
+   "model": "copperworks:block/rotor_elbow_arm_b_ox1"
+  },
+  "part=elbow_arm_b_2": {
+   "model": "copperworks:block/rotor_elbow_arm_b_ox2"
+  },
+  "part=elbow_arm_b_3": {
+   "model": "copperworks:block/rotor_elbow_arm_b_ox3"
+  },
+  "part=arm_lower_rod": {
+   "model": "copperworks:block/rotor_arm_lower_rod"
+  },
+  "part=arm_lower_head": {
+   "model": "copperworks:block/rotor_arm_lower_head"
+  },
+  "part=arm_upper_rod": {
+   "model": "copperworks:block/rotor_arm_upper_rod"
+  },
+  "part=arm_upper_head": {
+   "model": "copperworks:block/rotor_arm_upper_head"
+  },
+  "part=belt_roller_1": {
+   "model": "copperworks:block/rotor_belt_roller_ox1"
+  },
+  "part=belt_roller_2": {
+   "model": "copperworks:block/rotor_belt_roller_ox2"
+  },
+  "part=belt_roller_3": {
+   "model": "copperworks:block/rotor_belt_roller_ox3"
+  },
+  "part=arm_turret_1": {
+   "model": "copperworks:block/rotor_arm_turret_ox1"
+  },
+  "part=arm_turret_2": {
+   "model": "copperworks:block/rotor_arm_turret_ox2"
+  },
+  "part=arm_turret_3": {
+   "model": "copperworks:block/rotor_arm_turret_ox3"
+  },
+  "part=arm_lower_1": {
+   "model": "copperworks:block/rotor_arm_lower_ox1"
+  },
+  "part=arm_lower_2": {
+   "model": "copperworks:block/rotor_arm_lower_ox2"
+  },
+  "part=arm_lower_3": {
+   "model": "copperworks:block/rotor_arm_lower_ox3"
+  },
+  "part=arm_upper_1": {
+   "model": "copperworks:block/rotor_arm_upper_ox1"
+  },
+  "part=arm_upper_2": {
+   "model": "copperworks:block/rotor_arm_upper_ox2"
+  },
+  "part=arm_upper_3": {
+   "model": "copperworks:block/rotor_arm_upper_ox3"
+  },
+  "part=arm_lower_rod_1": {
+   "model": "copperworks:block/rotor_arm_lower_rod_ox1"
+  },
+  "part=arm_lower_rod_2": {
+   "model": "copperworks:block/rotor_arm_lower_rod_ox2"
+  },
+  "part=arm_lower_rod_3": {
+   "model": "copperworks:block/rotor_arm_lower_rod_ox3"
+  },
+  "part=arm_upper_rod_1": {
+   "model": "copperworks:block/rotor_arm_upper_rod_ox1"
+  },
+  "part=arm_upper_rod_2": {
+   "model": "copperworks:block/rotor_arm_upper_rod_ox2"
+  },
+  "part=arm_upper_rod_3": {
+   "model": "copperworks:block/rotor_arm_upper_rod_ox3"
+  },
+  "part=arm_lower_head_1": {
+   "model": "copperworks:block/rotor_arm_lower_head_ox1"
+  },
+  "part=arm_lower_head_2": {
+   "model": "copperworks:block/rotor_arm_lower_head_ox2"
+  },
+  "part=arm_lower_head_3": {
+   "model": "copperworks:block/rotor_arm_lower_head_ox3"
+  },
+  "part=arm_upper_head_1": {
+   "model": "copperworks:block/rotor_arm_upper_head_ox1"
+  },
+  "part=arm_upper_head_2": {
+   "model": "copperworks:block/rotor_arm_upper_head_ox2"
+  },
+  "part=arm_upper_head_3": {
+   "model": "copperworks:block/rotor_arm_upper_head_ox3"
+  },
+  "part=arm_hand_1": {
+   "model": "copperworks:block/rotor_arm_hand_ox1"
+  },
+  "part=arm_hand_2": {
+   "model": "copperworks:block/rotor_arm_hand_ox2"
+  },
+  "part=arm_hand_3": {
+   "model": "copperworks:block/rotor_arm_hand_ox3"
+  },
+  "part=arm_finger_1": {
+   "model": "copperworks:block/rotor_arm_finger_ox1"
+  },
+  "part=arm_finger_2": {
+   "model": "copperworks:block/rotor_arm_finger_ox2"
+  },
+  "part=arm_finger_3": {
+   "model": "copperworks:block/rotor_arm_finger_ox3"
+  },
+  "part=radar": {
+   "model": "copperworks:block/copper_charger_radar"
+  },
+  "part=radar_on": {
+   "model": "copperworks:block/copper_charger_radar_on"
+  },
+  "part=pump_rotor": {
+   "model": "copperworks:block/water_pump_rotor"
+  },
+  "part=pump_rotor_1": {
+   "model": "copperworks:block/water_pump_rotor_ox1"
+  },
+  "part=pump_rotor_2": {
+   "model": "copperworks:block/water_pump_rotor_ox2"
+  },
+  "part=pump_rotor_3": {
+   "model": "copperworks:block/water_pump_rotor_ox3"
+  },
+  "part=pump_needle": {
+   "model": "copperworks:block/water_pump_needle"
+  },
+  "part=tap_stream": {
+   "model": "copperworks:block/water_tap_stream"
+  },
+  "part=tap_valve": {
+   "model": "copperworks:block/water_tap_valve"
+  },
+  "part=tap_valve_1": {
+   "model": "copperworks:block/water_tap_valve_ox1"
+  },
+  "part=tap_valve_2": {
+   "model": "copperworks:block/water_tap_valve_ox2"
+  },
+  "part=tap_valve_3": {
+   "model": "copperworks:block/water_tap_valve_ox3"
+  },
+  "part=shaft_stub": {
+   "model": "copperworks:block/rotor_shaft_stub"
+  },
+  "part=shaft_stub_1": {
+   "model": "copperworks:block/rotor_shaft_stub_ox1"
+  },
+  "part=shaft_stub_2": {
+   "model": "copperworks:block/rotor_shaft_stub_ox2"
+  },
+  "part=shaft_stub_3": {
+   "model": "copperworks:block/rotor_shaft_stub_ox3"
+  },
+  "part=regulator_needle": {
+   "model": "copperworks:block/regulator_needle"
+  },
+  "part=compressor_piston": {
+   "model": "copperworks:block/compressor_piston"
+  },
+  "part=compressor_piston_1": {
+   "model": "copperworks:block/compressor_piston_ox1"
+  },
+  "part=compressor_piston_2": {
+   "model": "copperworks:block/compressor_piston_ox2"
+  },
+  "part=compressor_piston_3": {
+   "model": "copperworks:block/compressor_piston_ox3"
+  },
+  "part=compressor_needle": {
+   "model": "copperworks:block/compressor_needle"
+  },
+  "part=compressor_tank": {
+   "model": "copperworks:block/air_tank"
+  },
+  "part=station_arm_left": {
+   "model": "copperworks:block/station_arm_left"
+  },
+  "part=station_arm_left_1": {
+   "model": "copperworks:block/station_arm_left_ox1"
+  },
+  "part=station_arm_left_2": {
+   "model": "copperworks:block/station_arm_left_ox2"
+  },
+  "part=station_arm_left_3": {
+   "model": "copperworks:block/station_arm_left_ox3"
+  },
+  "part=station_arm_right": {
+   "model": "copperworks:block/station_arm_right"
+  },
+  "part=station_arm_right_1": {
+   "model": "copperworks:block/station_arm_right_ox1"
+  },
+  "part=station_arm_right_2": {
+   "model": "copperworks:block/station_arm_right_ox2"
+  },
+  "part=station_arm_right_3": {
+   "model": "copperworks:block/station_arm_right_ox3"
+  },
+  "part=station_head_arm": {
+   "model": "copperworks:block/station_head_arm"
+  },
+  "part=station_head_arm_1": {
+   "model": "copperworks:block/station_head_arm_ox1"
+  },
+  "part=station_head_arm_2": {
+   "model": "copperworks:block/station_head_arm_ox2"
+  },
+  "part=station_head_arm_3": {
+   "model": "copperworks:block/station_head_arm_ox3"
+  },
+  "part=station_clamp": {
+   "model": "copperworks:block/station_clamp"
+  },
+  "part=station_clamp_1": {
+   "model": "copperworks:block/station_clamp_ox1"
+  },
+  "part=station_clamp_2": {
+   "model": "copperworks:block/station_clamp_ox2"
+  },
+  "part=station_clamp_3": {
+   "model": "copperworks:block/station_clamp_ox3"
+  },
+  "part=station_gear": {
+   "model": "copperworks:block/station_gear"
+  },
+  "part=station_gear_1": {
+   "model": "copperworks:block/station_gear_ox1"
+  },
+  "part=station_gear_2": {
+   "model": "copperworks:block/station_gear_ox2"
+  },
+  "part=station_gear_3": {
+   "model": "copperworks:block/station_gear_ox3"
+  },
+  "part=pump_intake": {
+   "model": "copperworks:block/water_pump_intake"
+  },
+  "part=pump_intake_1": {
+   "model": "copperworks:block/water_pump_intake_ox1"
+  },
+  "part=pump_intake_2": {
+   "model": "copperworks:block/water_pump_intake_ox2"
+  },
+  "part=pump_intake_3": {
+   "model": "copperworks:block/water_pump_intake_ox3"
+  },
+  "part=pump_port": {
+   "model": "copperworks:block/water_pump_port"
+  },
+  "part=pump_port_1": {
+   "model": "copperworks:block/water_pump_port_ox1"
+  },
+  "part=pump_port_2": {
+   "model": "copperworks:block/water_pump_port_ox2"
+  },
+  "part=pump_port_3": {
+   "model": "copperworks:block/water_pump_port_ox3"
+  },
+  "part=beacon_head": {
+   "model": "copperworks:block/robot_beacon_head"
+  },
+  "part=beacon_head_1": {
+   "model": "copperworks:block/robot_beacon_head_ox1"
+  },
+  "part=beacon_head_2": {
+   "model": "copperworks:block/robot_beacon_head_ox2"
+  },
+  "part=beacon_head_3": {
+   "model": "copperworks:block/robot_beacon_head_ox3"
+  },
+  "part=crank_handle": {
+   "model": "copperworks:block/copper_crank_handle"
+  },
+  "part=crank_handle_1": {
+   "model": "copperworks:block/copper_crank_handle_ox1"
+  },
+  "part=crank_handle_2": {
+   "model": "copperworks:block/copper_crank_handle_ox2"
+  },
+  "part=crank_handle_3": {
+   "model": "copperworks:block/copper_crank_handle_ox3"
+  },
+  "part=elevator_drum": {
+   "model": "copperworks:block/rotor_elevator_drum"
+  },
+  "part=elevator_drum_1": {
+   "model": "copperworks:block/rotor_elevator_drum_ox1"
+  },
+  "part=elevator_drum_2": {
+   "model": "copperworks:block/rotor_elevator_drum_ox2"
+  },
+  "part=elevator_drum_3": {
+   "model": "copperworks:block/rotor_elevator_drum_ox3"
+  },
+  "part=elevator_chain": {
+   "model": "copperworks:block/rotor_elevator_chain"
+  },
+  "part=elevator_panel": {
+   "model": "copperworks:block/rotor_elevator_panel"
+  },
+  "part=elevator_panel_up": {
+   "model": "copperworks:block/rotor_elevator_panel_up"
+  },
+  "part=elevator_panel_down": {
+   "model": "copperworks:block/rotor_elevator_panel_down"
+  },
+  "part=elevator_sheave": {
+   "model": "copperworks:block/rotor_elevator_sheave"
+  },
+  "part=elevator_sheave_1": {
+   "model": "copperworks:block/rotor_elevator_sheave_ox1"
+  },
+  "part=elevator_sheave_2": {
+   "model": "copperworks:block/rotor_elevator_sheave_ox2"
+  },
+  "part=elevator_sheave_3": {
+   "model": "copperworks:block/rotor_elevator_sheave_ox3"
+  },
+  "part=asm_turret": {
+   "model": "copperworks:block/assembler_arm_turret"
+  },
+  "part=asm_turret_1": {
+   "model": "copperworks:block/assembler_arm_turret_ox1"
+  },
+  "part=asm_turret_2": {
+   "model": "copperworks:block/assembler_arm_turret_ox2"
+  },
+  "part=asm_turret_3": {
+   "model": "copperworks:block/assembler_arm_turret_ox3"
+  },
+  "part=asm_upper": {
+   "model": "copperworks:block/assembler_arm_upper"
+  },
+  "part=asm_upper_1": {
+   "model": "copperworks:block/assembler_arm_upper_ox1"
+  },
+  "part=asm_upper_2": {
+   "model": "copperworks:block/assembler_arm_upper_ox2"
+  },
+  "part=asm_upper_3": {
+   "model": "copperworks:block/assembler_arm_upper_ox3"
+  },
+  "part=asm_fore": {
+   "model": "copperworks:block/assembler_arm_fore"
+  },
+  "part=asm_fore_1": {
+   "model": "copperworks:block/assembler_arm_fore_ox1"
+  },
+  "part=asm_fore_2": {
+   "model": "copperworks:block/assembler_arm_fore_ox2"
+  },
+  "part=asm_fore_3": {
+   "model": "copperworks:block/assembler_arm_fore_ox3"
+  },
+  "part=asm_grip": {
+   "model": "copperworks:block/assembler_arm_grip"
+  },
+  "part=asm_grip_1": {
+   "model": "copperworks:block/assembler_arm_grip_ox1"
+  },
+  "part=asm_grip_2": {
+   "model": "copperworks:block/assembler_arm_grip_ox2"
+  },
+  "part=asm_grip_3": {
+   "model": "copperworks:block/assembler_arm_grip_ox3"
+  },
+  "part=asm_finger_a": {
+   "model": "copperworks:block/assembler_arm_grip_finger_a"
+  },
+  "part=asm_finger_a_1": {
+   "model": "copperworks:block/assembler_arm_grip_finger_a_ox1"
+  },
+  "part=asm_finger_a_2": {
+   "model": "copperworks:block/assembler_arm_grip_finger_a_ox2"
+  },
+  "part=asm_finger_a_3": {
+   "model": "copperworks:block/assembler_arm_grip_finger_a_ox3"
+  },
+  "part=asm_finger_b": {
+   "model": "copperworks:block/assembler_arm_grip_finger_b"
+  },
+  "part=asm_finger_b_1": {
+   "model": "copperworks:block/assembler_arm_grip_finger_b_ox1"
+  },
+  "part=asm_finger_b_2": {
+   "model": "copperworks:block/assembler_arm_grip_finger_b_ox2"
+  },
+  "part=asm_finger_b_3": {
+   "model": "copperworks:block/assembler_arm_grip_finger_b_ox3"
+  },
+  "part=asm_weld": {
+   "model": "copperworks:block/assembler_arm_weld"
+  },
+  "part=asm_weld_1": {
+   "model": "copperworks:block/assembler_arm_weld_ox1"
+  },
+  "part=asm_weld_2": {
+   "model": "copperworks:block/assembler_arm_weld_ox2"
+  },
+  "part=asm_weld_3": {
+   "model": "copperworks:block/assembler_arm_weld_ox3"
+  },
+  "part=asm_bit": {
+   "model": "copperworks:block/assembler_arm_weld_bit"
+  },
+  "part=asm_bit_1": {
+   "model": "copperworks:block/assembler_arm_weld_bit_ox1"
+  },
+  "part=asm_bit_2": {
+   "model": "copperworks:block/assembler_arm_weld_bit_ox2"
+  },
+  "part=asm_bit_3": {
+   "model": "copperworks:block/assembler_arm_weld_bit_ox3"
+  },
+  "part=asm_gantry": {
+   "model": "copperworks:block/assembler_gantry"
+  },
+  "part=asm_gantry_1": {
+   "model": "copperworks:block/assembler_gantry_ox1"
+  },
+  "part=asm_gantry_2": {
+   "model": "copperworks:block/assembler_gantry_ox2"
+  },
+  "part=asm_gantry_3": {
+   "model": "copperworks:block/assembler_gantry_ox3"
+  },
+  "part=asm_clamp": {
+   "model": "copperworks:block/assembler_clamp"
+  },
+  "part=asm_clamp_1": {
+   "model": "copperworks:block/assembler_clamp_ox1"
+  },
+  "part=asm_clamp_2": {
+   "model": "copperworks:block/assembler_clamp_ox2"
+  },
+  "part=asm_clamp_3": {
+   "model": "copperworks:block/assembler_clamp_ox3"
+  },
+  "part=asm_glow_work": {
+   "model": "copperworks:block/assembler_glow_work"
+  },
+  "part=asm_glow_wait": {
+   "model": "copperworks:block/assembler_glow_wait"
+  },
+  "part=bt_board": {
+   "model": "copperworks:block/blueprint_table_board"
+  },
+  "part=bt_board_1": {
+   "model": "copperworks:block/blueprint_table_board_ox1"
+  },
+  "part=bt_board_2": {
+   "model": "copperworks:block/blueprint_table_board_ox2"
+  },
+  "part=bt_board_3": {
+   "model": "copperworks:block/blueprint_table_board_ox3"
+  },
+  "part=bt_sheet": {
+   "model": "copperworks:block/blueprint_table_sheet"
+  },
+  "part=bt_sheet_1": {
+   "model": "copperworks:block/blueprint_table_sheet_ox1"
+  },
+  "part=bt_sheet_2": {
+   "model": "copperworks:block/blueprint_table_sheet_ox2"
+  },
+  "part=bt_sheet_3": {
+   "model": "copperworks:block/blueprint_table_sheet_ox3"
+  },
+  "part=bt_ruler": {
+   "model": "copperworks:block/blueprint_table_ruler"
+  },
+  "part=bt_ruler_1": {
+   "model": "copperworks:block/blueprint_table_ruler_ox1"
+  },
+  "part=bt_ruler_2": {
+   "model": "copperworks:block/blueprint_table_ruler_ox2"
+  },
+  "part=bt_ruler_3": {
+   "model": "copperworks:block/blueprint_table_ruler_ox3"
+  },
+  "part=bt_lamp": {
+   "model": "copperworks:block/blueprint_table_lamp"
+  },
+  "part=bt_lamp_1": {
+   "model": "copperworks:block/blueprint_table_lamp_ox1"
+  },
+  "part=bt_lamp_2": {
+   "model": "copperworks:block/blueprint_table_lamp_ox2"
+  },
+  "part=bt_lamp_3": {
+   "model": "copperworks:block/blueprint_table_lamp_ox3"
+  },
+  "part=bt_lamp_on": {
+   "model": "copperworks:block/blueprint_table_lamp_on"
+  },
+  "part=bt_lamp_on_1": {
+   "model": "copperworks:block/blueprint_table_lamp_on_ox1"
+  },
+  "part=bt_lamp_on_2": {
+   "model": "copperworks:block/blueprint_table_lamp_on_ox2"
+  },
+  "part=bt_lamp_on_3": {
+   "model": "copperworks:block/blueprint_table_lamp_on_ox3"
+  },
+  "part=bt_roll": {
+   "model": "copperworks:block/blueprint_table_roll"
+  },
+  "part=bt_roll_1": {
+   "model": "copperworks:block/blueprint_table_roll_ox1"
+  },
+  "part=bt_roll_2": {
+   "model": "copperworks:block/blueprint_table_roll_ox2"
+  },
+  "part=bt_roll_3": {
+   "model": "copperworks:block/blueprint_table_roll_ox3"
+  },
+  "part=splitter_vane": {
+   "model": "copperworks:block/splitter_vane"
+  },
+  "part=splitter_vane_1": {
+   "model": "copperworks:block/splitter_vane_ox1"
+  },
+  "part=splitter_vane_2": {
+   "model": "copperworks:block/splitter_vane_ox2"
+  },
+  "part=splitter_vane_3": {
+   "model": "copperworks:block/splitter_vane_ox3"
+  },
+  "part=merger_gear": {
+   "model": "copperworks:block/merger_gear"
+  },
+  "part=merger_gear_1": {
+   "model": "copperworks:block/merger_gear_ox1"
+  },
+  "part=merger_gear_2": {
+   "model": "copperworks:block/merger_gear_ox2"
+  },
+  "part=merger_gear_3": {
+   "model": "copperworks:block/merger_gear_ox3"
+  },
+  "part=smart_vane": {
+   "model": "copperworks:block/smart_splitter_vane"
+  },
+  "part=smart_vane_1": {
+   "model": "copperworks:block/smart_splitter_vane_ox1"
+  },
+  "part=smart_vane_2": {
+   "model": "copperworks:block/smart_splitter_vane_ox2"
+  },
+  "part=smart_vane_3": {
+   "model": "copperworks:block/smart_splitter_vane_ox3"
+  },
+  "part=deco_gear": {
+   "model": "copperworks:block/deco/deco_gear_wheel"
+  },
+  "part=slide_bottom": {
+   "model": "copperworks:block/deco/sliding_door_bottom"
+  },
+  "part=slide_top": {
+   "model": "copperworks:block/deco/sliding_door_top"
+  },
+  "part=slide_bottom_m": {
+   "model": "copperworks:block/deco/sliding_door_bottom_mirrored"
+  },
+  "part=slide_top_m": {
+   "model": "copperworks:block/deco/sliding_door_top_mirrored"
+  },
+  "part=deco_wheel": {
+   "model": "copperworks:block/deco/deco_valve_wheel"
+  },
+  "part=loco_front": {
+   "model": "copperworks:block/train/loco_front"
+  },
+  "part=loco_rear": {
+   "model": "copperworks:block/train/loco_rear"
+  },
+  "part=clock_hour": {
+   "model": "copperworks:block/train/station_clock_hand_hour"
+  },
+  "part=clock_minute": {
+   "model": "copperworks:block/train/station_clock_hand_minute"
+  },
+  "part=wagon_front": {
+   "model": "copperworks:block/train/wagon_front"
+  },
+  "part=wagon_rear": {
+   "model": "copperworks:block/train/wagon_rear"
+  },
+  "part=loco_rod": {
+   "model": "copperworks:block/train/side_rod"
+  },
+  "part=train_tender": {
+   "model": "copperworks:block/train/tender"
+  },
+  "part=wheel_drive": {
+   "model": "copperworks:block/train/wheel_drive"
+  },
+  "part=wheel_small": {
+   "model": "copperworks:block/train/wheel_small"
+  },
+  "part=wheel_mid": {
+   "model": "copperworks:block/train/wheel_mid"
+  },
+  "part=train_coupler": {
+   "model": "copperworks:block/train/coupler"
+  },
+  "part=wagon_passenger_front": {
+   "model": "copperworks:block/train/wagon_passenger_front"
+  },
+  "part=wagon_passenger_rear": {
+   "model": "copperworks:block/train/wagon_passenger_rear"
+  },
+  "part=wagon_tank_front": {
+   "model": "copperworks:block/train/wagon_tank_front"
+  },
+  "part=wagon_tank_rear": {
+   "model": "copperworks:block/train/wagon_tank_rear"
+  },
+  "part=signal_arm": {
+   "model": "copperworks:block/train/track_signal_arm"
+  },
+  "part=quarry_needle": {
+   "model": "copperworks:block/quarry_needle"
+  },
+  "part=quarry_frame_gear": {
+   "model": "copperworks:block/quarry_frame_gear"
+  },
+  "part=quarry_frame_gear_1": {
+   "model": "copperworks:block/quarry_frame_gear_ox1"
+  },
+  "part=quarry_frame_gear_2": {
+   "model": "copperworks:block/quarry_frame_gear_ox2"
+  },
+  "part=quarry_frame_gear_3": {
+   "model": "copperworks:block/quarry_frame_gear_ox3"
+  },
+  "part=quarry_bridge": {
+   "model": "copperworks:block/quarry_bridge"
+  },
+  "part=quarry_bridge_1": {
+   "model": "copperworks:block/quarry_bridge_ox1"
+  },
+  "part=quarry_bridge_2": {
+   "model": "copperworks:block/quarry_bridge_ox2"
+  },
+  "part=quarry_bridge_3": {
+   "model": "copperworks:block/quarry_bridge_ox3"
+  },
+  "part=quarry_bridge_end": {
+   "model": "copperworks:block/quarry_bridge_end"
+  },
+  "part=quarry_bridge_end_1": {
+   "model": "copperworks:block/quarry_bridge_end_ox1"
+  },
+  "part=quarry_bridge_end_2": {
+   "model": "copperworks:block/quarry_bridge_end_ox2"
+  },
+  "part=quarry_bridge_end_3": {
+   "model": "copperworks:block/quarry_bridge_end_ox3"
+  },
+  "part=quarry_head": {
+   "model": "copperworks:block/quarry_head"
+  },
+  "part=quarry_head_1": {
+   "model": "copperworks:block/quarry_head_ox1"
+  },
+  "part=quarry_head_2": {
+   "model": "copperworks:block/quarry_head_ox2"
+  },
+  "part=quarry_head_3": {
+   "model": "copperworks:block/quarry_head_ox3"
+  },
+  "part=quarry_pulley": {
+   "model": "copperworks:block/quarry_pulley"
+  },
+  "part=quarry_tube": {
+   "model": "copperworks:block/quarry_tube"
+  },
+  "part=quarry_tube_1": {
+   "model": "copperworks:block/quarry_tube_ox1"
+  },
+  "part=quarry_tube_2": {
+   "model": "copperworks:block/quarry_tube_ox2"
+  },
+  "part=quarry_tube_3": {
+   "model": "copperworks:block/quarry_tube_ox3"
+  },
+  "part=quarry_bit": {
+   "model": "copperworks:block/quarry_bit"
+  },
+  "part=quarry_bit_diamond": {
+   "model": "copperworks:block/quarry_bit_diamond"
+  },
+  "part=quarry_bridge_joint": {
+   "model": "copperworks:block/quarry_bridge_joint"
+  },
+  "part=quarry_bridge_joint_1": {
+   "model": "copperworks:block/quarry_bridge_joint_ox1"
+  },
+  "part=quarry_bridge_joint_2": {
+   "model": "copperworks:block/quarry_bridge_joint_ox2"
+  },
+  "part=quarry_bridge_joint_3": {
+   "model": "copperworks:block/quarry_bridge_joint_ox3"
+  },
+  "part=quarry_cannon_base": {
+   "model": "copperworks:block/quarry_cannon_base"
+  },
+  "part=quarry_cannon_base_1": {
+   "model": "copperworks:block/quarry_cannon_base_ox1"
+  },
+  "part=quarry_cannon_base_2": {
+   "model": "copperworks:block/quarry_cannon_base_ox2"
+  },
+  "part=quarry_cannon_base_3": {
+   "model": "copperworks:block/quarry_cannon_base_ox3"
+  },
+  "part=quarry_cannon_barrel": {
+   "model": "copperworks:block/quarry_cannon_barrel"
+  },
+  "part=quarry_cannon_barrel_1": {
+   "model": "copperworks:block/quarry_cannon_barrel_ox1"
+  },
+  "part=quarry_cannon_barrel_2": {
+   "model": "copperworks:block/quarry_cannon_barrel_ox2"
+  },
+  "part=quarry_cannon_barrel_3": {
+   "model": "copperworks:block/quarry_cannon_barrel_ox3"
+  },
+  "part=quarry_end_gear": {
+   "model": "copperworks:block/quarry_end_gear"
+  },
+  "part=quarry_end_gear_1": {
+   "model": "copperworks:block/quarry_end_gear_ox1"
+  },
+  "part=quarry_end_gear_2": {
+   "model": "copperworks:block/quarry_end_gear_ox2"
+  },
+  "part=quarry_end_gear_3": {
+   "model": "copperworks:block/quarry_end_gear_ox3"
+  },
+  "part=multiplier_gear_big": {
+   "model": "copperworks:block/multiplier_gear_big"
+  },
+  "part=multiplier_gear_big_1": {
+   "model": "copperworks:block/multiplier_gear_big_ox1"
+  },
+  "part=multiplier_gear_big_2": {
+   "model": "copperworks:block/multiplier_gear_big_ox2"
+  },
+  "part=multiplier_gear_big_3": {
+   "model": "copperworks:block/multiplier_gear_big_ox3"
+  },
+  "part=multiplier_gear_small": {
+   "model": "copperworks:block/multiplier_gear_small"
+  },
+  "part=multiplier_gear_small_1": {
+   "model": "copperworks:block/multiplier_gear_small_ox1"
+  },
+  "part=multiplier_gear_small_2": {
+   "model": "copperworks:block/multiplier_gear_small_ox2"
+  },
+  "part=multiplier_gear_small_3": {
+   "model": "copperworks:block/multiplier_gear_small_ox3"
+  },
+  "part=flywheel_wheel": {
+   "model": "copperworks:block/flywheel_wheel"
+  },
+  "part=flywheel_wheel_1": {
+   "model": "copperworks:block/flywheel_wheel_ox1"
+  },
+  "part=flywheel_wheel_2": {
+   "model": "copperworks:block/flywheel_wheel_ox2"
+  },
+  "part=flywheel_wheel_3": {
+   "model": "copperworks:block/flywheel_wheel_ox3"
+  },
+  "part=flywheel_light_1": {
+   "model": "copperworks:block/flywheel_light_1"
+  },
+  "part=flywheel_light_2": {
+   "model": "copperworks:block/flywheel_light_2"
+  },
+  "part=flywheel_light_3": {
+   "model": "copperworks:block/flywheel_light_3"
+  },
+  "part=flywheel_light_4": {
+   "model": "copperworks:block/flywheel_light_4"
+  },
+  "part=windmill_rotor": {
+   "model": "copperworks:block/windmill_rotor"
+  },
+  "part=windmill_rotor_1": {
+   "model": "copperworks:block/windmill_rotor_ox1"
+  },
+  "part=windmill_rotor_2": {
+   "model": "copperworks:block/windmill_rotor_ox2"
+  },
+  "part=windmill_rotor_3": {
+   "model": "copperworks:block/windmill_rotor_ox3"
+  },
+  "part=windmill_sail": {
+   "model": "copperworks:block/windmill_sail"
+  },
+  "part=windmill_sail_1": {
+   "model": "copperworks:block/windmill_sail_ox1"
+  },
+  "part=windmill_sail_2": {
+   "model": "copperworks:block/windmill_sail_ox2"
+  },
+  "part=windmill_sail_3": {
+   "model": "copperworks:block/windmill_sail_ox3"
+  },
+  "part=steam_engine_piston_a": {
+   "model": "copperworks:block/steam_engine_piston_a"
+  },
+  "part=steam_engine_piston_a_1": {
+   "model": "copperworks:block/steam_engine_piston_a_ox1"
+  },
+  "part=steam_engine_piston_a_2": {
+   "model": "copperworks:block/steam_engine_piston_a_ox2"
+  },
+  "part=steam_engine_piston_a_3": {
+   "model": "copperworks:block/steam_engine_piston_a_ox3"
+  },
+  "part=steam_engine_piston_b": {
+   "model": "copperworks:block/steam_engine_piston_b"
+  },
+  "part=steam_engine_piston_b_1": {
+   "model": "copperworks:block/steam_engine_piston_b_ox1"
+  },
+  "part=steam_engine_piston_b_2": {
+   "model": "copperworks:block/steam_engine_piston_b_ox2"
+  },
+  "part=steam_engine_piston_b_3": {
+   "model": "copperworks:block/steam_engine_piston_b_ox3"
+  },
+  "part=steam_engine_wheel": {
+   "model": "copperworks:block/steam_engine_wheel"
+  },
+  "part=steam_engine_wheel_1": {
+   "model": "copperworks:block/steam_engine_wheel_ox1"
+  },
+  "part=steam_engine_wheel_2": {
+   "model": "copperworks:block/steam_engine_wheel_ox2"
+  },
+  "part=steam_engine_wheel_3": {
+   "model": "copperworks:block/steam_engine_wheel_ox3"
+  },
+  "part=large_water_wheel_hub": {
+   "model": "copperworks:block/large_water_wheel_hub"
+  },
+  "part=large_water_wheel_hub_1": {
+   "model": "copperworks:block/large_water_wheel_hub_ox1"
+  },
+  "part=large_water_wheel_hub_2": {
+   "model": "copperworks:block/large_water_wheel_hub_ox2"
+  },
+  "part=large_water_wheel_hub_3": {
+   "model": "copperworks:block/large_water_wheel_hub_ox3"
+  },
+  "part=large_water_wheel_segment": {
+   "model": "copperworks:block/large_water_wheel_segment"
+  },
+  "part=large_water_wheel_segment_1": {
+   "model": "copperworks:block/large_water_wheel_segment_ox1"
+  },
+  "part=large_water_wheel_segment_2": {
+   "model": "copperworks:block/large_water_wheel_segment_ox2"
+  },
+  "part=large_water_wheel_segment_3": {
+   "model": "copperworks:block/large_water_wheel_segment_ox3"
+  },
+  "part=air_turbine_fan": {
+   "model": "copperworks:block/air_turbine_fan"
+  },
+  "part=air_turbine_fan_1": {
+   "model": "copperworks:block/air_turbine_fan_ox1"
+  },
+  "part=air_turbine_fan_2": {
+   "model": "copperworks:block/air_turbine_fan_ox2"
+  },
+  "part=air_turbine_fan_3": {
+   "model": "copperworks:block/air_turbine_fan_ox3"
+  },
+  "part=redstone_engine_gear": {
+   "model": "copperworks:block/redstone_engine_gear"
+  },
+  "part=redstone_engine_gear_1": {
+   "model": "copperworks:block/redstone_engine_gear_ox1"
+  },
+  "part=redstone_engine_gear_2": {
+   "model": "copperworks:block/redstone_engine_gear_ox2"
+  },
+  "part=redstone_engine_gear_3": {
+   "model": "copperworks:block/redstone_engine_gear_ox3"
+  },
+  "part=boiler_needle": {
+   "model": "copperworks:block/boiler_needle"
+  },
+  "part=air_turbine_tank": {
+   "model": "copperworks:block/air_turbine_tank"
+  },
+  "part=air_turbine_tank_1": {
+   "model": "copperworks:block/air_turbine_tank_ox1"
+  },
+  "part=air_turbine_tank_2": {
+   "model": "copperworks:block/air_turbine_tank_ox2"
+  },
+  "part=air_turbine_tank_3": {
+   "model": "copperworks:block/air_turbine_tank_ox3"
+  }
+ }
+}

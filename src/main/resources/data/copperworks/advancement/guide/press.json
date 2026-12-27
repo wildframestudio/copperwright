@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/factory",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_press"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_press"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.press.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.press.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "copperworks:block/sign_exit"
+    },
+    "facing=east": {
+      "model": "copperworks:block/sign_exit",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "copperworks:block/sign_exit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "copperworks:block/sign_exit",
+      "y": 270
+    }
+  }
+}

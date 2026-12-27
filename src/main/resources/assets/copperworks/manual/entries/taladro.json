@@ -1,0 +1,33 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:copper_drill",
+ "order": 16,
+ "items": [
+  "copper_drill"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_drill"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.taladro.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_drill",
+   "title": "manual.copperworks.entry.taladro.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "drill",
+   "title": "manual.copperworks.entry.taladro.3"
+  }
+ ],
+ "related": [
+  "cantera"
+ ]
+}

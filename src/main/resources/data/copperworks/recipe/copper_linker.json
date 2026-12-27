@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "S": "minecraft:stick",
+    "A": "minecraft:amethyst_shard",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " RA",
+    " PR",
+    "S  "
+  ],
+  "result": {
+    "id": "copperworks:copper_linker",
+    "count": 1
+  }
+}

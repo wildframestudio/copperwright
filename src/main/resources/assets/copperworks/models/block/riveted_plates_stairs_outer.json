@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "copperworks:block/deco/riveted_plates",
+    "top": "copperworks:block/deco/riveted_plates",
+    "side": "copperworks:block/deco/riveted_plates"
+  }
+}

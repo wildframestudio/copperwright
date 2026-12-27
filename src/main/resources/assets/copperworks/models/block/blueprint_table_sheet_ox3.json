@@ -1,0 +1,78 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "0": "copperworks:block/blueprint_table_sheet_ox3",
+  "particle": "copperworks:block/blueprint_table_sheet_ox3"
+ },
+ "elements": [
+  {
+   "name": "sheet",
+   "from": [
+    -5,
+    14,
+    3
+   ],
+   "to": [
+    21,
+    14.25,
+    12.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      4.75,
+      13,
+      4.875
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      4.75,
+      13,
+      4.875
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      4.75,
+      5.125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      4.75,
+      5.125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      13,
+      4.75
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      13,
+      4.75
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

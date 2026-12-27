@@ -1,0 +1,354 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "float": "copperworks:block/water_pump_float",
+  "particle": "copperworks:block/water_pump_float"
+ },
+ "elements": [
+  {
+   "name": "strainer",
+   "from": [
+    5.5,
+    -12,
+    5.5
+   ],
+   "to": [
+    10.5,
+    -9,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      8,
+      12,
+      11
+     ],
+     "texture": "#float"
+    },
+    "south": {
+     "uv": [
+      7,
+      8,
+      12,
+      11
+     ],
+     "texture": "#float"
+    },
+    "east": {
+     "uv": [
+      7,
+      8,
+      12,
+      11
+     ],
+     "texture": "#float"
+    },
+    "west": {
+     "uv": [
+      7,
+      8,
+      12,
+      11
+     ],
+     "texture": "#float"
+    },
+    "up": {
+     "uv": [
+      7,
+      8,
+      12,
+      13
+     ],
+     "texture": "#float"
+    },
+    "down": {
+     "uv": [
+      7,
+      8,
+      12,
+      13
+     ],
+     "texture": "#float"
+    }
+   }
+  },
+  {
+   "name": "vane_n",
+   "from": [
+    7.5,
+    -11.5,
+    4
+   ],
+   "to": [
+    8.5,
+    -9.5,
+    5.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "south": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "east": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "west": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "up": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      7.5
+     ],
+     "texture": "#float"
+    },
+    "down": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      7.5
+     ],
+     "texture": "#float"
+    }
+   }
+  },
+  {
+   "name": "vane_s",
+   "from": [
+    7.5,
+    -11.5,
+    10.5
+   ],
+   "to": [
+    8.5,
+    -9.5,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "south": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "east": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "west": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "up": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      7.5
+     ],
+     "texture": "#float"
+    },
+    "down": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      7.5
+     ],
+     "texture": "#float"
+    }
+   }
+  },
+  {
+   "name": "vane_w",
+   "from": [
+    4,
+    -11.5,
+    7.5
+   ],
+   "to": [
+    5.5,
+    -9.5,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "south": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "east": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "west": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "up": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      7.0
+     ],
+     "texture": "#float"
+    },
+    "down": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      7.0
+     ],
+     "texture": "#float"
+    }
+   }
+  },
+  {
+   "name": "vane_e",
+   "from": [
+    10.5,
+    -11.5,
+    7.5
+   ],
+   "to": [
+    12,
+    -9.5,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "south": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      8
+     ],
+     "texture": "#float"
+    },
+    "east": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "west": {
+     "uv": [
+      7,
+      6,
+      8.0,
+      8
+     ],
+     "texture": "#float"
+    },
+    "up": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      7.0
+     ],
+     "texture": "#float"
+    },
+    "down": {
+     "uv": [
+      7,
+      6,
+      8.5,
+      7.0
+     ],
+     "texture": "#float"
+    }
+   }
+  }
+ ]
+}

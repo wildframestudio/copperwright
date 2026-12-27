@@ -1,0 +1,52 @@
+{
+ "category": "armadura",
+ "icon": "copperworks:armor_station",
+ "order": 45,
+ "items": [
+  "armor_station"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "armor_station"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.estacion_armadura.1"
+  },
+  {
+   "type": "machine",
+   "machine": "armor_station",
+   "title": "manual.copperworks.entry.estacion_armadura.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "armor",
+   "title": "manual.copperworks.entry.estacion_armadura.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.estacion_armadura.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/armor_station",
+     "text": "manual.copperworks.entry.estacion_armadura.5"
+    },
+    {
+     "advancement": "copperworks:guide/mech",
+     "text": "manual.copperworks.entry.estacion_armadura.6"
+    },
+    {
+     "advancement": "copperworks:guide/jetpack",
+     "text": "manual.copperworks.entry.estacion_armadura.7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "armadura"
+ ],
+ "unlock": "copperworks:guide/assembler"
+}

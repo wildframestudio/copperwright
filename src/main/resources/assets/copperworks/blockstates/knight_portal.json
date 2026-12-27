@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "return=false,active=false": {
+      "model": "copperworks:block/knight_portal"
+    },
+    "return=false,active=true": {
+      "model": "copperworks:block/knight_portal_return"
+    },
+    "return=true": {
+      "model": "copperworks:block/knight_portal_return"
+    }
+  }
+}

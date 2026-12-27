@@ -1,0 +1,78 @@
+{
+  "result": "copperworks:motor",
+  "requires": "copperworks:assembler_panel",
+  "ink": 2,
+  "order": 6,
+  "materials": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "copperworks:iron_plate",
+      "count": 2
+    },
+    {
+      "item": "copperworks:copper_shaft",
+      "count": 1
+    }
+  ],
+  "points": [
+    [
+      34,
+      18
+    ],
+    [
+      64,
+      14
+    ],
+    [
+      106,
+      14
+    ],
+    [
+      116,
+      26
+    ],
+    [
+      140,
+      30
+    ],
+    [
+      140,
+      48
+    ],
+    [
+      116,
+      52
+    ],
+    [
+      106,
+      66
+    ],
+    [
+      76,
+      66
+    ],
+    [
+      72,
+      74
+    ],
+    [
+      44,
+      74
+    ],
+    [
+      34,
+      62
+    ],
+    [
+      24,
+      52
+    ],
+    [
+      24,
+      28
+    ]
+  ]
+}

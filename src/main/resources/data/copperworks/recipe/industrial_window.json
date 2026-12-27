@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "G": "minecraft:glass"
+  },
+  "pattern": [
+    "CGC",
+    "CGC"
+  ],
+  "result": {
+    "id": "copperworks:industrial_window",
+    "count": 8
+  }
+}

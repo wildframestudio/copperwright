@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/assembler",
+  "criteria": {
+    "has_motor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:motor"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:motor"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.motor.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.motor.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

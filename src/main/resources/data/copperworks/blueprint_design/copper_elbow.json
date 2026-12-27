@@ -1,0 +1,50 @@
+{
+  "result": "copperworks:copper_elbow",
+  "requires": "copperworks:copper_elbow",
+  "ink": 1,
+  "order": 1,
+  "materials": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4
+    },
+    {
+      "item": "copperworks:copper_plate",
+      "count": 1
+    }
+  ],
+  "points": [
+    [
+      30,
+      20
+    ],
+    [
+      60,
+      20
+    ],
+    [
+      60,
+      48
+    ],
+    [
+      130,
+      48
+    ],
+    [
+      130,
+      72
+    ],
+    [
+      44,
+      72
+    ],
+    [
+      36,
+      64
+    ],
+    [
+      30,
+      54
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "S": "copperworks:copper_shaft",
+    "G": "copperworks:copper_gearbox"
+  },
+  "pattern": [
+    "P P",
+    "SGS",
+    "P P"
+  ],
+  "result": {
+    "id": "copperworks:copper_multiplier"
+  }
+}

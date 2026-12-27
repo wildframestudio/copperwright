@@ -1,0 +1,19 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/elevator_motor"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/rotor_elevator_drum"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "copperworks:block/rotor_elevator_sheave"
+   }
+  ]
+ }
+}

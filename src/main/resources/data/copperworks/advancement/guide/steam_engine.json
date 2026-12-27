@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/water_wheel",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:steam_engine"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.steam_engine.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.steam_engine.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

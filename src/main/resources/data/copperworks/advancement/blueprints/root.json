@@ -1,0 +1,28 @@
+{
+  "parent": "copperworks:guide/blueprint_table",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:blueprint_table"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:blueprint_table"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.root.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.root.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": false
+  }
+}

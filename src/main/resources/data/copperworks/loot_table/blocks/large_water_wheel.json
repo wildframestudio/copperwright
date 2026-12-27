@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "copperworks:large_water_wheel",
+          "properties": {
+            "part": "12"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "copperworks:large_water_wheel"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "copperworks:blocks/large_water_wheel"
+}

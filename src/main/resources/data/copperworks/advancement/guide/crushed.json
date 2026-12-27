@@ -1,0 +1,56 @@
+{
+  "parent": "copperworks:guide/crusher",
+  "criteria": {
+    "has_crushed_copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:crushed_copper"
+          }
+        ]
+      }
+    },
+    "has_crushed_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:crushed_iron"
+          }
+        ]
+      }
+    },
+    "has_crushed_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:crushed_gold"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_crushed_copper",
+      "has_crushed_iron",
+      "has_crushed_gold"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:crushed_copper"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.crushed.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.crushed.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "S": "minecraft:smooth_stone",
+    "B": "minecraft:bricks"
+  },
+  "pattern": [
+    "SSS",
+    "BBB"
+  ],
+  "result": {
+    "id": "copperworks:station_floor",
+    "count": 6
+  }
+}

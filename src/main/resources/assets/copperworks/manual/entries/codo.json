@@ -1,0 +1,31 @@
+{
+ "category": "energia",
+ "icon": "copperworks:copper_elbow",
+ "order": 12,
+ "items": [
+  "copper_elbow",
+  "copper_gearbox"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_elbow",
+    "copper_gearbox"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.codo.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "gearbox",
+   "title": "manual.copperworks.entry.codo.2"
+  }
+ ],
+ "related": [
+  "eje",
+  "llave"
+ ]
+}

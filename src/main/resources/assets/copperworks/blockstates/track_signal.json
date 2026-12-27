@@ -1,0 +1,165 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "clear": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_green",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "clear": "false"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_red",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "copperworks:block/train/rail_hidden"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "clear": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_green"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "clear": "false"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_red"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "copperworks:block/train/rail_hidden"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "clear": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_green",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "clear": "false"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_red",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "copperworks:block/train/rail_hidden"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "clear": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_green",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "clear": "false"
+      },
+      "apply": {
+        "model": "copperworks:block/train/track_signal_lamp_red",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "copperworks:block/train/rail_hidden"
+      }
+    }
+  ]
+}

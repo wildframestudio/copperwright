@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_block",
+    "G": "minecraft:glass",
+    "B": "copperworks:copper_plate",
+    "T": "copperworks:air_tank",
+    "W": "copperworks:copper_gearbox"
+  },
+  "pattern": [
+    "C G",
+    "BTB",
+    "WCW"
+  ],
+  "result": {
+    "id": "copperworks:copper_locomotive",
+    "count": 1
+  }
+}

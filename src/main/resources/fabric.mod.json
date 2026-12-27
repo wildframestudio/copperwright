@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "copperworks",
+  "version": "${version}",
+  "name": "Copperwright",
+  "description": "Rusting copper machinery: water wheels, windmills and steam for rotation; a press, a crusher and an assembler; robots, a quarry, trains, a mechanical suit and a boss, the Copper Knight.",
+  "authors": [
+    "Miguel"
+  ],
+  "license": "MIT + Commons Clause",
+  "icon": "assets/copperworks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.copperworks.CopperWorks"
+    ],
+    "client": [
+      "dev.copperworks.client.CopperWorksClient"
+    ],
+    "jei_mod_plugin": [
+      "dev.copperworks.client.jei.CopperJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "copperworks.mixins.json",
+    {
+      "config": "copperworks.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

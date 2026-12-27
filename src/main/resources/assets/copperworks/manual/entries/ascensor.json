@@ -1,0 +1,35 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:elevator_motor",
+ "order": 26,
+ "items": [
+  "elevator_motor",
+  "elevator_rail",
+  "elevator_call"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "elevator_motor",
+    "elevator_rail",
+    "elevator_call"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ascensor.1"
+  },
+  {
+   "type": "data",
+   "item": "elevator_motor",
+   "title": "manual.copperworks.entry.ascensor.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "elevator",
+   "title": "manual.copperworks.entry.ascensor.3"
+  }
+ ],
+ "related": []
+}

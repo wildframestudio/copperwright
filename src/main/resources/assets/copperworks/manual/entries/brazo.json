@@ -1,0 +1,29 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:copper_arm",
+ "order": 23,
+ "items": [
+  "copper_arm"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_arm"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.brazo.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_arm",
+   "title": "manual.copperworks.entry.brazo.2"
+  }
+ ],
+ "related": [
+  "cinta",
+  "emparejador"
+ ]
+}

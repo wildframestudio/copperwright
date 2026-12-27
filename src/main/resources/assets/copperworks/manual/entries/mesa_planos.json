@@ -1,0 +1,31 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:blueprint_table",
+ "order": 19,
+ "items": [
+  "blueprint_table",
+  "blueprint_blank",
+  "blueprint"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "blueprint_table",
+    "blueprint_blank"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.mesa_planos.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "blueprint_table",
+   "title": "manual.copperworks.entry.mesa_planos.2"
+  }
+ ],
+ "related": [
+  "ensambladora"
+ ]
+}

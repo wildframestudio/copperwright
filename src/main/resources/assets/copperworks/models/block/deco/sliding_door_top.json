@@ -1,0 +1,79 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "sliding_door_top": "copperworks:block/deco/sliding_door_top",
+    "sliding_door_edge": "copperworks:block/deco/sliding_door_edge",
+    "particle": "copperworks:block/deco/sliding_door_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#sliding_door_top"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#sliding_door_top"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "texture": "#sliding_door_edge"
+        },
+        "west": {
+          "uv": [
+            13,
+            0,
+            16,
+            16
+          ],
+          "texture": "#sliding_door_edge"
+        },
+        "up": {
+          "uv": [
+            0,
+            13,
+            16,
+            16
+          ],
+          "texture": "#sliding_door_edge"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            3
+          ],
+          "texture": "#sliding_door_edge"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

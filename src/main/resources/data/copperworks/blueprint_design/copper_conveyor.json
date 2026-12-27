@@ -1,0 +1,50 @@
+{
+  "result": "copperworks:copper_conveyor",
+  "requires": "copperworks:copper_conveyor",
+  "ink": 1,
+  "order": 3,
+  "materials": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4
+    },
+    {
+      "item": "minecraft:dried_kelp",
+      "count": 4
+    }
+  ],
+  "points": [
+    [
+      24,
+      30
+    ],
+    [
+      40,
+      20
+    ],
+    [
+      120,
+      20
+    ],
+    [
+      136,
+      30
+    ],
+    [
+      140,
+      44
+    ],
+    [
+      124,
+      58
+    ],
+    [
+      36,
+      58
+    ],
+    [
+      20,
+      44
+    ]
+  ]
+}

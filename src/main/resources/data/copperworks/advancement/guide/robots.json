@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:robot_beacon"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.robots.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.robots.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "copperworks:gui/guide/bg_robots"
+  }
+}

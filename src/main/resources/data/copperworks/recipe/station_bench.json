@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "S": "minecraft:spruce_slab",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "SSS",
+    "I I"
+  ],
+  "result": {
+    "id": "copperworks:station_bench",
+    "count": 2
+  }
+}

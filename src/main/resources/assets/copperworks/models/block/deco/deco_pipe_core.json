@@ -1,0 +1,78 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "deco_pipe_flange": "copperworks:block/deco/deco_pipe_flange",
+    "particle": "copperworks:block/deco/deco_pipe_flange"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        },
+        "east": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        },
+        "west": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        },
+        "down": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#deco_pipe_flange"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

@@ -1,0 +1,32 @@
+{
+ "variants": {
+  "axis=z,oxidation=0": {
+   "model": "copperworks:block/steam_engine"
+  },
+  "axis=z,oxidation=1": {
+   "model": "copperworks:block/steam_engine_ox1"
+  },
+  "axis=z,oxidation=2": {
+   "model": "copperworks:block/steam_engine_ox2"
+  },
+  "axis=z,oxidation=3": {
+   "model": "copperworks:block/steam_engine_ox3"
+  },
+  "axis=x,oxidation=0": {
+   "model": "copperworks:block/steam_engine",
+   "y": 90
+  },
+  "axis=x,oxidation=1": {
+   "model": "copperworks:block/steam_engine_ox1",
+   "y": 90
+  },
+  "axis=x,oxidation=2": {
+   "model": "copperworks:block/steam_engine_ox2",
+   "y": 90
+  },
+  "axis=x,oxidation=3": {
+   "model": "copperworks:block/steam_engine_ox3",
+   "y": 90
+  }
+ }
+}

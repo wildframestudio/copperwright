@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "copperworks:copper_conveyor",
+    "copperworks:copper_conveyor",
+    "copperworks:copper_conveyor",
+    "copperworks:copper_plate"
+  ],
+  "result": {
+    "id": "copperworks:belt_merger",
+    "count": 1
+  }
+}

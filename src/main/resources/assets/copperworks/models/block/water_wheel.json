@@ -1,0 +1,78 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "0": "copperworks:block/water_wheel",
+  "particle": "copperworks:block/water_wheel"
+ },
+ "elements": [
+  {
+   "name": "axle",
+   "from": [
+    6,
+    6,
+    0
+   ],
+   "to": [
+    10,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      11,
+      5,
+      13
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8,
+      3,
+      16,
+      5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      3,
+      11,
+      5,
+      13
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      8,
+      3,
+      16,
+      5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11,
+      0,
+      13,
+      8
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11,
+      0,
+      13,
+      8
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

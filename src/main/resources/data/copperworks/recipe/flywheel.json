@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "minecraft:copper_block",
+    "P": "copperworks:iron_plate",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "CPC",
+    "PSP",
+    "CPC"
+  ],
+  "result": {
+    "id": "copperworks:flywheel"
+  }
+}

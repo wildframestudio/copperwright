@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/adventure",
+  "criteria": {
+    "has_broken_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:broken_sword"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:broken_sword"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.broken_sword.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.broken_sword.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

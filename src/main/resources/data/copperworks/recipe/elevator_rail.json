@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "CSC",
+    "C C",
+    "CSC"
+  ],
+  "result": {
+    "id": "copperworks:elevator_rail",
+    "count": 8
+  }
+}

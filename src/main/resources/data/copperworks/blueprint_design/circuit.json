@@ -1,0 +1,86 @@
+{
+  "result": "copperworks:circuit",
+  "requires": "copperworks:assembler_panel",
+  "ink": 2,
+  "order": 7,
+  "materials": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 2
+    },
+    {
+      "item": "copperworks:gold_plate",
+      "count": 1
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 8
+    }
+  ],
+  "points": [
+    [
+      40,
+      14
+    ],
+    [
+      60,
+      6
+    ],
+    [
+      72,
+      14
+    ],
+    [
+      92,
+      14
+    ],
+    [
+      104,
+      6
+    ],
+    [
+      124,
+      14
+    ],
+    [
+      124,
+      30
+    ],
+    [
+      142,
+      36
+    ],
+    [
+      142,
+      46
+    ],
+    [
+      124,
+      52
+    ],
+    [
+      124,
+      68
+    ],
+    [
+      96,
+      68
+    ],
+    [
+      86,
+      76
+    ],
+    [
+      66,
+      68
+    ],
+    [
+      40,
+      68
+    ],
+    [
+      20,
+      40
+    ]
+  ]
+}

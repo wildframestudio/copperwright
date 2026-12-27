@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "copperworks:iron_plate",
+    "P": "minecraft:piston",
+    "S": "copperworks:copper_shaft",
+    "C": "minecraft:copper_block"
+  },
+  "pattern": [
+    "IPI",
+    "CSC",
+    "III"
+  ],
+  "result": {
+    "id": "copperworks:steam_engine"
+  }
+}

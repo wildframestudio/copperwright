@@ -1,0 +1,964 @@
+{
+ "variants": {
+  "facing=north,oxidation=0,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=0,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=1,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=1,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=2,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=2,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=3,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=3,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=0,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=0,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=1,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=1,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=2,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=2,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=3,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=3,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=0,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=0,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=1,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=1,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=2,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=2,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=3,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=3,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=0,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=0,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=1,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=1,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=2,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=2,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=3,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=3,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=0,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=0,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=1,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=1,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=2,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=2,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=3,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=3,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=0,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=0,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=1,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=1,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=2,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=2,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=3,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=3,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=0,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=0,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered"
+  },
+  "facing=north,oxidation=1,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=1,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1"
+  },
+  "facing=north,oxidation=2,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=2,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2"
+  },
+  "facing=north,oxidation=3,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=3,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3"
+  },
+  "facing=north,oxidation=0,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=0,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher"
+  },
+  "facing=north,oxidation=1,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=1,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1"
+  },
+  "facing=north,oxidation=2,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=2,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2"
+  },
+  "facing=north,oxidation=3,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=north,oxidation=3,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3"
+  },
+  "facing=east,oxidation=0,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=0,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=1,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=2,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=east,oxidation=3,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 90
+  },
+  "facing=south,oxidation=0,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=0,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=1,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=2,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=south,oxidation=3,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 180
+  },
+  "facing=west,oxidation=0,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=0,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=0,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=0,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=0,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=1,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=1,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=1,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=1,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=2,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=2,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=2,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=2,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=3,waxed=true,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=3,waxed=false,working=true": {
+   "model": "copperworks:block/crusher_powered_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=0,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=1,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=2,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=3,waxed=true,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  },
+  "facing=west,oxidation=3,power=3,waxed=false,working=false": {
+   "model": "copperworks:block/crusher_ox3",
+   "y": 270
+  }
+ }
+}

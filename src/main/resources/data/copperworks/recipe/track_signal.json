@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "R": "minecraft:redstone_torch",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "CRC",
+    " I ",
+    " I "
+  ],
+  "result": {
+    "id": "copperworks:track_signal",
+    "count": 2
+  }
+}

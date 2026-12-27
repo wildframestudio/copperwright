@@ -1,0 +1,32 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "safety_stripe": "copperworks:block/train/safety_stripe",
+  "particle": "copperworks:block/train/safety_stripe"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    16.02,
+    1
+   ],
+   "to": [
+    16,
+    16.02,
+    3
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      1,
+      16,
+      3
+     ],
+     "texture": "#safety_stripe"
+    }
+   }
+  }
+ ]
+}

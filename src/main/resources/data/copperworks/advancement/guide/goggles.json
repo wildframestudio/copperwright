@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/root",
+  "criteria": {
+    "has_copper_goggles": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_goggles"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_goggles"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.goggles.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.goggles.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

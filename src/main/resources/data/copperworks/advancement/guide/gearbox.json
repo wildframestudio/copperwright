@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/elbow",
+  "criteria": {
+    "has_copper_gearbox": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_gearbox"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_gearbox"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.gearbox.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.gearbox.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

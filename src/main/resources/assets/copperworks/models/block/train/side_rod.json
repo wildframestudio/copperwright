@@ -1,0 +1,364 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "rod": "copperworks:block/train/rod",
+  "axlebox": "copperworks:block/train/axlebox",
+  "particle": "copperworks:block/train/rod"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    6.5,
+    -12
+   ],
+   "to": [
+    9,
+    9.5,
+    0
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      6.5,
+      12,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "west": {
+     "uv": [
+      4,
+      6.5,
+      16,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "up": {
+     "uv": [
+      7,
+      4,
+      9,
+      16
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      7,
+      0,
+      9,
+      12
+     ],
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    6.5,
+    0
+   ],
+   "to": [
+    9,
+    9.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      6.5,
+      16,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "west": {
+     "uv": [
+      0,
+      6.5,
+      16,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "up": {
+     "uv": [
+      7,
+      0,
+      9,
+      16
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      7,
+      0,
+      9,
+      16
+     ],
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    6.5,
+    16
+   ],
+   "to": [
+    9,
+    9.5,
+    28
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      4,
+      6.5,
+      16,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "west": {
+     "uv": [
+      0,
+      6.5,
+      12,
+      9.5
+     ],
+     "texture": "#rod"
+    },
+    "up": {
+     "uv": [
+      7,
+      0,
+      9,
+      12
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      7,
+      4,
+      9,
+      16
+     ],
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    5,
+    -16
+   ],
+   "to": [
+    9.5,
+    11,
+    -12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5,
+      5,
+      9.5,
+      11
+     ],
+     "texture": "#rod"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      5,
+      9.5,
+      11
+     ],
+     "texture": "#rod"
+    },
+    "east": {
+     "uv": [
+      12,
+      5,
+      16,
+      11
+     ],
+     "texture": "#axlebox"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      4,
+      11
+     ],
+     "texture": "#axlebox"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      4
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      16
+     ],
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    5,
+    28
+   ],
+   "to": [
+    9.5,
+    11,
+    32
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5,
+      5,
+      9.5,
+      11
+     ],
+     "texture": "#rod"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      5,
+      9.5,
+      11
+     ],
+     "texture": "#rod"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      4,
+      11
+     ],
+     "texture": "#axlebox"
+    },
+    "west": {
+     "uv": [
+      12,
+      5,
+      16,
+      11
+     ],
+     "texture": "#axlebox"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      12,
+      9.5,
+      16
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      0,
+      9.5,
+      4
+     ],
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    5.5,
+    6
+   ],
+   "to": [
+    9.5,
+    10.5,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5,
+      5.5,
+      9.5,
+      10.5
+     ],
+     "texture": "#rod"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      5.5,
+      9.5,
+      10.5
+     ],
+     "texture": "#rod"
+    },
+    "east": {
+     "uv": [
+      6,
+      5.5,
+      10,
+      10.5
+     ],
+     "texture": "#axlebox"
+    },
+    "west": {
+     "uv": [
+      6,
+      5.5,
+      10,
+      10.5
+     ],
+     "texture": "#axlebox"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      6,
+      9.5,
+      10
+     ],
+     "texture": "#rod"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      6,
+      9.5,
+      10
+     ],
+     "texture": "#rod"
+    }
+   }
+  }
+ ]
+}

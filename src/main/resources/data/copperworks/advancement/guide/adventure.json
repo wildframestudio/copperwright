@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_locomotive"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.adventure.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.adventure.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "copperworks:gui/guide/bg_trenes"
+  }
+}

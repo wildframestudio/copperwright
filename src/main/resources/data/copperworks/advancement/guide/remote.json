@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/regulator",
+  "criteria": {
+    "has_regulator_remote": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:regulator_remote"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:regulator_remote"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.remote.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.remote.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

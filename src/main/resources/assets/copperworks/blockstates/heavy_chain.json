@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "copperworks:block/deco/heavy_chain"
+    },
+    "axis=z": {
+      "model": "copperworks:block/deco/heavy_chain",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "copperworks:block/deco/heavy_chain",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_mid"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_left"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "0",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_right"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "0",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_mid"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_left"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "1",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_right"
+      },
+      "when": {
+        "facing": "north",
+        "lift": "1",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_left"
+      },
+      "when": {
+        "facing": "north",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_right"
+      },
+      "when": {
+        "facing": "north",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_roll"
+      },
+      "when": {
+        "facing": "north",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_mid",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_left",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "0",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_right",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "0",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_mid",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_left",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "1",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_right",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lift": "1",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_left",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_right",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_roll",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_mid",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_left",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "0",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_right",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "0",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_mid",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_left",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "1",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_right",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lift": "1",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_left",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_right",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_roll",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "top": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_mid",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "0"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_left",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "0",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_closed_fill_right",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "0",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_mid",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_left",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "1",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_half_fill_right",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lift": "1",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_left",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_open_right",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "right": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/shutter_roll",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "top": "true"
+      }
+    }
+  ]
+}

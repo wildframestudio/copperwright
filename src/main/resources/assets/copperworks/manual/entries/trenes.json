@@ -1,0 +1,59 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:copper_locomotive",
+ "order": 27,
+ "items": [
+  "copper_rail",
+  "copper_switch_rail",
+  "copper_detector_rail",
+  "copper_brake_rail",
+  "copper_locomotive"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_rail",
+    "copper_locomotive"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.trenes.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_locomotive",
+   "title": "manual.copperworks.entry.trenes.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_switch_rail",
+    "copper_detector_rail",
+    "copper_brake_rail"
+   ],
+   "title": "manual.copperworks.entry.trenes.3"
+  },
+  {
+   "type": "assembly",
+   "scene": "train",
+   "title": "manual.copperworks.entry.trenes.4"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.trenes.5",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/train_ride",
+     "text": "manual.copperworks.entry.trenes.6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "vagones",
+  "estacion",
+  "aire"
+ ]
+}

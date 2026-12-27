@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "copperworks:knight_essence_4",
+      "count": 1
+    },
+    {
+      "item": "minecraft:copper_block",
+      "count": 8
+    },
+    {
+      "item": "minecraft:netherite_chestplate",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "copperworks:knight_chestplate",
+    "count": 1
+  },
+  "time": 400
+}

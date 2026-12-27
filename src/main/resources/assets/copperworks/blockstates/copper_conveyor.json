@@ -1,0 +1,4256 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_1_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_1_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_1_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_2_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_2_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_2_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_flat_3_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "up",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_up_3_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "down",
+        "turn": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_down_3_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "north",
+        "oxidation": "0"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket"
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "east",
+        "oxidation": "0"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "south",
+        "oxidation": "0"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "west",
+        "oxidation": "0"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "north",
+        "oxidation": "1"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox1"
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "east",
+        "oxidation": "1"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "south",
+        "oxidation": "1"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "west",
+        "oxidation": "1"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "north",
+        "oxidation": "2"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox2"
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "east",
+        "oxidation": "2"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "south",
+        "oxidation": "2"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "west",
+        "oxidation": "2"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "north",
+        "oxidation": "3"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox3"
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "east",
+        "oxidation": "3"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "south",
+        "oxidation": "3"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lead": "true",
+        "facing": "west",
+        "oxidation": "3"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_shaft_socket_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_1_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_2_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "left"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_left_3_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox3"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "0",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "1",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_1_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "2",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_2_ox3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "0",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "1",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "2",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "power": "3",
+        "oxidation": "3",
+        "slope": "flat",
+        "turn": "right"
+      },
+      "apply": {
+        "model": "copperworks:block/belt_curve_right_3_ox3",
+        "y": 270
+      }
+    }
+  ]
+}

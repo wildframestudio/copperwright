@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:crusher"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.factory.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.factory.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "copperworks:gui/guide/bg_fabrica"
+  }
+}

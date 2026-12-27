@@ -1,0 +1,37 @@
+{
+ "category": "decoracion",
+ "icon": "copperworks:industrial_lamp",
+ "order": 48,
+ "items": [
+  "industrial_lamp",
+  "factory_crate",
+  "factory_barrel",
+  "sliding_door",
+  "deco_gear",
+  "deco_pipe",
+  "deco_valve_pipe",
+  "pressure_gauge",
+  "wall_dial",
+  "chimney",
+  "roller_shutter",
+  "ceiling_hook"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "factory_crate",
+    "factory_barrel",
+    "industrial_lamp",
+    "sliding_door"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.funcionales.1"
+  }
+ ],
+ "related": [
+  "bloques"
+ ]
+}

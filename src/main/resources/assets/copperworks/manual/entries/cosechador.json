@@ -1,0 +1,34 @@
+{
+ "category": "robots",
+ "icon": "minecraft:iron_hoe",
+ "order": 37,
+ "items": [],
+ "pages": [
+  {
+   "type": "creature",
+   "entity": "harvester_robot"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.cosechador.1"
+  },
+  {
+   "type": "machine",
+   "machine": "robot",
+   "robot": "harvester",
+   "title": "manual.copperworks.entry.cosechador.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "upgrade_fertilize",
+    "upgrade_sickle"
+   ],
+   "title": "manual.copperworks.entry.cosechador.3"
+  }
+ ],
+ "related": [
+  "baliza",
+  "mejoras"
+ ]
+}

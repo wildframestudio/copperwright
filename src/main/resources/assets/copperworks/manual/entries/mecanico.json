@@ -1,0 +1,33 @@
+{
+ "category": "robots",
+ "icon": "copperworks:copper_wrench",
+ "order": 39,
+ "items": [],
+ "pages": [
+  {
+   "type": "creature",
+   "entity": "mechanic_robot"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.mecanico.1"
+  },
+  {
+   "type": "machine",
+   "machine": "robot",
+   "robot": "mechanic",
+   "title": "manual.copperworks.entry.mecanico.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "upgrade_fast_repair"
+   ],
+   "title": "manual.copperworks.entry.mecanico.3"
+  }
+ ],
+ "related": [
+  "baliza",
+  "mejoras"
+ ]
+}

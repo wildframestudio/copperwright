@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "copperworks:block/copper_multiplier"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "copperworks:block/multiplier_gear_big"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "copperworks:block/multiplier_gear_small"
+      }
+    ]
+  }
+}

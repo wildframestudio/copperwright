@@ -1,0 +1,24 @@
+{
+ "category": "robots",
+ "icon": "copperworks:robot_beacon",
+ "order": 35,
+ "items": [
+  "robot_beacon"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "robot_beacon"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.baliza.1"
+  }
+ ],
+ "related": [
+  "base",
+  "limpiador"
+ ]
+}

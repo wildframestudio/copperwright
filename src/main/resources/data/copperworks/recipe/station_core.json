@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "C": "copperworks:copper_plate",
+  "S": "minecraft:oak_sign",
+  "L": "minecraft:redstone_lamp"
+ },
+ "pattern": [
+  " L ",
+  "CSC",
+  "CCC"
+ ],
+ "result": {
+  "id": "copperworks:station_core",
+  "count": 1
+ }
+}

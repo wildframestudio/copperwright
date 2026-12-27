@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "G": "minecraft:glass"
+  },
+  "pattern": [
+    " P ",
+    "PGP",
+    " P "
+  ],
+  "result": {
+    "id": "copperworks:air_tank",
+    "count": 1
+  }
+}

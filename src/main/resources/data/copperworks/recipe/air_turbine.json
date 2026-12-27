@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "copperworks:iron_plate",
+    "P": "copperworks:copper_plate",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "IPI",
+    "PSP",
+    "IPI"
+  ],
+  "result": {
+    "id": "copperworks:air_turbine"
+  }
+}

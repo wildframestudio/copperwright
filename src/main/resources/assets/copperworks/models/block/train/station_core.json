@@ -1,0 +1,139 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "platform_side": "copperworks:block/train/platform_side",
+  "platform_plain": "copperworks:block/train/platform_plain",
+  "brass": "copperworks:block/train/brass",
+  "station_emblem": "copperworks:block/train/station_emblem",
+  "particle": "copperworks:block/train/platform_plain"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_side"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_side"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_side"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_side"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_plain"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#platform_plain"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    16,
+    4
+   ],
+   "to": [
+    12,
+    16.5,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      15.5,
+      12,
+      16
+     ],
+     "texture": "#brass"
+    },
+    "south": {
+     "uv": [
+      4,
+      15.5,
+      12,
+      16
+     ],
+     "texture": "#brass"
+    },
+    "east": {
+     "uv": [
+      4,
+      15.5,
+      12,
+      16
+     ],
+     "texture": "#brass"
+    },
+    "west": {
+     "uv": [
+      4,
+      15.5,
+      12,
+      16
+     ],
+     "texture": "#brass"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#station_emblem"
+    }
+   }
+  }
+ ]
+}

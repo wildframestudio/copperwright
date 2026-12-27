@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/wax",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_axe"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.scrape.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.scrape.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

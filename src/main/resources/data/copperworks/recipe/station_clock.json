@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:clock",
+    "copperworks:copper_plate"
+  ],
+  "result": {
+    "id": "copperworks:station_clock",
+    "count": 1
+  }
+}

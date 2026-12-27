@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "copperworks:copper_plate",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "N",
+    "P",
+    "P"
+  ],
+  "result": {
+    "id": "copperworks:route_sheet",
+    "count": 1
+  }
+}

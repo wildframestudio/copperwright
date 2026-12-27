@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:guide/conveyor",
+  "criteria": {
+    "has_belt_splitter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:belt_splitter"
+          }
+        ]
+      }
+    },
+    "has_belt_merger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:belt_merger"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_belt_splitter",
+      "has_belt_merger"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:belt_splitter"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.splitter.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.splitter.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "signal_lens_green": "copperworks:block/train/signal_lens_green",
+  "particle": "copperworks:block/train/signal_lens_green"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    17,
+    9.06
+   ],
+   "to": [
+    9,
+    19,
+    9.06
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "texture": "#signal_lens_green"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "texture": "#signal_lens_green"
+    }
+   }
+  }
+ ]
+}

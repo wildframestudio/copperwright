@@ -1,0 +1,20 @@
+{
+ "category": "inicio",
+ "icon": "copperworks:copper_manual",
+ "order": 0,
+ "items": [],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.bienvenida.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.bienvenida.2"
+  }
+ ],
+ "related": [
+  "giro",
+  "primeros_pasos"
+ ]
+}

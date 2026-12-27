@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "T": "copperworks:water_pipe"
+  },
+  "pattern": [
+    " P ",
+    "TTP"
+  ],
+  "result": {
+    "id": "copperworks:water_tap",
+    "count": 1
+  }
+}

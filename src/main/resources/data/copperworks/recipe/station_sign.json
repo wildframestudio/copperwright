@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:oak_sign",
+    "copperworks:copper_plate"
+  ],
+  "result": {
+    "id": "copperworks:station_sign",
+    "count": 1
+  }
+}

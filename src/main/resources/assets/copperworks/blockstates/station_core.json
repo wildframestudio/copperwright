@@ -1,0 +1,130 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "copperworks:block/train/station_core"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip"
+      }
+    },
+    {
+      "when": {
+        "stripe": "north",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_stripe"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "stripe": "east",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_stripe",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "stripe": "south",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_stripe",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "stripe": "west",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_stripe",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "west": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip_corner"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "north": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip_corner",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip_corner",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "south": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/station_floor_lip_corner",
+        "y": 270
+      }
+    }
+  ]
+}

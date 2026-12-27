@@ -1,0 +1,56 @@
+{
+  "parent": "copperworks:guide/quarry",
+  "criteria": {
+    "has_upgrade_diamond_bit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_diamond_bit"
+          }
+        ]
+      }
+    },
+    "has_upgrade_silk_touch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_silk_touch"
+          }
+        ]
+      }
+    },
+    "has_upgrade_crusher": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_upgrade_diamond_bit",
+      "has_upgrade_silk_touch",
+      "has_upgrade_crusher"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:upgrade_diamond_bit"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.quarry_upgrade.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.quarry_upgrade.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

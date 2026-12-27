@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:redstone",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "CGC",
+    "RSR",
+    "CCC"
+  ],
+  "result": {
+    "id": "copperworks:assembler_panel"
+  }
+}

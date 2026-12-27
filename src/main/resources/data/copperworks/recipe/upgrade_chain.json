@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "minecraft:copper_block",
+    "G": "copperworks:copper_gearbox"
+  },
+  "pattern": [
+    "DBD",
+    "BGB",
+    "DBD"
+  ],
+  "result": {
+    "id": "copperworks:upgrade_chain"
+  }
+}

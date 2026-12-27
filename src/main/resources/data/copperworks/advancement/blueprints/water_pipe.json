@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/root",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:water_pipe"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:water_pipe"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:water_pipe"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.water_pipe.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.water_pipe.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/beacon",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:brush"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.cleaner.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.cleaner.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

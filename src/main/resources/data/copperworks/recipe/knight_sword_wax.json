@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "copperworks:knight_sword",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:knight_sword",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

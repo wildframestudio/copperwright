@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "copperworks:knight_chestplate",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:knight_chestplate",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

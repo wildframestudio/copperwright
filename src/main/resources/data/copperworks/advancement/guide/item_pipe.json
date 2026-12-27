@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/conveyor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:item_pipe"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:item_pipe"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.item_pipe.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.item_pipe.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

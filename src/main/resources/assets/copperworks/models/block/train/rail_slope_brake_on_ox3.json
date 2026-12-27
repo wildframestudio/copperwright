@@ -1,0 +1,6 @@
+{
+  "parent": "copperworks:block/train/rail_slope_brake_on",
+  "textures": {
+    "rail_steel": "copperworks:block/train/rail_steel_3"
+  }
+}

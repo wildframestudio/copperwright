@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "#minecraft:planks",
+    "C": "minecraft:copper_ingot",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "PCP",
+    "CSC",
+    "PCP"
+  ],
+  "result": {
+    "id": "copperworks:copper_gearbox"
+  }
+}

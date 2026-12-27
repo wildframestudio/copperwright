@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_gearbox"
+  },
+  "oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_gearbox"
+  },
+  "oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_gearbox_ox1"
+  },
+  "oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_gearbox_ox1"
+  },
+  "oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_gearbox_ox2"
+  },
+  "oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_gearbox_ox2"
+  },
+  "oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_gearbox_ox3"
+  },
+  "oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_gearbox_ox3"
+  }
+ }
+}

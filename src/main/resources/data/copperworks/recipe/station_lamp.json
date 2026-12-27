@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "minecraft:lantern",
+    "B": "minecraft:iron_bars"
+  },
+  "pattern": [
+    "L",
+    "B",
+    "B"
+  ],
+  "result": {
+    "id": "copperworks:station_lamp",
+    "count": 2
+  }
+}

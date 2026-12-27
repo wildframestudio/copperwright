@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "copperworks:copper_plate",
+    "minecraft:glass_pane"
+  ],
+  "result": {
+    "id": "copperworks:pressure_gauge",
+    "count": 2
+  }
+}

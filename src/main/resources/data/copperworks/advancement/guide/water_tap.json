@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/water_tank",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:water_tap"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:water_tap"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.water_tap.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.water_tap.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

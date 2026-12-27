@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "oxidation=0": {
+   "model": "copperworks:block/copper_elbow"
+  },
+  "oxidation=1": {
+   "model": "copperworks:block/copper_elbow_ox1"
+  },
+  "oxidation=2": {
+   "model": "copperworks:block/copper_elbow_ox2"
+  },
+  "oxidation=3": {
+   "model": "copperworks:block/copper_elbow_ox3"
+  }
+ }
+}

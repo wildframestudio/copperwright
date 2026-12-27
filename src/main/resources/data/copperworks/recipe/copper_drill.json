@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "G": "copperworks:copper_gearbox",
+    "P": "minecraft:iron_pickaxe",
+    "M": "copperworks:motor"
+  },
+  "pattern": [
+    "CMC",
+    "CGC",
+    "CPC"
+  ],
+  "result": {
+    "id": "copperworks:copper_drill"
+  }
+}

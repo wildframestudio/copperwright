@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/root",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:assembler_panel"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:assembler_panel"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:motor"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.motor.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.motor.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

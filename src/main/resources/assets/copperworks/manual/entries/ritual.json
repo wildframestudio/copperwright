@@ -1,0 +1,30 @@
+{
+ "category": "jefes",
+ "icon": "copperworks:broken_sword",
+ "order": 51,
+ "items": [
+  "broken_sword"
+ ],
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "broken_sword"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ritual.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ritual.2"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ritual.3"
+  }
+ ],
+ "related": [
+  "combate"
+ ],
+ "unlock": "copperworks:guide/broken_sword"
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/steam_engine",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:air_turbine"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.air_turbine.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.air_turbine.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

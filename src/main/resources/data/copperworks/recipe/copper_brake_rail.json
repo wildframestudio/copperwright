@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "S": "minecraft:stick",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "C C",
+    "CSC",
+    "CRC"
+  ],
+  "result": {
+    "id": "copperworks:copper_brake_rail",
+    "count": 6
+  }
+}

@@ -1,0 +1,484 @@
+{
+ "variants": {
+  "facing=north,hospital=false,lamp=0,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_idle"
+  },
+  "facing=north,hospital=true,lamp=0,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_idle"
+  },
+  "facing=east,hospital=false,lamp=0,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_idle",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=0,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_idle",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=0,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_idle",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=0,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_idle",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=0,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_idle",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=0,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_idle",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=1,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_work"
+  },
+  "facing=north,hospital=true,lamp=1,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_work"
+  },
+  "facing=east,hospital=false,lamp=1,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_work",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=1,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_work",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=1,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_work",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=1,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_work",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=1,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_work",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=1,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_work",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=2,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_dead"
+  },
+  "facing=north,hospital=true,lamp=2,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_dead"
+  },
+  "facing=east,hospital=false,lamp=2,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_dead",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=2,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_dead",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=2,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_dead",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=2,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_dead",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=2,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_dead",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=2,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_dead",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=3,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_off"
+  },
+  "facing=north,hospital=true,lamp=3,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_off"
+  },
+  "facing=east,hospital=false,lamp=3,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_off",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=3,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_off",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=3,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_off",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=3,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_off",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=3,oxidation=0": {
+   "model": "copperworks:block/robot_beacon_off",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=3,oxidation=0": {
+   "model": "copperworks:block/hospital_beacon_off",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=0,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_idle_ox1"
+  },
+  "facing=north,hospital=true,lamp=0,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_idle_ox1"
+  },
+  "facing=east,hospital=false,lamp=0,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_idle_ox1",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=0,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_idle_ox1",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=0,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_idle_ox1",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=0,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_idle_ox1",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=0,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_idle_ox1",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=0,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_idle_ox1",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=1,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_work_ox1"
+  },
+  "facing=north,hospital=true,lamp=1,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_work_ox1"
+  },
+  "facing=east,hospital=false,lamp=1,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_work_ox1",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=1,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_work_ox1",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=1,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_work_ox1",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=1,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_work_ox1",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=1,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_work_ox1",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=1,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_work_ox1",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=2,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_dead_ox1"
+  },
+  "facing=north,hospital=true,lamp=2,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_dead_ox1"
+  },
+  "facing=east,hospital=false,lamp=2,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_dead_ox1",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=2,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_dead_ox1",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=2,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_dead_ox1",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=2,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_dead_ox1",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=2,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_dead_ox1",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=2,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_dead_ox1",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=3,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_off_ox1"
+  },
+  "facing=north,hospital=true,lamp=3,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_off_ox1"
+  },
+  "facing=east,hospital=false,lamp=3,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_off_ox1",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=3,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_off_ox1",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=3,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_off_ox1",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=3,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_off_ox1",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=3,oxidation=1": {
+   "model": "copperworks:block/robot_beacon_off_ox1",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=3,oxidation=1": {
+   "model": "copperworks:block/hospital_beacon_off_ox1",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=0,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_idle_ox2"
+  },
+  "facing=north,hospital=true,lamp=0,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_idle_ox2"
+  },
+  "facing=east,hospital=false,lamp=0,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_idle_ox2",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=0,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_idle_ox2",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=0,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_idle_ox2",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=0,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_idle_ox2",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=0,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_idle_ox2",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=0,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_idle_ox2",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=1,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_work_ox2"
+  },
+  "facing=north,hospital=true,lamp=1,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_work_ox2"
+  },
+  "facing=east,hospital=false,lamp=1,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_work_ox2",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=1,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_work_ox2",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=1,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_work_ox2",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=1,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_work_ox2",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=1,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_work_ox2",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=1,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_work_ox2",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=2,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_dead_ox2"
+  },
+  "facing=north,hospital=true,lamp=2,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_dead_ox2"
+  },
+  "facing=east,hospital=false,lamp=2,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_dead_ox2",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=2,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_dead_ox2",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=2,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_dead_ox2",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=2,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_dead_ox2",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=2,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_dead_ox2",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=2,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_dead_ox2",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=3,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_off_ox2"
+  },
+  "facing=north,hospital=true,lamp=3,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_off_ox2"
+  },
+  "facing=east,hospital=false,lamp=3,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_off_ox2",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=3,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_off_ox2",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=3,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_off_ox2",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=3,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_off_ox2",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=3,oxidation=2": {
+   "model": "copperworks:block/robot_beacon_off_ox2",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=3,oxidation=2": {
+   "model": "copperworks:block/hospital_beacon_off_ox2",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=0,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_idle_ox3"
+  },
+  "facing=north,hospital=true,lamp=0,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_idle_ox3"
+  },
+  "facing=east,hospital=false,lamp=0,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_idle_ox3",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=0,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_idle_ox3",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=0,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_idle_ox3",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=0,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_idle_ox3",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=0,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_idle_ox3",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=0,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_idle_ox3",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=1,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_work_ox3"
+  },
+  "facing=north,hospital=true,lamp=1,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_work_ox3"
+  },
+  "facing=east,hospital=false,lamp=1,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_work_ox3",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=1,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_work_ox3",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=1,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_work_ox3",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=1,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_work_ox3",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=1,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_work_ox3",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=1,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_work_ox3",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=2,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_dead_ox3"
+  },
+  "facing=north,hospital=true,lamp=2,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_dead_ox3"
+  },
+  "facing=east,hospital=false,lamp=2,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_dead_ox3",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=2,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_dead_ox3",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=2,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_dead_ox3",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=2,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_dead_ox3",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=2,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_dead_ox3",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=2,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_dead_ox3",
+   "y": 270
+  },
+  "facing=north,hospital=false,lamp=3,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_off_ox3"
+  },
+  "facing=north,hospital=true,lamp=3,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_off_ox3"
+  },
+  "facing=east,hospital=false,lamp=3,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_off_ox3",
+   "y": 90
+  },
+  "facing=east,hospital=true,lamp=3,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_off_ox3",
+   "y": 90
+  },
+  "facing=south,hospital=false,lamp=3,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_off_ox3",
+   "y": 180
+  },
+  "facing=south,hospital=true,lamp=3,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_off_ox3",
+   "y": 180
+  },
+  "facing=west,hospital=false,lamp=3,oxidation=3": {
+   "model": "copperworks:block/robot_beacon_off_ox3",
+   "y": 270
+  },
+  "facing=west,hospital=true,lamp=3,oxidation=3": {
+   "model": "copperworks:block/hospital_beacon_off_ox3",
+   "y": 270
+  }
+ }
+}

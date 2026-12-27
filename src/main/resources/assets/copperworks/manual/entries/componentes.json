@@ -1,0 +1,72 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:motor",
+ "order": 21,
+ "items": [
+  "motor",
+  "circuit",
+  "robot_core"
+ ],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.componentes.1"
+  },
+  {
+   "type": "machine",
+   "machine": "design",
+   "result": "circuit",
+   "title": "manual.copperworks.entry.componentes.2"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "circuit",
+   "item": "circuit",
+   "title": "manual.copperworks.entry.componentes.3"
+  },
+  {
+   "type": "machine",
+   "machine": "design",
+   "result": "motor",
+   "title": "manual.copperworks.entry.componentes.4"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "motor",
+   "item": "motor",
+   "title": "manual.copperworks.entry.componentes.5"
+  },
+  {
+   "type": "machine",
+   "machine": "design",
+   "result": "robot_core",
+   "title": "manual.copperworks.entry.componentes.6"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "robot_core",
+   "item": "robot_core",
+   "title": "manual.copperworks.entry.componentes.7"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.componentes.8",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/circuit",
+     "text": "manual.copperworks.entry.componentes.9"
+    },
+    {
+     "advancement": "copperworks:guide/robot_core",
+     "text": "manual.copperworks.entry.componentes.10"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ensambladora"
+ ]
+}

@@ -1,0 +1,332 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "legs": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_straight"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "straight",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_straight"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "slope"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_slope"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "slope",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_slope"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "curve_left"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "curve_left",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "curve_right"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "legs": "curve_right",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_straight",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "straight",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_straight",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "slope"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_slope",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "slope",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_slope",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "curve_left"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "curve_left",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "curve_right"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "legs": "curve_right",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_straight",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "straight",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_straight",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "slope"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_slope",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "slope",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_slope",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "curve_left"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "curve_left",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "curve_right"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "legs": "curve_right",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "straight"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_straight",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "straight",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_straight",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "slope"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_slope",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "slope",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_slope",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "curve_left"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "curve_left",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "curve_right"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_curve_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "legs": "curve_right",
+        "foot": "true"
+      },
+      "apply": {
+        "model": "copperworks:block/train/belt_legs_foot_curve_right",
+        "y": 270
+      }
+    }
+  ]
+}

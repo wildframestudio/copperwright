@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "#minecraft:wool",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "W",
+    "C",
+    "S"
+  ],
+  "result": {
+    "id": "copperworks:paint_brush",
+    "count": 1
+  }
+}

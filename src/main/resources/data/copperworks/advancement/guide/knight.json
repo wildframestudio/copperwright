@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/challenge",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_sword"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.knight.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.knight.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

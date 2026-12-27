@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate"
+  },
+  "pattern": [
+    "P P",
+    "P P"
+  ],
+  "result": {
+    "id": "copperworks:conveyor_legs",
+    "count": 6
+  }
+}

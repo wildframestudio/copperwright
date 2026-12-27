@@ -1,0 +1,34 @@
+{
+  "parent": "copperworks:guide/knight",
+  "criteria": {
+    "has_knight_essence": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "copperworks:knight_essence",
+              "copperworks:knight_essence_2",
+              "copperworks:knight_essence_3",
+              "copperworks:knight_essence_4"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_essence"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.essence.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.essence.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

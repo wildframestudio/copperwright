@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/locomotive",
+  "criteria": {
+    "has_route_sheet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:route_sheet"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:route_sheet"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.route.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.route.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

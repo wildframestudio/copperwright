@@ -1,0 +1,79 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "chimney_brick": "copperworks:block/deco/chimney_brick",
+    "chimney_ring": "copperworks:block/deco/chimney_ring",
+    "particle": "copperworks:block/deco/chimney_brick"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#chimney_brick"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#chimney_brick"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#chimney_brick"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#chimney_brick"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#chimney_ring"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#chimney_ring"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

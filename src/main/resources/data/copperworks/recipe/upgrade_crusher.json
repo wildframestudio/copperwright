@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "copperworks:iron_plate",
+    "C": "copperworks:crusher"
+  },
+  "pattern": [
+    "ICI"
+  ],
+  "result": {
+    "id": "copperworks:upgrade_crusher"
+  }
+}

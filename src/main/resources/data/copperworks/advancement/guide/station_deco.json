@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/station",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:station_floor"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:station_floor"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.station_deco.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.station_deco.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

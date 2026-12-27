@@ -1,0 +1,266 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "m0_shutter_guide": "copperworks:block/deco/shutter_guide",
+    "m0_shutter_slats": "copperworks:block/deco/shutter_slats",
+    "m0_iron_trim": "copperworks:block/deco/iron_trim",
+    "particle": "copperworks:block/deco/shutter_guide",
+    "m1_shutter_box": "copperworks:block/deco/shutter_box"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        2,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "up": {
+          "uv": [
+            0,
+            6,
+            2,
+            10
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "down": {
+          "uv": [
+            0,
+            6,
+            2,
+            10
+          ],
+          "texture": "#m0_shutter_guide"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        16,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "south": {
+          "uv": [
+            14,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "up": {
+          "uv": [
+            14,
+            6,
+            16,
+            10
+          ],
+          "texture": "#m0_shutter_guide"
+        },
+        "down": {
+          "uv": [
+            14,
+            6,
+            16,
+            10
+          ],
+          "texture": "#m0_shutter_guide"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        7
+      ],
+      "to": [
+        14,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#m0_shutter_slats"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#m0_shutter_slats"
+        },
+        "up": {
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ],
+          "texture": "#m0_iron_trim"
+        },
+        "down": {
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ],
+          "texture": "#m0_iron_trim"
+        }
+      }
+    },
+    {
+      "from": [
+        -0.25,
+        10,
+        4.75
+      ],
+      "to": [
+        16.25,
+        16.25,
+        11.25
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            6
+          ],
+          "texture": "#m1_shutter_box"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            6
+          ],
+          "texture": "#m1_shutter_box"
+        },
+        "east": {
+          "uv": [
+            4.75,
+            0,
+            11.25,
+            6
+          ],
+          "texture": "#m1_shutter_box"
+        },
+        "west": {
+          "uv": [
+            4.75,
+            0,
+            11.25,
+            6
+          ],
+          "texture": "#m1_shutter_box"
+        },
+        "up": {
+          "uv": [
+            0,
+            4.75,
+            16,
+            11.25
+          ],
+          "texture": "#m1_shutter_box"
+        },
+        "down": {
+          "uv": [
+            0,
+            4.75,
+            16,
+            11.25
+          ],
+          "texture": "#m1_shutter_box"
+        }
+      }
+    }
+  ]
+}

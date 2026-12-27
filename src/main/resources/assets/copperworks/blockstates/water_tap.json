@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "oxidation": "0",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tap_ox3",
+    "y": 270
+   }
+  }
+ ]
+}

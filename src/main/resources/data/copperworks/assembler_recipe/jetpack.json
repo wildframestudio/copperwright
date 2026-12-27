@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "copperworks:motor",
+      "count": 2
+    },
+    {
+      "item": "copperworks:circuit",
+      "count": 1
+    },
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "copperworks:air_tank",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "copperworks:jetpack",
+    "count": 1
+  },
+  "time": 300
+}

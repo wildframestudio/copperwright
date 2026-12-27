@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "C": "minecraft:iron_chain",
+    "G": "copperworks:copper_gearbox",
+    "M": "copperworks:motor"
+  },
+  "pattern": [
+    "PCP",
+    "PGP",
+    " M "
+  ],
+  "result": {
+    "id": "copperworks:elevator_motor",
+    "count": 1
+  }
+}

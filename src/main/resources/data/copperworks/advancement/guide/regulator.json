@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/gearbox",
+  "criteria": {
+    "has_copper_regulator": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_regulator"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_regulator"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.regulator.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.regulator.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

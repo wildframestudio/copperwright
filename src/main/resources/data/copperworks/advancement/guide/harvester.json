@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/beacon",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.harvester.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.harvester.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

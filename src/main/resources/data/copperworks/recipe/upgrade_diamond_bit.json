@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "minecraft:diamond",
+    "P": "copperworks:copper_plate"
+  },
+  "pattern": [
+    "PDP",
+    " D "
+  ],
+  "result": {
+    "id": "copperworks:upgrade_diamond_bit"
+  }
+}

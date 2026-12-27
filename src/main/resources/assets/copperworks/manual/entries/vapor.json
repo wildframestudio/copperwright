@@ -1,0 +1,35 @@
+{
+ "category": "energia",
+ "icon": "copperworks:steam_engine",
+ "order": 8,
+ "items": [
+  "steam_engine",
+  "boiler"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "boiler",
+    "steam_engine"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.vapor.1"
+  },
+  {
+   "type": "data",
+   "item": "steam_engine",
+   "title": "manual.copperworks.entry.vapor.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "steam_engine",
+   "title": "manual.copperworks.entry.vapor.3"
+  }
+ ],
+ "related": [
+  "tuberias"
+ ]
+}

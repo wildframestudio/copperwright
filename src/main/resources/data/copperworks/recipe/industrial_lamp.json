@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "copperworks:copper_plate",
+    "minecraft:glowstone_dust",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "copperworks:industrial_lamp",
+    "count": 2
+  }
+}

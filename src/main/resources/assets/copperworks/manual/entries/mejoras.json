@@ -1,0 +1,36 @@
+{
+ "category": "robots",
+ "icon": "copperworks:upgrade_range",
+ "order": 40,
+ "items": [
+  "upgrade_range",
+  "upgrade_speed",
+  "upgrade_battery",
+  "upgrade_autonomy",
+  "upgrade_chain",
+  "upgrade_wax",
+  "upgrade_fertilize",
+  "upgrade_sickle",
+  "upgrade_discharge",
+  "upgrade_savings",
+  "upgrade_fast_repair"
+ ],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.mejoras.1"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "upgrade_range",
+    "upgrade_speed",
+    "upgrade_battery",
+    "upgrade_autonomy"
+   ]
+  }
+ ],
+ "related": [
+  "base"
+ ]
+}

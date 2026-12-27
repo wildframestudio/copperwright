@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "copperworks:copper_conveyor",
+    "copperworks:copper_conveyor",
+    "copperworks:copper_conveyor",
+    "copperworks:copper_gearbox"
+  ],
+  "result": {
+    "id": "copperworks:belt_splitter",
+    "count": 1
+  }
+}

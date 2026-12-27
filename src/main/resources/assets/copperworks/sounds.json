@@ -1,0 +1,154 @@
+{
+  "music.knight": {
+    "sounds": [
+      {
+        "name": "copperworks:music/knight",
+        "stream": true
+      }
+    ]
+  },
+  "music.knight_final": {
+    "sounds": [
+      {
+        "name": "copperworks:music/knight_final",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "knight.slash": {
+    "subtitle": "subtitles.copperworks.knight.slash",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "type": "event",
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.impact": {
+    "subtitle": "subtitles.copperworks.knight.impact",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.crit",
+        "type": "event",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:entity.player.attack.knockback",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.slam": {
+    "subtitle": "subtitles.copperworks.knight.slam",
+    "sounds": [
+      {
+        "name": "minecraft:item.mace.smash_ground_heavy",
+        "type": "event"
+      }
+    ]
+  },
+  "knight.lunge": {
+    "subtitle": "subtitles.copperworks.knight.lunge",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.riptide_2",
+        "type": "event"
+      }
+    ]
+  },
+  "knight.flash": {
+    "subtitle": "subtitles.copperworks.knight.flash",
+    "sounds": [
+      {
+        "name": "minecraft:entity.enderman.teleport",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.step": {
+    "subtitle": "subtitles.copperworks.knight.step",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.step",
+        "type": "event"
+      }
+    ]
+  },
+  "knight.summon": {
+    "subtitle": "subtitles.copperworks.knight.summon",
+    "sounds": [
+      {
+        "name": "minecraft:entity.evoker.prepare_summon",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.roar": {
+    "subtitle": "subtitles.copperworks.knight.roar",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.block": {
+    "subtitle": "subtitles.copperworks.knight.block",
+    "sounds": [
+      {
+        "name": "minecraft:item.shield.block",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.charge": {
+    "subtitle": "subtitles.copperworks.knight.charge",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.activate",
+        "type": "event"
+      }
+    ]
+  },
+  "knight.thunder": {
+    "subtitle": "subtitles.copperworks.knight.thunder",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.thunder",
+        "type": "event"
+      }
+    ]
+  },
+  "knight.hurt": {
+    "subtitle": "subtitles.copperworks.knight.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "knight.death": {
+    "subtitle": "subtitles.copperworks.knight.death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.death",
+        "type": "event",
+        "pitch": 0.7
+      }
+    ]
+  }
+}

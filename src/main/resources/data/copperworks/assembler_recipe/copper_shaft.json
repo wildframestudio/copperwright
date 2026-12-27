@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "copperworks:copper_shaft",
+    "count": 6
+  },
+  "time": 60
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/press",
+  "criteria": {
+    "has_copper_plate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_plate"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_plate"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.plates.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.plates.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "top=false": {
+      "model": "copperworks:block/deco/chimney"
+    },
+    "top=true": {
+      "model": "copperworks:block/deco/chimney_top"
+    }
+  }
+}

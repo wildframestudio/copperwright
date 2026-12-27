@@ -1,0 +1,146 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "lamp_post": "copperworks:block/train/lamp_post",
+  "brass": "copperworks:block/train/brass",
+  "particle": "copperworks:block/train/lamp_post"
+ },
+ "elements": [
+  {
+   "from": [
+    7.8,
+    8,
+    7.95
+   ],
+   "to": [
+    8.2,
+    12.5,
+    8.05
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.8,
+      3.5,
+      8.2,
+      8
+     ],
+     "texture": "#lamp_post"
+    },
+    "south": {
+     "uv": [
+      7.8,
+      3.5,
+      8.2,
+      8
+     ],
+     "texture": "#lamp_post"
+    },
+    "east": {
+     "uv": [
+      7.95,
+      3.5,
+      8.05,
+      8
+     ],
+     "texture": "#lamp_post"
+    },
+    "west": {
+     "uv": [
+      7.95,
+      3.5,
+      8.05,
+      8
+     ],
+     "texture": "#lamp_post"
+    },
+    "up": {
+     "uv": [
+      7.8,
+      7.95,
+      8.2,
+      8.05
+     ],
+     "texture": "#lamp_post"
+    },
+    "down": {
+     "uv": [
+      7.8,
+      7.95,
+      8.2,
+      8.05
+     ],
+     "texture": "#lamp_post"
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    7.5,
+    7.9
+   ],
+   "to": [
+    8.5,
+    8.5,
+    8.1
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.5,
+      7.5,
+      8.5,
+      8.5
+     ],
+     "texture": "#brass"
+    },
+    "south": {
+     "uv": [
+      7.5,
+      7.5,
+      8.5,
+      8.5
+     ],
+     "texture": "#brass"
+    },
+    "east": {
+     "uv": [
+      7.9,
+      7.5,
+      8.1,
+      8.5
+     ],
+     "texture": "#brass"
+    },
+    "west": {
+     "uv": [
+      7.9,
+      7.5,
+      8.1,
+      8.5
+     ],
+     "texture": "#brass"
+    },
+    "up": {
+     "uv": [
+      7.5,
+      7.9,
+      8.5,
+      8.1
+     ],
+     "texture": "#brass"
+    },
+    "down": {
+     "uv": [
+      7.5,
+      7.9,
+      8.5,
+      8.1
+     ],
+     "texture": "#brass"
+    }
+   }
+  }
+ ]
+}

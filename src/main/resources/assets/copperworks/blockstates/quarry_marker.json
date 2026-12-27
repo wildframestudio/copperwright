@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=false": {
+   "model": "copperworks:block/quarry_marker"
+  },
+  "lit=true": {
+   "model": "copperworks:block/quarry_marker_on"
+  }
+ }
+}

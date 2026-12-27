@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/plates",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:blueprint_table"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:blueprint_table"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.blueprint_table.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.blueprint_table.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

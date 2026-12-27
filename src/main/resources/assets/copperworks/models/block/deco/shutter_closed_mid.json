@@ -1,0 +1,62 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "shutter_guide": "copperworks:block/deco/shutter_guide",
+    "shutter_slats": "copperworks:block/deco/shutter_slats",
+    "iron_trim": "copperworks:block/deco/iron_trim",
+    "particle": "copperworks:block/deco/shutter_guide"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        7
+      ],
+      "to": [
+        14,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#shutter_slats"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            16
+          ],
+          "texture": "#shutter_slats"
+        },
+        "up": {
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            2,
+            7,
+            14,
+            9
+          ],
+          "texture": "#iron_trim"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

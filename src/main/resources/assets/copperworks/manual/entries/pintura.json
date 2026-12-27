@@ -1,0 +1,50 @@
+{
+ "category": "decoracion",
+ "icon": "copperworks:paint_brush",
+ "order": 49,
+ "items": [
+  "paint_brush",
+  "paint_can_red",
+  "paint_can_blue",
+  "paint_can_green",
+  "paint_can_yellow",
+  "paint_can_white",
+  "paint_can_black",
+  "paint_can_orange",
+  "paint_can_magenta",
+  "paint_can_light_blue",
+  "paint_can_lime",
+  "paint_can_pink",
+  "paint_can_gray",
+  "paint_can_light_gray",
+  "paint_can_cyan",
+  "paint_can_purple",
+  "paint_can_brown"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "paint_brush",
+    "paint_can_red",
+    "paint_can_blue"
+   ]
+  },
+  {
+   "type": "spotlight",
+   "item": "paint_brush"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.pintura.1"
+  },
+  {
+   "type": "data",
+   "item": "paint_can_red",
+   "title": "manual.copperworks.entry.pintura.2"
+  }
+ ],
+ "related": [
+  "oxido"
+ ]
+}

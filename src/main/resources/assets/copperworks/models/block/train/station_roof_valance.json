@@ -1,0 +1,151 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "roof_valance": "copperworks:block/train/roof_valance",
+  "brass": "copperworks:block/train/brass",
+  "particle": "copperworks:block/train/roof_valance"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    -5,
+    0.02
+   ],
+   "to": [
+    16,
+    0,
+    0.02
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ],
+     "texture": "#roof_valance"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ],
+     "texture": "#roof_valance"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    -0.75,
+    -0.25
+   ],
+   "to": [
+    16,
+    0,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.25,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "west": {
+     "uv": [
+      15.75,
+      0,
+      16,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.25
+     ],
+     "texture": "#brass"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.25
+     ],
+     "texture": "#brass"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    -0.75,
+    0
+   ],
+   "to": [
+    16,
+    0,
+    0.3
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "east": {
+     "uv": [
+      15.7,
+      0,
+      16,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.3,
+      0.75
+     ],
+     "texture": "#brass"
+    },
+    "down": {
+     "uv": [
+      0,
+      15.7,
+      16,
+      16
+     ],
+     "texture": "#brass"
+    }
+   }
+  }
+ ]
+}

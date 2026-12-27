@@ -1,0 +1,366 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "m0_metal_grate": "copperworks:block/deco/metal_grate",
+    "m0_catwalk_edge": "copperworks:block/deco/catwalk_edge",
+    "particle": "copperworks:block/deco/metal_grate",
+    "m1_rail_safety": "copperworks:block/deco/rail_safety",
+    "m1_safety_floor": "copperworks:block/deco/safety_floor"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#m0_catwalk_edge"
+        },
+        "south": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#m0_catwalk_edge"
+        },
+        "east": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#m0_catwalk_edge"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#m0_catwalk_edge"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m0_metal_grate"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m0_metal_grate"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        1.5,
+        14.5,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14.5,
+            1.5,
+            16,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "south": {
+          "uv": [
+            0,
+            1.5,
+            1.5,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "east": {
+          "uv": [
+            14.5,
+            1.5,
+            16,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "west": {
+          "uv": [
+            0,
+            1.5,
+            1.5,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "down": {
+          "uv": [
+            0,
+            14.5,
+            1.5,
+            16
+          ],
+          "texture": "#m1_rail_safety"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2,
+        0
+      ],
+      "to": [
+        16,
+        14.5,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            1.5,
+            1.5,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "south": {
+          "uv": [
+            14.5,
+            1.5,
+            16,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "east": {
+          "uv": [
+            14.5,
+            1.5,
+            16,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "west": {
+          "uv": [
+            0,
+            1.5,
+            1.5,
+            14
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "down": {
+          "uv": [
+            14.5,
+            14.5,
+            16,
+            16
+          ],
+          "texture": "#m1_rail_safety"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14.5,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "east": {
+          "uv": [
+            14.5,
+            0,
+            16,
+            1.5
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1.5,
+            1.5
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            1.5
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "down": {
+          "uv": [
+            0,
+            14.5,
+            16,
+            16
+          ],
+          "texture": "#m1_rail_safety"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        8,
+        0.25
+      ],
+      "to": [
+        14.5,
+        9.5,
+        1.25
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            6.5,
+            14.5,
+            8
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            6.5,
+            14.5,
+            8
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            0.25,
+            14.5,
+            1.25
+          ],
+          "texture": "#m1_rail_safety"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            14.75,
+            14.5,
+            15.75
+          ],
+          "texture": "#m1_rail_safety"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        2,
+        0
+      ],
+      "to": [
+        14.5,
+        4,
+        0.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            12,
+            14.5,
+            14
+          ],
+          "texture": "#m1_safety_floor"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            12,
+            14.5,
+            14
+          ],
+          "texture": "#m1_safety_floor"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            0,
+            14.5,
+            0.75
+          ],
+          "texture": "#m1_safety_floor"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            15.25,
+            14.5,
+            16
+          ],
+          "texture": "#m1_safety_floor"
+        }
+      }
+    }
+  ]
+}

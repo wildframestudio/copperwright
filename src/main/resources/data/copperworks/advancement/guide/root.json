@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_wrench"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.root.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.root.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "background": "copperworks:gui/guide/bg_inicio"
+  }
+}

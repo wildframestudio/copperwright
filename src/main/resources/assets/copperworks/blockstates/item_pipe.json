@@ -1,0 +1,780 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "oxidation": "0"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_core"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "north": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "north": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "north": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "east": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "east": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "east": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "south": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "south": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "south": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "west": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "west": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "west": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "up": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "up": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "up": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "down": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "down": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "down": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "down": "outlet"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_outlet"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_core_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "north": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "north": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "north": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "east": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "east": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "east": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "south": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "south": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "south": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "west": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "west": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "west": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "up": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "up": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "up": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "down": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox1",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "down": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox1",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "down": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox1",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "down": "outlet"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_outlet_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_core_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "north": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "north": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "north": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "east": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "east": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "east": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "south": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "south": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "south": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "west": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "west": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "west": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "up": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "up": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "up": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "down": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox2",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "down": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox2",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "down": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox2",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "down": "outlet"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_outlet_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_core_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "north": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "north": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "north": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "east": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "east": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "east": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "south": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "south": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "south": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "west": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "west": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "west": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "up": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "up": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "up": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "down": "none"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_cap_ox3",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "down": "pipe"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_arm_ox3",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "down": "plug"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_flange_ox3",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "down": "outlet"
+   },
+   "apply": {
+    "model": "copperworks:block/item_pipe_outlet_ox3"
+   }
+  }
+ ]
+}

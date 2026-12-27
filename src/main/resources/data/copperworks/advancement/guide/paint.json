@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/wax",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:paint_brush"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.paint.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.paint.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

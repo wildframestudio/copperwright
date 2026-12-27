@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "copperworks:block/corrugated_sheet_slab"
+    },
+    "type=double": {
+      "model": "copperworks:block/corrugated_sheet"
+    },
+    "type=top": {
+      "model": "copperworks:block/corrugated_sheet_slab_top"
+    }
+  }
+}

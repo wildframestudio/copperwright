@@ -1,0 +1,6 @@
+{
+  "parent": "copperworks:block/train/rail_detector",
+  "textures": {
+    "rail_steel": "copperworks:block/train/rail_steel_1"
+  }
+}

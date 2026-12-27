@@ -1,0 +1,120 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "oxidation": "0",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "axis": "y"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "axis": "y"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox1",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "axis": "y"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox2",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "axis": "y"
+   },
+   "apply": {
+    "model": "copperworks:block/copper_regulator_ox3",
+    "x": 90
+   }
+  }
+ ]
+}

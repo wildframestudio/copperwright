@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/motor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_drill"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_drill"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:robot_core"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.robot_core.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.robot_core.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

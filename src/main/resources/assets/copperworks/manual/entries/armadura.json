@@ -1,0 +1,39 @@
+{
+ "category": "armadura",
+ "icon": "copperworks:mech_chestplate",
+ "order": 46,
+ "items": [
+  "mech_helmet",
+  "mech_chestplate",
+  "mech_leggings",
+  "mech_boots",
+  "jetpack"
+ ],
+ "pages": [
+  {
+   "type": "creature",
+   "entity": "mech_suit"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.armadura.1"
+  },
+  {
+   "type": "data",
+   "item": "mech_chestplate",
+   "title": "manual.copperworks.entry.armadura.2"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "jetpack",
+   "item": "jetpack",
+   "title": "manual.copperworks.entry.armadura.3"
+  }
+ ],
+ "related": [
+  "estacion_armadura",
+  "aire"
+ ],
+ "unlock": "copperworks:guide/assembler"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "copperworks:belt_splitter",
+    "minecraft:comparator",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "copperworks:smart_splitter",
+    "count": 1
+  }
+}

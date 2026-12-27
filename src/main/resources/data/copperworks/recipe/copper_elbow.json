@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "copperworks:copper_shaft",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "copperworks:copper_elbow",
+    "count": 1
+  }
+}

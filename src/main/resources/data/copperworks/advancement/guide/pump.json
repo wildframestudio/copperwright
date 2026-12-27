@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/factory",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:water_pump"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:water_pump"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.pump.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.pump.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

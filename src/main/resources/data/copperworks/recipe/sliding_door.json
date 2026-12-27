@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "copperworks:copper_plate"
+  },
+  "pattern": [
+    "CC",
+    "CC",
+    "CC"
+  ],
+  "result": {
+    "id": "copperworks:sliding_door",
+    "count": 2
+  }
+}

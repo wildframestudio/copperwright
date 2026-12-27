@@ -1,0 +1,24 @@
+{
+ "category": "jefes",
+ "icon": "copperworks:knight_helmet",
+ "order": 52,
+ "items": [],
+ "pages": [
+  {
+   "type": "creature",
+   "entity": "copper_knight"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.combate.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.combate.2"
+  }
+ ],
+ "related": [
+  "botin"
+ ],
+ "unlock": "copperworks:guide/challenge"
+}

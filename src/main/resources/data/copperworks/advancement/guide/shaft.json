@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/root",
+  "criteria": {
+    "has_copper_shaft": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_shaft"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_shaft"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.shaft.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.shaft.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

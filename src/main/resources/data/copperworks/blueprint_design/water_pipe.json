@@ -1,0 +1,62 @@
+{
+  "result": "copperworks:water_pipe",
+  "requires": "copperworks:water_pipe",
+  "ink": 1,
+  "order": 4,
+  "materials": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 6
+    }
+  ],
+  "points": [
+    [
+      24,
+      24
+    ],
+    [
+      40,
+      24
+    ],
+    [
+      40,
+      32
+    ],
+    [
+      120,
+      32
+    ],
+    [
+      120,
+      24
+    ],
+    [
+      136,
+      24
+    ],
+    [
+      136,
+      58
+    ],
+    [
+      120,
+      58
+    ],
+    [
+      120,
+      50
+    ],
+    [
+      40,
+      50
+    ],
+    [
+      40,
+      58
+    ],
+    [
+      24,
+      58
+    ]
+  ]
+}

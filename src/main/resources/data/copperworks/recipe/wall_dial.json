@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "copperworks:copper_plate",
+    "minecraft:glass_pane",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "copperworks:wall_dial",
+    "count": 2
+  }
+}

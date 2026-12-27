@@ -1,0 +1,138 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "gear_hub": "copperworks:block/deco/gear_hub",
+    "iron_trim": "copperworks:block/deco/iron_trim",
+    "particle": "copperworks:block/deco/gear_hub"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        5,
+        15
+      ],
+      "to": [
+        11,
+        11,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#gear_hub"
+        },
+        "east": {
+          "uv": [
+            0,
+            5,
+            1,
+            11
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            15,
+            5,
+            16,
+            11
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            5,
+            15,
+            11,
+            16
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            5,
+            0,
+            11,
+            1
+          ],
+          "texture": "#iron_trim"
+        },
+        "south": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#gear_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7,
+        13
+      ],
+      "to": [
+        9,
+        9,
+        15
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            1,
+            7,
+            3,
+            9
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            7,
+            13,
+            9,
+            15
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            7,
+            1,
+            9,
+            3
+          ],
+          "texture": "#iron_trim"
+        },
+        "north": {
+          "texture": "#iron_trim",
+          "uv": [
+            1,
+            7,
+            3.0,
+            9.0
+          ]
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

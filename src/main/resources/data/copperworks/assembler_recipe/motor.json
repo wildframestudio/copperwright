@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 3
+    },
+    {
+      "item": "copperworks:iron_plate",
+      "count": 2
+    },
+    {
+      "item": "copperworks:copper_shaft",
+      "count": 1
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "copperworks:motor",
+    "count": 1
+  },
+  "time": 160
+}

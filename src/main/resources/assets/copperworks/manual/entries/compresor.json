@@ -1,0 +1,34 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:compressor",
+ "order": 18,
+ "items": [
+  "compressor"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "compressor"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.compresor.1"
+  },
+  {
+   "type": "data",
+   "item": "compressor",
+   "title": "manual.copperworks.entry.compresor.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "compressor",
+   "title": "manual.copperworks.entry.compresor.3"
+  }
+ ],
+ "related": [
+  "aire",
+  "tuberias"
+ ]
+}

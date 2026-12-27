@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "misc",
+  "input": "copperworks:copper_manual",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:copper_manual",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

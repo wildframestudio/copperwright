@@ -1,0 +1,34 @@
+{
+ "category": "oxidacion",
+ "icon": "minecraft:copper_ingot",
+ "order": 33,
+ "items": [],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.oxido.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.oxido.2"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.oxido.3",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/wax",
+     "text": "manual.copperworks.entry.oxido.4"
+    },
+    {
+     "advancement": "copperworks:guide/scrape",
+     "text": "manual.copperworks.entry.oxido.5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "limpiador",
+  "giro"
+ ]
+}

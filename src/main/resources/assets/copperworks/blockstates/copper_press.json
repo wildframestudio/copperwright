@@ -1,0 +1,124 @@
+{
+ "variants": {
+  "facing=north,half=lower,oxidation=0": {
+   "model": "copperworks:block/copper_press_lower"
+  },
+  "facing=north,half=lower,oxidation=1": {
+   "model": "copperworks:block/copper_press_lower_ox1"
+  },
+  "facing=north,half=lower,oxidation=2": {
+   "model": "copperworks:block/copper_press_lower_ox2"
+  },
+  "facing=north,half=lower,oxidation=3": {
+   "model": "copperworks:block/copper_press_lower_ox3"
+  },
+  "facing=north,half=upper,oxidation=0": {
+   "model": "copperworks:block/copper_press_upper"
+  },
+  "facing=north,half=upper,oxidation=1": {
+   "model": "copperworks:block/copper_press_upper_ox1"
+  },
+  "facing=north,half=upper,oxidation=2": {
+   "model": "copperworks:block/copper_press_upper_ox2"
+  },
+  "facing=north,half=upper,oxidation=3": {
+   "model": "copperworks:block/copper_press_upper_ox3"
+  },
+  "facing=east,half=lower,oxidation=0": {
+   "model": "copperworks:block/copper_press_lower",
+   "y": 90
+  },
+  "facing=east,half=lower,oxidation=1": {
+   "model": "copperworks:block/copper_press_lower_ox1",
+   "y": 90
+  },
+  "facing=east,half=lower,oxidation=2": {
+   "model": "copperworks:block/copper_press_lower_ox2",
+   "y": 90
+  },
+  "facing=east,half=lower,oxidation=3": {
+   "model": "copperworks:block/copper_press_lower_ox3",
+   "y": 90
+  },
+  "facing=east,half=upper,oxidation=0": {
+   "model": "copperworks:block/copper_press_upper",
+   "y": 90
+  },
+  "facing=east,half=upper,oxidation=1": {
+   "model": "copperworks:block/copper_press_upper_ox1",
+   "y": 90
+  },
+  "facing=east,half=upper,oxidation=2": {
+   "model": "copperworks:block/copper_press_upper_ox2",
+   "y": 90
+  },
+  "facing=east,half=upper,oxidation=3": {
+   "model": "copperworks:block/copper_press_upper_ox3",
+   "y": 90
+  },
+  "facing=south,half=lower,oxidation=0": {
+   "model": "copperworks:block/copper_press_lower",
+   "y": 180
+  },
+  "facing=south,half=lower,oxidation=1": {
+   "model": "copperworks:block/copper_press_lower_ox1",
+   "y": 180
+  },
+  "facing=south,half=lower,oxidation=2": {
+   "model": "copperworks:block/copper_press_lower_ox2",
+   "y": 180
+  },
+  "facing=south,half=lower,oxidation=3": {
+   "model": "copperworks:block/copper_press_lower_ox3",
+   "y": 180
+  },
+  "facing=south,half=upper,oxidation=0": {
+   "model": "copperworks:block/copper_press_upper",
+   "y": 180
+  },
+  "facing=south,half=upper,oxidation=1": {
+   "model": "copperworks:block/copper_press_upper_ox1",
+   "y": 180
+  },
+  "facing=south,half=upper,oxidation=2": {
+   "model": "copperworks:block/copper_press_upper_ox2",
+   "y": 180
+  },
+  "facing=south,half=upper,oxidation=3": {
+   "model": "copperworks:block/copper_press_upper_ox3",
+   "y": 180
+  },
+  "facing=west,half=lower,oxidation=0": {
+   "model": "copperworks:block/copper_press_lower",
+   "y": 270
+  },
+  "facing=west,half=lower,oxidation=1": {
+   "model": "copperworks:block/copper_press_lower_ox1",
+   "y": 270
+  },
+  "facing=west,half=lower,oxidation=2": {
+   "model": "copperworks:block/copper_press_lower_ox2",
+   "y": 270
+  },
+  "facing=west,half=lower,oxidation=3": {
+   "model": "copperworks:block/copper_press_lower_ox3",
+   "y": 270
+  },
+  "facing=west,half=upper,oxidation=0": {
+   "model": "copperworks:block/copper_press_upper",
+   "y": 270
+  },
+  "facing=west,half=upper,oxidation=1": {
+   "model": "copperworks:block/copper_press_upper_ox1",
+   "y": 270
+  },
+  "facing=west,half=upper,oxidation=2": {
+   "model": "copperworks:block/copper_press_upper_ox2",
+   "y": 270
+  },
+  "facing=west,half=upper,oxidation=3": {
+   "model": "copperworks:block/copper_press_upper_ox3",
+   "y": 270
+  }
+ }
+}

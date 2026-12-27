@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "F": "minecraft:flint",
+    "G": "copperworks:copper_gearbox",
+    "B": "minecraft:copper_block"
+  },
+  "pattern": [
+    "CCC",
+    "FGF",
+    "CBC"
+  ],
+  "result": {
+    "id": "copperworks:crusher"
+  }
+}

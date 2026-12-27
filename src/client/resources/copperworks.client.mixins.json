@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "dev.copperworks.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HumanoidModelMixin",
+    "PlayerModelMixin",
+    "SpaRigMixin",
+    "ItemInHandRendererMixin",
+    "CreativeScreenMixin",
+    "CameraShakeMixin",
+    "ItemStackRenderStateAccessor",
+    "LayerRenderStateAccessor",
+    "RailPickMixin",
+    "TerrainParticleMixin",
+    "BossOverlayAccessor",
+    "ClientAdvancementsAccessor",
+    "LecternRenderStateMixin",
+    "LecternRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

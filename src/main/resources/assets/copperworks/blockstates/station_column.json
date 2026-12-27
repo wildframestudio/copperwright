@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=single": {
+      "model": "copperworks:block/train/station_column_single"
+    },
+    "part=low": {
+      "model": "copperworks:block/train/station_column_base"
+    },
+    "part=mid": {
+      "model": "copperworks:block/train/station_column_mid"
+    },
+    "part=high": {
+      "model": "copperworks:block/train/station_column_top"
+    }
+  }
+}

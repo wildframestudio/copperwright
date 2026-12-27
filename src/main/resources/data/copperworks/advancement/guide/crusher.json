@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/plates",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:crusher"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:crusher"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.crusher.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.crusher.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

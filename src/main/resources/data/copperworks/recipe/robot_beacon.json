@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "B": "minecraft:copper_block",
+    "K": "minecraft:copper_ingot",
+    "C": "copperworks:circuit"
+  },
+  "pattern": [
+    " C ",
+    "PBP",
+    " K "
+  ],
+  "result": {
+    "id": "copperworks:robot_beacon",
+    "count": 1
+  }
+}

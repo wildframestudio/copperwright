@@ -1,0 +1,806 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "gear_wheel": "copperworks:block/deco/gear_wheel",
+    "gear_tooth": "copperworks:block/deco/gear_tooth",
+    "gear_hub": "copperworks:block/deco/gear_hub",
+    "iron_trim": "copperworks:block/deco/iron_trim",
+    "particle": "copperworks:block/deco/gear_wheel"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        2,
+        11
+      ],
+      "to": [
+        14,
+        14,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            8
+          ],
+          "texture": "#gear_wheel"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            8,
+            8
+          ],
+          "texture": "#gear_wheel"
+        },
+        "east": {
+          "uv": [
+            3,
+            2,
+            5,
+            14
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11,
+            2,
+            13,
+            14
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            2,
+            11,
+            14,
+            13
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            2,
+            3,
+            14,
+            5
+          ],
+          "texture": "#gear_tooth"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        11.1
+      ],
+      "to": [
+        14,
+        14,
+        12.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            8
+          ],
+          "texture": "#gear_wheel"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            8,
+            8
+          ],
+          "texture": "#gear_wheel"
+        },
+        "east": {
+          "uv": [
+            3.1,
+            2,
+            4.9,
+            14
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.1,
+            2,
+            12.9,
+            14
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            2,
+            11.1,
+            14,
+            12.9
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            2,
+            3.1,
+            14,
+            4.9
+          ],
+          "texture": "#gear_tooth"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "from": [
+        6.5,
+        14,
+        11.25
+      ],
+      "to": [
+        9.5,
+        18,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            0,
+            4.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            0,
+            12.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        -2,
+        11.25
+      ],
+      "to": [
+        9.5,
+        2,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            14,
+            4.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            14,
+            12.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      }
+    },
+    {
+      "from": [
+        -2,
+        6.5,
+        11.25
+      ],
+      "to": [
+        2,
+        9.5,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            6.5,
+            16,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            0,
+            6.5,
+            2,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            6.5,
+            4.75,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.5,
+            12.75,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            0,
+            11.25,
+            2,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            0,
+            3.25,
+            2,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        6.5,
+        11.25
+      ],
+      "to": [
+        18,
+        9.5,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            6.5,
+            2,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            14,
+            6.5,
+            16,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            6.5,
+            4.75,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.5,
+            12.75,
+            9.5
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            14,
+            11.25,
+            16,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            14,
+            3.25,
+            16,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        14,
+        11.25
+      ],
+      "to": [
+        9.5,
+        18,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            0,
+            4.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            0,
+            12.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "from": [
+        6.5,
+        -2,
+        11.25
+      ],
+      "to": [
+        9.5,
+        2,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            14,
+            4.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            14,
+            12.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "from": [
+        6.5,
+        14,
+        11.25
+      ],
+      "to": [
+        9.5,
+        18,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            0,
+            4.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            0,
+            12.75,
+            2
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      },
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "from": [
+        6.5,
+        -2,
+        11.25
+      ],
+      "to": [
+        9.5,
+        2,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            14,
+            9.5,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            14,
+            4.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            14,
+            12.75,
+            16
+          ],
+          "texture": "#gear_tooth"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            11.25,
+            9.5,
+            12.75
+          ],
+          "texture": "#gear_tooth"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            3.25,
+            9.5,
+            4.75
+          ],
+          "texture": "#gear_tooth"
+        }
+      },
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "from": [
+        6,
+        6,
+        10.5
+      ],
+      "to": [
+        10,
+        10,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#gear_hub"
+        },
+        "south": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#gear_hub"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#iron_trim"
+        },
+        "west": {
+          "uv": [
+            10.5,
+            6,
+            13.5,
+            10
+          ],
+          "texture": "#iron_trim"
+        },
+        "up": {
+          "uv": [
+            6,
+            10.5,
+            10,
+            13.5
+          ],
+          "texture": "#iron_trim"
+        },
+        "down": {
+          "uv": [
+            6,
+            2.5,
+            10,
+            5.5
+          ],
+          "texture": "#iron_trim"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

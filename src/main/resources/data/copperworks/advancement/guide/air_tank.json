@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/compressor",
+  "criteria": {
+    "has_air_tank": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:air_tank"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:air_tank"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.air_tank.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.air_tank.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "0": "copperworks:block/copper_shaft_ox1",
+  "particle": "copperworks:block/copper_shaft_ox1"
+ },
+ "elements": []
+}

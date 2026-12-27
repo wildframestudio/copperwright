@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:flower_pot",
+    "minecraft:oak_leaves"
+  ],
+  "result": {
+    "id": "copperworks:station_planter",
+    "count": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/motor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:assembler_panel"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:assembler_panel"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:circuit"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.circuit.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.circuit.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

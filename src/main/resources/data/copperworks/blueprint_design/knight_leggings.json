@@ -1,0 +1,50 @@
+{
+  "result": "copperworks:knight_leggings",
+  "requires": "copperworks:knight_essence_3",
+  "ink": 3,
+  "order": 12,
+  "materials": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "copperworks:gold_plate",
+      "count": 2
+    }
+  ],
+  "points": [
+    [
+      40,
+      8
+    ],
+    [
+      100,
+      8
+    ],
+    [
+      104,
+      74
+    ],
+    [
+      82,
+      74
+    ],
+    [
+      74,
+      32
+    ],
+    [
+      66,
+      32
+    ],
+    [
+      58,
+      74
+    ],
+    [
+      36,
+      74
+    ]
+  ]
+}

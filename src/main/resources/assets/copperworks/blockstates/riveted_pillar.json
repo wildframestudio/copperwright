@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "copperworks:block/riveted_pillar"
+    },
+    "axis=z": {
+      "model": "copperworks:block/riveted_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "copperworks:block/riveted_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

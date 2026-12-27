@@ -1,0 +1,129 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "0": "copperworks:block/quarry_frame_arm_ox2",
+  "particle": "copperworks:block/quarry_frame_arm_ox2"
+ },
+ "elements": [
+  {
+   "name": "arm",
+   "from": [
+    5,
+    5,
+    0
+   ],
+   "to": [
+    11,
+    11,
+    5
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.5,
+      0,
+      3,
+      3
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.5,
+      0,
+      3,
+      3
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3,
+      0,
+      6,
+      2.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3,
+      0,
+      6,
+      2.5
+     ],
+     "texture": "#0"
+    },
+    "north": {
+     "texture": "#0",
+     "uv": [
+      0.5,
+      0,
+      3.0,
+      3.0
+     ]
+    },
+    "south": {
+     "texture": "#0",
+     "uv": [
+      0.5,
+      0,
+      3.0,
+      3.0
+     ]
+    }
+   }
+  },
+  {
+   "name": "strap",
+   "from": [
+    4.75,
+    4.75,
+    1
+   ],
+   "to": [
+    11.25,
+    11.25,
+    2
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      3.25
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.5,
+      3.25
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      6,
+      0,
+      9.25,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      6,
+      0,
+      9.25,
+      0.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

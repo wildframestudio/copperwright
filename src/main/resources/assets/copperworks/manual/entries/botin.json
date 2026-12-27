@@ -1,0 +1,67 @@
+{
+ "category": "jefes",
+ "icon": "copperworks:knight_sword",
+ "order": 53,
+ "items": [
+  "knight_sword",
+  "knight_essence",
+  "knight_essence_2",
+  "knight_essence_3",
+  "knight_essence_4",
+  "knight_helmet",
+  "knight_chestplate",
+  "knight_leggings",
+  "knight_boots"
+ ],
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "knight_sword"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.botin.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.botin.2"
+  },
+  {
+   "type": "spotlight",
+   "item": "knight_essence"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "knight_helmet",
+   "item": "knight_helmet",
+   "title": "manual.copperworks.entry.botin.3"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "knight_chestplate",
+   "item": "knight_chestplate",
+   "title": "manual.copperworks.entry.botin.4"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "knight_leggings",
+   "item": "knight_leggings",
+   "title": "manual.copperworks.entry.botin.5"
+  },
+  {
+   "type": "machine",
+   "machine": "assembler",
+   "result": "knight_boots",
+   "item": "knight_boots",
+   "title": "manual.copperworks.entry.botin.6"
+  }
+ ],
+ "related": [
+  "combate",
+  "ensambladora"
+ ],
+ "unlock": "copperworks:guide/knight"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "I": "minecraft:copper_ingot",
+    "B": "minecraft:copper_block",
+    "N": "copperworks:robot_core"
+  },
+  "pattern": [
+    "PPP",
+    "PNP",
+    "IBI"
+  ],
+  "result": {
+    "id": "copperworks:armor_station",
+    "count": 1
+  }
+}

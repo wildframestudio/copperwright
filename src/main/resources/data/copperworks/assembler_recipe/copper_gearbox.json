@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "#minecraft:planks",
+      "count": 2
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 3
+    },
+    {
+      "item": "copperworks:copper_shaft",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "copperworks:copper_gearbox",
+    "count": 1
+  },
+  "time": 90
+}

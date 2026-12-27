@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/rail",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:station_core"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:station_core"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.station.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.station.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

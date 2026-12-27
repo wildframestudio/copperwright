@@ -1,0 +1,197 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "canopy_top": "copperworks:block/train/canopy_top",
+  "canopy_under": "copperworks:block/train/canopy_under",
+  "copper_trim": "copperworks:block/train/copper_trim",
+  "particle": "copperworks:block/train/canopy_top"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#canopy_top"
+    },
+    "south": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#canopy_top"
+    },
+    "east": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#canopy_top"
+    },
+    "west": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#canopy_top"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#canopy_top"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#canopy_under"
+    }
+   }
+  },
+  {
+   "from": [
+    3.5,
+    3,
+    0
+   ],
+   "to": [
+    4.25,
+    3.4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11.75,
+      12.6,
+      12.5,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "south": {
+     "uv": [
+      3.5,
+      12.6,
+      4.25,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "east": {
+     "uv": [
+      0,
+      12.6,
+      16,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "west": {
+     "uv": [
+      0,
+      12.6,
+      16,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "up": {
+     "uv": [
+      3.5,
+      0,
+      4.25,
+      16
+     ],
+     "texture": "#copper_trim"
+    }
+   }
+  },
+  {
+   "from": [
+    11.5,
+    3,
+    0
+   ],
+   "to": [
+    12.25,
+    3.4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.75,
+      12.6,
+      4.5,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "south": {
+     "uv": [
+      11.5,
+      12.6,
+      12.25,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "east": {
+     "uv": [
+      0,
+      12.6,
+      16,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "west": {
+     "uv": [
+      0,
+      12.6,
+      16,
+      13
+     ],
+     "texture": "#copper_trim"
+    },
+    "up": {
+     "uv": [
+      11.5,
+      0,
+      12.25,
+      16
+     ],
+     "texture": "#copper_trim"
+    }
+   }
+  }
+ ]
+}

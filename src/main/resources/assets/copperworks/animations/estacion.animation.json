@@ -1,0 +1,480 @@
+{
+ "format": "copperworks-keyframes-1",
+ "units": "time in seconds; position in block pixels (1/16 block); rotation in degrees; pivots in block-model pixel coordinates of armor_station.json (0..16, y up, north = -z, the open front faces north)",
+ "sign_convention": "Rotations are right-handed about the part pivot, exactly as written (checked in the Blockbench preview): Java PoseStack translate(pivot/16), mulPose(Axis.XP.rotationDegrees(x)), Axis.YP.rotationDegrees(y), Axis.ZP.rotationDegrees(z), translate(-pivot/16). +Y turns +Z toward +X. arm_right Y=+180: it swings out past the east side (x>16) and ends in front of the chest; arm_left Y=-180 mirrors it past the west side. arm_head X=-118.6: the boom swings from pointing back (south) up over the frame and ends above the player head. clamp is a CHILD of arm_head: apply arm_head transform first, then clamp about its own pivot; clamp X is always the opposite of arm_head X, so the fingers keep pointing down and the clamp stays attached to the boom tip.",
+ "hierarchy": {
+  "arm_head": "static frame",
+  "clamp": "arm_head",
+  "arm_right": "static frame",
+  "arm_left": "static frame",
+  "gear": "static frame"
+ },
+ "models": {
+  "arm_right": "copperworks:block/station_arm_right",
+  "arm_left": "copperworks:block/station_arm_left",
+  "arm_head": "copperworks:block/station_head_arm",
+  "clamp": "copperworks:block/station_clamp",
+  "gear": "copperworks:block/station_gear",
+  "static": "copperworks:block/armor_station"
+ },
+ "pivots": {
+  "arm_right": [
+   18,
+   18,
+   14
+  ],
+  "arm_left": [
+   -2,
+   18,
+   14
+  ],
+  "arm_head": [
+   8,
+   31,
+   13
+  ],
+  "clamp": [
+   8,
+   31,
+   24.5
+  ],
+  "gear": [
+   8,
+   7,
+   13.25
+  ]
+ },
+ "rest_pose": "all models are authored in their rest pose (value 0)",
+ "equip_contact": {
+  "closed_from": 0.85,
+  "closed_until": 1.3,
+  "note": "side arms closed in front of the chest from 0.5 to 1.4 s; the head arm holds the clamp on the helmet crest from 0.85 to 1.3 s: swap the armor in this window"
+ },
+ "animations": {
+  "idle": {
+   "length": 4,
+   "loop": true,
+   "bones": {
+    "gear": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 4,
+       "value": [
+        0,
+        0,
+        90
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "arm_head": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 2,
+       "value": [
+        -3,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 4,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "clamp": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 2,
+       "value": [
+        3,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 4,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "arm_right": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        4,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 4,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "arm_left": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        -4,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 4,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    }
+   },
+   "gear_spins": {
+    "gear": {
+     "axis": "z",
+     "deg_per_s": 22.5,
+     "note": "8 teeth: any multiple of 45 deg per loop repeats seamlessly"
+    }
+   }
+  },
+  "equip": {
+   "length": 2,
+   "loop": false,
+   "bones": {
+    "gear": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        0,
+        720
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "arm_right": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.5,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.4,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.9,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "arm_left": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.5,
+       "value": [
+        0,
+        -180,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.4,
+       "value": [
+        0,
+        -180,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.9,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "arm_head": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.6,
+       "value": [
+        -112,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.85,
+       "value": [
+        -118.6,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.3,
+       "value": [
+        -118.6,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.5,
+       "value": [
+        -112,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.9,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "clamp": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.6,
+       "value": [
+        112,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.85,
+       "value": [
+        118.6,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.3,
+       "value": [
+        118.6,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.5,
+       "value": [
+        112,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 1.9,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 2,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    }
+   },
+   "gear_spins": {
+    "gear": {
+     "axis": "z",
+     "deg_per_s": 360
+    }
+   }
+  }
+ }
+}

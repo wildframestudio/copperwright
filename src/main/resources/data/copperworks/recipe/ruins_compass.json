@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:compass",
+    "copperworks:copper_plate",
+    "copperworks:copper_plate"
+  ],
+  "result": {
+    "id": "copperworks:ruins_compass",
+    "count": 1
+  }
+}

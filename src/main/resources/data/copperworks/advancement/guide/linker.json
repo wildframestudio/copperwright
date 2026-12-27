@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/wrench",
+  "criteria": {
+    "has_copper_linker": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_linker"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_linker"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.linker.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.linker.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

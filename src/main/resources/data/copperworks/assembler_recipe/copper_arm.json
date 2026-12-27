@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "minecraft:hopper",
+      "count": 1
+    },
+    {
+      "item": "copperworks:copper_gearbox",
+      "count": 1
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "copperworks:copper_arm",
+    "count": 1
+  },
+  "time": 160
+}

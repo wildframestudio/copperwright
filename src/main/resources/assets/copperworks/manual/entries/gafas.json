@@ -1,0 +1,27 @@
+{
+ "category": "herramientas",
+ "icon": "copperworks:copper_goggles",
+ "order": 42,
+ "items": [
+  "copper_goggles"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_goggles"
+   ]
+  },
+  {
+   "type": "spotlight",
+   "item": "copper_goggles"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.gafas.1"
+  }
+ ],
+ "related": [
+  "giro"
+ ]
+}

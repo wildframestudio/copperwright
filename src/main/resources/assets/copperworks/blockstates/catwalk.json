@@ -1,0 +1,44 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "copperworks:block/deco/catwalk_floor"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/catwalk_rail"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/catwalk_rail",
+        "y": 90
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/catwalk_rail",
+        "y": 180
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "copperworks:block/deco/catwalk_rail",
+        "y": 270
+      },
+      "when": {
+        "west": "true"
+      }
+    }
+  ]
+}

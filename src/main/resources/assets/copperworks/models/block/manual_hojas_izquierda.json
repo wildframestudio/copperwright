@@ -1,0 +1,78 @@
+{
+ "credit": "Copperwright",
+ "textures": {
+  "1": "copperworks:block/manual_hojas_izquierda_metal",
+  "particle": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "name": "pages",
+   "from": [
+    0,
+    0.5,
+    2
+   ],
+   "to": [
+    13.5,
+    17.5,
+    3.25
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      6.75,
+      8.5
+     ],
+     "texture": "#1"
+    },
+    "south": {
+     "uv": [
+      6.75,
+      0.0,
+      13.5,
+      8.5
+     ],
+     "texture": "#1"
+    },
+    "east": {
+     "uv": [
+      13.5,
+      0.0,
+      14.0,
+      8.5
+     ],
+     "texture": "#1"
+    },
+    "west": {
+     "uv": [
+      14.0,
+      0.0,
+      14.5,
+      8.5
+     ],
+     "texture": "#1"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      8.5,
+      6.75,
+      9.0
+     ],
+     "texture": "#1"
+    },
+    "down": {
+     "uv": [
+      6.75,
+      8.5,
+      13.5,
+      9.0
+     ],
+     "texture": "#1"
+    }
+   }
+  }
+ ]
+}

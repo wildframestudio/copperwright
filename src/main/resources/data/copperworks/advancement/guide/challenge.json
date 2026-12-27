@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/broken_sword",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_portal"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.challenge.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.challenge.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

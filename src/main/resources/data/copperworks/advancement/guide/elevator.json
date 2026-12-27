@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/conveyor",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:elevator_motor"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.elevator.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.elevator.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

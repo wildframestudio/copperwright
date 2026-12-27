@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/gearbox",
+  "criteria": {
+    "has_copper_multiplier": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_multiplier"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_multiplier"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.multiplier.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.multiplier.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

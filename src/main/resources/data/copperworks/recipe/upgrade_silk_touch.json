@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:amethyst_shard",
+    "P": "copperworks:copper_plate"
+  },
+  "pattern": [
+    "GAG",
+    "APA",
+    "GAG"
+  ],
+  "result": {
+    "id": "copperworks:upgrade_silk_touch"
+  }
+}

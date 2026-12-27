@@ -1,0 +1,35 @@
+{
+ "category": "inicio",
+ "icon": "copperworks:copper_gearbox",
+ "order": 2,
+ "items": [],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.giro.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.giro.2"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.giro.3",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/fast",
+     "text": "manual.copperworks.entry.giro.4"
+    },
+    {
+     "advancement": "copperworks:guide/overload",
+     "text": "manual.copperworks.entry.giro.5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "eje",
+  "rueda",
+  "gafas"
+ ]
+}

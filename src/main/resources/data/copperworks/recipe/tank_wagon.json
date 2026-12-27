@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "T": "copperworks:water_tank",
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:copper_block"
+  },
+  "pattern": [
+    "C C",
+    "CTC",
+    "IBI"
+  ],
+  "result": {
+    "id": "copperworks:tank_wagon",
+    "count": 1
+  }
+}

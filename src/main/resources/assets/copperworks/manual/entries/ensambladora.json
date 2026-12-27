@@ -1,0 +1,32 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:assembler_panel",
+ "order": 20,
+ "items": [
+  "assembler_panel",
+  "assembler_arm"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "assembler_panel",
+    "assembler_arm"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.ensambladora.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "assembler",
+   "title": "manual.copperworks.entry.ensambladora.2"
+  }
+ ],
+ "related": [
+  "componentes",
+  "mesa_planos"
+ ],
+ "unlock": "copperworks:guide/blueprint_table"
+}

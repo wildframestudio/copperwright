@@ -1,0 +1,817 @@
+{
+ "format": "copperworks-keyframes-1",
+ "units": "time in seconds; position in model pixels (1/16 block); rotation in degrees; pivots in model pixel coordinates of the manual_* models (closed book: spine at x -0.75..0, the book grows to +x 14, +y 18, thickness z 0..4, the front cover faces +z)",
+ "sign_convention": "Rotations are right-handed about the part pivot, exactly as written (checked in the Blockbench preview): Java PoseStack translate(pivot/16), mulPose(Axis.XP.rotationDegrees(x)), Axis.YP.rotationDegrees(y), Axis.ZP.rotationDegrees(z), translate(-pivot/16). +Y turns +Z toward +X. Apply parents first (hierarchy). Opening is a real hinge chain: lomo turns Y -90 about the back cover edge (0, z 0) and tapa_delantera turns another Y -90 about the spine front edge (0, z 4), so the open book lies flat facing +z: back cover x 0..14, spine flat under the gutter at x -4..0 z -0.75..0, front cover x -18..-4, both page blocks on top (z 0.75..2), gutter centre x = -2. hoja_1 turns Y -180 about the gutter (-2, z 2): the sheet is the top layer of the right block (z 1.8..2) and lands on the left block (z 2..2.2); hoja_2..4 are children of the previous strip and lag a little (positive Y) so the sheet curls. broche_1/2 Y +180: the clasp swings open off the +x edge and folds behind the back cover (x 14.25..15, z -4.6..-0.125), so it is hidden when the open book is seen from the front; the short straps stay on tapa_trasera. engranaje Z +180 is a half turn of the cover gear (8 teeth). The root libro moves and turns as a whole; its pivot is the centre of the open book.",
+ "hierarchy": {
+  "libro": "root",
+  "tapa_trasera": "libro",
+  "hojas_derecha": "tapa_trasera",
+  "broche_1": "tapa_trasera",
+  "broche_2": "tapa_trasera",
+  "lomo": "tapa_trasera",
+  "tapa_delantera": "lomo",
+  "hojas_izquierda": "tapa_delantera",
+  "engranaje": "tapa_delantera",
+  "hoja_1": "hojas_derecha",
+  "hoja_2": "hoja_1",
+  "hoja_3": "hoja_2",
+  "hoja_4": "hoja_3"
+ },
+ "models": {
+  "tapa_trasera": "copperworks:block/manual_tapa_trasera",
+  "hojas_derecha": "copperworks:block/manual_hojas_derecha",
+  "broche_1": "copperworks:block/manual_broche_1",
+  "broche_2": "copperworks:block/manual_broche_2",
+  "lomo": "copperworks:block/manual_lomo",
+  "tapa_delantera": "copperworks:block/manual_tapa_delantera",
+  "hojas_izquierda": "copperworks:block/manual_hojas_izquierda",
+  "engranaje": "copperworks:block/manual_engranaje",
+  "hoja_1": "copperworks:block/manual_hoja_1",
+  "hoja_2": "copperworks:block/manual_hoja_2",
+  "hoja_3": "copperworks:block/manual_hoja_3",
+  "hoja_4": "copperworks:block/manual_hoja_4"
+ },
+ "item_model": "copperworks:item/manual_cerrado",
+ "pivots": {
+  "libro": [
+   -2,
+   9,
+   2
+  ],
+  "tapa_trasera": [
+   0,
+   9,
+   0
+  ],
+  "hojas_derecha": [
+   0,
+   9,
+   0.75
+  ],
+  "broche_1": [
+   14.25,
+   13,
+   -0.125
+  ],
+  "broche_2": [
+   14.25,
+   5,
+   -0.125
+  ],
+  "lomo": [
+   0,
+   9,
+   0
+  ],
+  "tapa_delantera": [
+   0,
+   9,
+   4
+  ],
+  "hojas_izquierda": [
+   0,
+   9,
+   3.25
+  ],
+  "engranaje": [
+   7,
+   7,
+   4.75
+  ],
+  "hoja_1": [
+   -2,
+   9,
+   2
+  ],
+  "hoja_2": [
+   3.375,
+   9,
+   2
+  ],
+  "hoja_3": [
+   6.75,
+   9,
+   2
+  ],
+  "hoja_4": [
+   10.125,
+   9,
+   2
+  ]
+ },
+ "rest_pose": "all models are authored closed, in their rest pose (value 0). After abrir the book rests open: lomo Y -90, tapa_delantera Y -90, broches Y 180, hoja_1 Y -180; pasar holds the open pose (single keys) and starts from hoja_1 = 0 (reset it after each turn; at 0 it is the top sheet of the right block). cerrar starts from the open pose with hoja_1 = 0.",
+ "animations": {
+  "abrir": {
+   "length": 1.4,
+   "loop": false,
+   "bones": {
+    "libro": {
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -14,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.22,
+       "value": [
+        0,
+        1,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.32,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ],
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -10,
+        40,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.22,
+       "value": [
+        2,
+        -4,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.32,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "broche_1": {
+     "rotation": [
+      {
+       "time": 0.32,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.44,
+       "value": [
+        0,
+        186,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.52,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "broche_2": {
+     "rotation": [
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.47,
+       "value": [
+        0,
+        186,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.55,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "lomo": {
+     "rotation": [
+      {
+       "time": 0.55,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.98,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "tapa_delantera": {
+     "rotation": [
+      {
+       "time": 0.55,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.98,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "engranaje": {
+     "rotation": [
+      {
+       "time": 0.55,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.98,
+       "value": [
+        0,
+        0,
+        180
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "hoja_1": {
+     "rotation": [
+      {
+       "time": 1.0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.17,
+       "value": [
+        0,
+        -85,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.36,
+       "value": [
+        0,
+        -180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_2": {
+     "rotation": [
+      {
+       "time": 1.0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.108,
+       "value": [
+        0,
+        18,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.234,
+       "value": [
+        0,
+        10.799999999999999,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.36,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_3": {
+     "rotation": [
+      {
+       "time": 1.0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.108,
+       "value": [
+        0,
+        14,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.234,
+       "value": [
+        0,
+        8.4,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.36,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_4": {
+     "rotation": [
+      {
+       "time": 1.0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.108,
+       "value": [
+        0,
+        10,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.234,
+       "value": [
+        0,
+        6.0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 1.36,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    }
+   }
+  },
+  "cerrar": {
+   "length": 0.6,
+   "loop": false,
+   "bones": {
+    "lomo": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.3,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "tapa_delantera": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.3,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "engranaje": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        180
+       ],
+       "interpolation": "linear"
+      },
+      {
+       "time": 0.3,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "linear"
+      }
+     ]
+    },
+    "broche_1": {
+     "rotation": [
+      {
+       "time": 0.3,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.42,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "broche_2": {
+     "rotation": [
+      {
+       "time": 0.3,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.42,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "libro": {
+     "position": [
+      {
+       "time": 0.42,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        -14,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ],
+     "rotation": [
+      {
+       "time": 0.42,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.6,
+       "value": [
+        -8,
+        20,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    }
+   }
+  },
+  "pasar": {
+   "length": 0.25,
+   "loop": false,
+   "bones": {
+    "lomo": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "tapa_delantera": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -90,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "broche_1": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "broche_2": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_1": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.12,
+       "value": [
+        0,
+        -85,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.25,
+       "value": [
+        0,
+        -180,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_2": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.075,
+       "value": [
+        0,
+        18,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.1625,
+       "value": [
+        0,
+        10.799999999999999,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.25,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_3": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.075,
+       "value": [
+        0,
+        14,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.1625,
+       "value": [
+        0,
+        8.4,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.25,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    },
+    "hoja_4": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.075,
+       "value": [
+        0,
+        10,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.1625,
+       "value": [
+        0,
+        6.0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      },
+      {
+       "time": 0.25,
+       "value": [
+        0,
+        0,
+        0
+       ],
+       "interpolation": "catmullrom"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

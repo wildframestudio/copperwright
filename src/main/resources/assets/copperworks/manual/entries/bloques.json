@@ -1,0 +1,96 @@
+{
+ "category": "decoracion",
+ "icon": "copperworks:industrial_bricks",
+ "order": 47,
+ "items": [
+  "industrial_bricks",
+  "riveted_plates",
+  "plated_concrete",
+  "corrugated_sheet",
+  "riveted_pillar",
+  "copper_beam",
+  "heavy_chain",
+  "metal_grate",
+  "catwalk",
+  "copper_ladder",
+  "copper_railing",
+  "industrial_window",
+  "sooty_industrial_bricks",
+  "cracked_industrial_bricks",
+  "safety_floor",
+  "sign_exit",
+  "sign_danger",
+  "sign_voltage",
+  "industrial_bricks_slab",
+  "industrial_bricks_stairs",
+  "industrial_bricks_wall",
+  "riveted_plates_slab",
+  "riveted_plates_stairs",
+  "riveted_plates_wall",
+  "plated_concrete_slab",
+  "plated_concrete_stairs",
+  "plated_concrete_wall",
+  "corrugated_sheet_slab",
+  "corrugated_sheet_stairs"
+ ],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.bloques.1"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "industrial_bricks_stonecutting",
+    "riveted_plates_stonecutting",
+    "plated_concrete_stonecutting",
+    "corrugated_sheet_stonecutting",
+    "metal_grate_stonecutting"
+   ]
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "catwalk_stonecutting",
+    "copper_beam_stonecutting",
+    "copper_railing_stonecutting",
+    "heavy_chain_stonecutting"
+   ]
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "sooty_industrial_bricks_stonecutting",
+    "cracked_industrial_bricks_stonecutting",
+    "safety_floor_stonecutting"
+   ],
+   "title": "manual.copperworks.entry.bloques.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "sign_exit_stonecutting",
+    "sign_danger_stonecutting",
+    "sign_voltage_stonecutting"
+   ],
+   "title": "manual.copperworks.entry.bloques.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.bloques.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/paint",
+     "text": "manual.copperworks.entry.bloques.5"
+    },
+    {
+     "advancement": "copperworks:guide/station_deco",
+     "text": "manual.copperworks.entry.bloques.6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "funcionales"
+ ]
+}

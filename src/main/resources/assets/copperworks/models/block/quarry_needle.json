@@ -1,0 +1,147 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "0": "copperworks:block/quarry_needle",
+  "particle": "copperworks:block/quarry_needle"
+ },
+ "elements": [
+  {
+   "name": "needle",
+   "from": [
+    4.75,
+    9,
+    -0.25
+   ],
+   "to": [
+    5.25,
+    11.5,
+    0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0.25,
+      1.25
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0.25,
+      0,
+      0.375,
+      1.25
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0.25,
+      0,
+      0.375,
+      1.25
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.75,
+      0,
+      2,
+      0.125
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.75,
+      0,
+      2,
+      0.125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0.25,
+      1.25
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "name": "nhub",
+   "from": [
+    4.5,
+    8.5,
+    -0.75
+   ],
+   "to": [
+    5.5,
+    9.5,
+    -0.25
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.5,
+      0,
+      1,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.5,
+      0,
+      1,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1,
+      0,
+      1.25,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1,
+      0,
+      1.25,
+      0.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      1.25,
+      0,
+      1.75,
+      0.25
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      1.25,
+      0,
+      1.75,
+      0.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

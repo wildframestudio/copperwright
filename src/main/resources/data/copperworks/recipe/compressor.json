@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "G": "copperworks:copper_gearbox",
+    "B": "minecraft:copper_block",
+    "M": "copperworks:motor"
+  },
+  "pattern": [
+    " M ",
+    "PGP",
+    " B "
+  ],
+  "result": {
+    "id": "copperworks:compressor",
+    "count": 1
+  }
+}

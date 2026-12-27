@@ -1,0 +1,33 @@
+{
+ "category": "agua",
+ "icon": "copperworks:air_tank",
+ "order": 32,
+ "items": [
+  "air_tank"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "air_tank"
+   ]
+  },
+  {
+   "type": "spotlight",
+   "item": "air_tank"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.aire.1"
+  },
+  {
+   "type": "data",
+   "item": "air_tank",
+   "title": "manual.copperworks.entry.aire.2"
+  }
+ ],
+ "related": [
+  "compresor",
+  "turbina"
+ ]
+}

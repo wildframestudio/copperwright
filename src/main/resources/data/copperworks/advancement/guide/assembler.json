@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/blueprint_table",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:assembler_panel"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:assembler_panel"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.assembler.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.assembler.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

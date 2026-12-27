@@ -1,0 +1,50 @@
+{
+ "category": "herramientas",
+ "icon": "copperworks:copper_wrench",
+ "order": 41,
+ "items": [
+  "copper_wrench"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_wrench"
+   ]
+  },
+  {
+   "type": "spotlight",
+   "item": "copper_wrench"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.llave.1"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.llave.2",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/wrench",
+     "text": "manual.copperworks.entry.llave.3"
+    },
+    {
+     "advancement": "copperworks:guide/goggles",
+     "text": "manual.copperworks.entry.llave.4"
+    },
+    {
+     "advancement": "copperworks:guide/linker",
+     "text": "manual.copperworks.entry.llave.5"
+    },
+    {
+     "advancement": "copperworks:guide/remote",
+     "text": "manual.copperworks.entry.llave.6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "emparejador",
+  "gafas"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/shaft",
+  "criteria": {
+    "has_copper_elbow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_elbow"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_elbow"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.elbow.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.elbow.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

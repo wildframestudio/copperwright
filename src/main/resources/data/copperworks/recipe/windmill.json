@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "#minecraft:planks",
+    "I": "copperworks:iron_plate",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "PIP",
+    "ISI",
+    "PIP"
+  ],
+  "result": {
+    "id": "copperworks:windmill"
+  }
+}

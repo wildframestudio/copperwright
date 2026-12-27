@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/motor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:compressor"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:compressor"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:jetpack"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.jetpack.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.jetpack.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

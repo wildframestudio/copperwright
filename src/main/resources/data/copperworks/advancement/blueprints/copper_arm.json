@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/copper_conveyor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_arm"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_arm"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_arm"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.copper_arm.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.copper_arm.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

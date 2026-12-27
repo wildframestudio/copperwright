@@ -1,0 +1,34 @@
+{
+ "category": "energia",
+ "icon": "copperworks:water_wheel",
+ "order": 5,
+ "items": [
+  "water_wheel"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "water_wheel"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.rueda.1"
+  },
+  {
+   "type": "data",
+   "item": "water_wheel",
+   "title": "manual.copperworks.entry.rueda.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "water_wheel",
+   "title": "manual.copperworks.entry.rueda.3"
+  }
+ ],
+ "related": [
+  "rueda_grande",
+  "eje"
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "variants": {
+  "axis=x,spinning=true,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=true,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=x,spinning=false,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "y": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=true,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=y,spinning=false,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3",
+   "x": 90
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=true,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=false,waterlogged=true,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=true,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=0,waxed=true": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=0,waxed=false": {
+   "model": "copperworks:block/water_wheel"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=1,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=1,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox1"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=2,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=2,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox2"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=3,waxed=true": {
+   "model": "copperworks:block/water_wheel_ox3"
+  },
+  "axis=z,spinning=false,waterlogged=false,oxidation=3,waxed=false": {
+   "model": "copperworks:block/water_wheel_ox3"
+  }
+ }
+}

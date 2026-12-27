@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "facing=north,oxidation=0": {
+   "model": "copperworks:block/air_turbine"
+  },
+  "facing=north,oxidation=1": {
+   "model": "copperworks:block/air_turbine_ox1"
+  },
+  "facing=north,oxidation=2": {
+   "model": "copperworks:block/air_turbine_ox2"
+  },
+  "facing=north,oxidation=3": {
+   "model": "copperworks:block/air_turbine_ox3"
+  },
+  "facing=east,oxidation=0": {
+   "model": "copperworks:block/air_turbine",
+   "y": 90
+  },
+  "facing=east,oxidation=1": {
+   "model": "copperworks:block/air_turbine_ox1",
+   "y": 90
+  },
+  "facing=east,oxidation=2": {
+   "model": "copperworks:block/air_turbine_ox2",
+   "y": 90
+  },
+  "facing=east,oxidation=3": {
+   "model": "copperworks:block/air_turbine_ox3",
+   "y": 90
+  },
+  "facing=south,oxidation=0": {
+   "model": "copperworks:block/air_turbine",
+   "y": 180
+  },
+  "facing=south,oxidation=1": {
+   "model": "copperworks:block/air_turbine_ox1",
+   "y": 180
+  },
+  "facing=south,oxidation=2": {
+   "model": "copperworks:block/air_turbine_ox2",
+   "y": 180
+  },
+  "facing=south,oxidation=3": {
+   "model": "copperworks:block/air_turbine_ox3",
+   "y": 180
+  },
+  "facing=west,oxidation=0": {
+   "model": "copperworks:block/air_turbine",
+   "y": 270
+  },
+  "facing=west,oxidation=1": {
+   "model": "copperworks:block/air_turbine_ox1",
+   "y": 270
+  },
+  "facing=west,oxidation=2": {
+   "model": "copperworks:block/air_turbine_ox2",
+   "y": 270
+  },
+  "facing=west,oxidation=3": {
+   "model": "copperworks:block/air_turbine_ox3",
+   "y": 270
+  }
+ }
+}

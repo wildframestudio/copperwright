@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "#copperworks:belt_material",
+      "count": 3
+    },
+    {
+      "item": "copperworks:copper_plate",
+      "count": 2
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "copperworks:copper_conveyor",
+    "count": 5
+  },
+  "time": 90
+}

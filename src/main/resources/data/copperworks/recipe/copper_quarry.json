@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "D": "copperworks:copper_drill",
+    "I": "copperworks:iron_plate",
+    "G": "copperworks:copper_gearbox",
+    "B": "minecraft:copper_block",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "PDP",
+    "IGI",
+    "PBR"
+  ],
+  "result": {
+    "id": "copperworks:copper_quarry"
+  }
+}

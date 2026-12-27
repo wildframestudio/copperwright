@@ -1,0 +1,772 @@
+{
+ "variants": {
+  "axis=x,oxidation=0,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=0,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=1,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=2,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,oxidation=3,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y,oxidation=0,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=0,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=0,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft"
+  },
+  "axis=y,oxidation=1,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=1,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1"
+  },
+  "axis=y,oxidation=2,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=2,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2"
+  },
+  "axis=y,oxidation=3,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=y,oxidation=3,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3"
+  },
+  "axis=z,oxidation=0,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=0,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=0,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=1,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=1,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=2,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=2,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=3,waterlogged=true,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=3,waterlogged=true,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=0,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=0,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=1,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=1,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=2,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=2,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=0,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=1,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox1",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=2,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox2",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=3,waterlogged=false,waxed=true": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  },
+  "axis=z,oxidation=3,power=3,waterlogged=false,waxed=false": {
+   "model": "copperworks:block/copper_shaft_ox3",
+   "x": 90
+  }
+ }
+}

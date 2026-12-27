@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/shaft",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_crank"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.crank.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.crank.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

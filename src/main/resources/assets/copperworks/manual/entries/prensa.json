@@ -1,0 +1,84 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:copper_press",
+ "order": 14,
+ "items": [
+  "copper_press",
+  "copper_plate",
+  "iron_plate",
+  "gold_plate"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_press"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.prensa.1"
+  },
+  {
+   "type": "machine",
+   "machine": "press",
+   "title": "manual.copperworks.entry.prensa.2"
+  },
+  {
+   "type": "data",
+   "item": "copper_press",
+   "title": "manual.copperworks.entry.prensa.3"
+  },
+  {
+   "type": "assembly",
+   "scene": "press",
+   "title": "manual.copperworks.entry.prensa.4"
+  },
+  {
+   "type": "uses",
+   "item": "copper_plate",
+   "title": "manual.copperworks.entry.prensa.5"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.prensa.6",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/crusher",
+     "text": "manual.copperworks.entry.prensa.7"
+    },
+    {
+     "advancement": "copperworks:guide/crushed",
+     "text": "manual.copperworks.entry.prensa.8"
+    },
+    {
+     "advancement": "copperworks:guide/drill",
+     "text": "manual.copperworks.entry.prensa.9"
+    },
+    {
+     "advancement": "copperworks:guide/quarry",
+     "text": "manual.copperworks.entry.prensa.10"
+    },
+    {
+     "advancement": "copperworks:guide/compressor",
+     "text": "manual.copperworks.entry.prensa.11"
+    },
+    {
+     "advancement": "copperworks:guide/blueprint_table",
+     "text": "manual.copperworks.entry.prensa.12"
+    },
+    {
+     "advancement": "copperworks:guide/assembler",
+     "text": "manual.copperworks.entry.prensa.13"
+    },
+    {
+     "advancement": "copperworks:guide/motor",
+     "text": "manual.copperworks.entry.prensa.14"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "triturador"
+ ]
+}

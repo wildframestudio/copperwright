@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "copperworks:copper_plate",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PCP",
+    "P P",
+    "PCP"
+  ],
+  "result": {
+    "id": "copperworks:factory_barrel",
+    "count": 4
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "copperworks:block/deco/riveted_pillar_top",
+    "side": "copperworks:block/deco/riveted_pillar_side"
+  }
+}

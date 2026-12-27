@@ -1,0 +1,63 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:station_core",
+ "order": 29,
+ "items": [
+  "station_core",
+  "station_floor",
+  "station_column",
+  "station_roof",
+  "station_sign",
+  "station_signal",
+  "track_signal",
+  "station_bench",
+  "station_lamp",
+  "station_clock",
+  "station_planter",
+  "station_luggage"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "station_core",
+    "station_floor"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.estacion.1"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "station_column",
+    "station_roof",
+    "station_sign"
+   ],
+   "title": "manual.copperworks.entry.estacion.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "station_signal",
+    "track_signal"
+   ],
+   "title": "manual.copperworks.entry.estacion.3"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "station_bench",
+    "station_lamp",
+    "station_clock",
+    "station_planter",
+    "station_luggage"
+   ],
+   "title": "manual.copperworks.entry.estacion.4"
+  }
+ ],
+ "related": [
+  "trenes"
+ ]
+}

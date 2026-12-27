@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "R": "minecraft:redstone",
+    "C": "copperworks:circuit",
+    "G": "copperworks:copper_gearbox"
+  },
+  "pattern": [
+    "PCP",
+    "RGR",
+    "P P"
+  ],
+  "result": {
+    "id": "copperworks:copper_regulator",
+    "count": 1
+  }
+}

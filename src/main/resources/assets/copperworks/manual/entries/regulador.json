@@ -1,0 +1,47 @@
+{
+ "category": "energia",
+ "icon": "copperworks:copper_regulator",
+ "order": 13,
+ "items": [
+  "copper_regulator",
+  "regulator_remote",
+  "copper_multiplier"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_regulator",
+    "copper_multiplier",
+    "regulator_remote"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.regulador.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "regulator",
+   "title": "manual.copperworks.entry.regulador.2"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.regulador.3",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/regulator",
+     "text": "manual.copperworks.entry.regulador.4"
+    },
+    {
+     "advancement": "copperworks:guide/multiplier",
+     "text": "manual.copperworks.entry.regulador.5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "giro",
+  "emparejador"
+ ]
+}

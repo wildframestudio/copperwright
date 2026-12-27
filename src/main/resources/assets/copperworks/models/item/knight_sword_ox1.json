@@ -1,0 +1,7 @@
+{
+	"parent": "copperworks:item/knight_sword",
+	"textures": {
+		"0": "copperworks:item/knight_sword_model_ox1",
+		"particle": "copperworks:item/knight_sword_model_ox1"
+	}
+}

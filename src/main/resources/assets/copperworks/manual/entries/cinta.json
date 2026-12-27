@@ -1,0 +1,74 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:copper_conveyor",
+ "order": 22,
+ "items": [
+  "copper_conveyor",
+  "conveyor_legs"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_conveyor",
+    "conveyor_legs"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.cinta.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_conveyor",
+   "title": "manual.copperworks.entry.cinta.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "conveyor",
+   "title": "manual.copperworks.entry.cinta.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.cinta.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/conveyor",
+     "text": "manual.copperworks.entry.cinta.5"
+    },
+    {
+     "advancement": "copperworks:guide/arm",
+     "text": "manual.copperworks.entry.cinta.6"
+    },
+    {
+     "advancement": "copperworks:guide/splitter",
+     "text": "manual.copperworks.entry.cinta.7"
+    },
+    {
+     "advancement": "copperworks:guide/item_pipe",
+     "text": "manual.copperworks.entry.cinta.8"
+    },
+    {
+     "advancement": "copperworks:guide/elevator",
+     "text": "manual.copperworks.entry.cinta.9"
+    },
+    {
+     "advancement": "copperworks:guide/rail",
+     "text": "manual.copperworks.entry.cinta.10"
+    },
+    {
+     "advancement": "copperworks:guide/locomotive",
+     "text": "manual.copperworks.entry.cinta.11"
+    },
+    {
+     "advancement": "copperworks:guide/station",
+     "text": "manual.copperworks.entry.cinta.12"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "brazo",
+  "divisores"
+ ]
+}

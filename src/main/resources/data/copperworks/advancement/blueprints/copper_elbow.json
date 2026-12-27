@@ -1,0 +1,45 @@
+{
+  "parent": "copperworks:blueprints/copper_shaft",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_elbow"
+          }
+        ]
+      }
+    },
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:copper_elbow"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "has"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_elbow"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.copper_elbow.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.copper_elbow.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

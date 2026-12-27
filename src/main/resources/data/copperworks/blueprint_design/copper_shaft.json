@@ -1,0 +1,46 @@
+{
+  "result": "copperworks:copper_shaft",
+  "requires": "copperworks:copper_shaft",
+  "ink": 1,
+  "order": 0,
+  "materials": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4
+    }
+  ],
+  "points": [
+    [
+      20,
+      34
+    ],
+    [
+      50,
+      34
+    ],
+    [
+      50,
+      26
+    ],
+    [
+      110,
+      26
+    ],
+    [
+      110,
+      34
+    ],
+    [
+      140,
+      34
+    ],
+    [
+      140,
+      46
+    ],
+    [
+      20,
+      46
+    ]
+  ]
+}

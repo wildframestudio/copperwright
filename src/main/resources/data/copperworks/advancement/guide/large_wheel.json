@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/water_wheel",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:large_water_wheel"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.large_wheel.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.large_wheel.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

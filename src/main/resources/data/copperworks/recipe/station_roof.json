@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "W": "minecraft:spruce_planks"
+  },
+  "pattern": [
+    "PPP",
+    "WWW"
+  ],
+  "result": {
+    "id": "copperworks:station_roof",
+    "count": 6
+  }
+}

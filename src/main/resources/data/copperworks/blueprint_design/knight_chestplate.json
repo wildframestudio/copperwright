@@ -1,0 +1,66 @@
+{
+  "result": "copperworks:knight_chestplate",
+  "requires": "copperworks:knight_essence_4",
+  "ink": 3,
+  "order": 11,
+  "materials": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "copperworks:gold_plate",
+      "count": 2
+    }
+  ],
+  "points": [
+    [
+      20,
+      16
+    ],
+    [
+      46,
+      6
+    ],
+    [
+      58,
+      18
+    ],
+    [
+      82,
+      18
+    ],
+    [
+      94,
+      6
+    ],
+    [
+      120,
+      16
+    ],
+    [
+      114,
+      36
+    ],
+    [
+      100,
+      32
+    ],
+    [
+      98,
+      72
+    ],
+    [
+      42,
+      72
+    ],
+    [
+      40,
+      32
+    ],
+    [
+      26,
+      36
+    ]
+  ]
+}

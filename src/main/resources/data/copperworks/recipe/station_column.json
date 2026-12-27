@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "C": "minecraft:cut_copper"
+  },
+  "pattern": [
+    "P",
+    "C",
+    "P"
+  ],
+  "result": {
+    "id": "copperworks:station_column",
+    "count": 3
+  }
+}

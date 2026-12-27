@@ -1,0 +1,59 @@
+{
+  "parent": "copperworks:guide/essence",
+  "criteria": {
+    "has_knight_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_helmet"
+          }
+        ]
+      }
+    },
+    "has_knight_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_chestplate"
+          }
+        ]
+      }
+    },
+    "has_knight_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_leggings"
+          }
+        ]
+      }
+    },
+    "has_knight_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_boots"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_chestplate"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.knight_armor.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.knight_armor.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

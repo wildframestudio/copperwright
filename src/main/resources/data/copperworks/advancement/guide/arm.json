@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/conveyor",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_arm"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_arm"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.arm.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.arm.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

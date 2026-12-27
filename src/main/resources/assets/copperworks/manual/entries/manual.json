@@ -1,0 +1,25 @@
+{
+ "category": "herramientas",
+ "icon": "copperworks:copper_manual",
+ "order": 44,
+ "items": [
+  "copper_manual"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_manual"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.manual.1"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.manual.2"
+  }
+ ],
+ "related": []
+}

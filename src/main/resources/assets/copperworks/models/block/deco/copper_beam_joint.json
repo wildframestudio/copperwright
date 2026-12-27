@@ -1,0 +1,271 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "beam_face": "copperworks:block/deco/beam_face",
+    "beam_web": "copperworks:block/deco/beam_web",
+    "beam_edge": "copperworks:block/deco/beam_edge",
+    "particle": "copperworks:block/deco/beam_face"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        10,
+        0
+      ],
+      "to": [
+        13,
+        12,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            4,
+            13,
+            6
+          ],
+          "texture": "#beam_edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            4,
+            16,
+            6
+          ],
+          "texture": "#beam_edge"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            3,
+            6
+          ],
+          "texture": "#beam_edge"
+        },
+        "up": {
+          "uv": [
+            3,
+            0,
+            13,
+            3
+          ],
+          "texture": "#beam_face"
+        },
+        "down": {
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ],
+          "texture": "#beam_web"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
+        0
+      ],
+      "to": [
+        13,
+        6,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            10,
+            13,
+            12
+          ],
+          "texture": "#beam_edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            10,
+            16,
+            12
+          ],
+          "texture": "#beam_edge"
+        },
+        "west": {
+          "uv": [
+            0,
+            10,
+            3,
+            12
+          ],
+          "texture": "#beam_edge"
+        },
+        "up": {
+          "uv": [
+            3,
+            0,
+            13,
+            3
+          ],
+          "texture": "#beam_web"
+        },
+        "down": {
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ],
+          "texture": "#beam_face"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        6,
+        0
+      ],
+      "to": [
+        9,
+        10,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            6,
+            9,
+            10
+          ],
+          "texture": "#beam_edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            6,
+            16,
+            10
+          ],
+          "texture": "#beam_web"
+        },
+        "west": {
+          "uv": [
+            0,
+            6,
+            3,
+            10
+          ],
+          "texture": "#beam_web"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        1.5,
+        1
+      ],
+      "to": [
+        8.5,
+        4,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            12,
+            8.5,
+            14.5
+          ],
+          "texture": "#beam_edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            12,
+            15,
+            14.5
+          ],
+          "texture": "#beam_edge"
+        },
+        "west": {
+          "uv": [
+            1,
+            12,
+            3,
+            14.5
+          ],
+          "texture": "#beam_edge"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            13,
+            8.5,
+            15
+          ],
+          "texture": "#beam_edge"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        12,
+        1
+      ],
+      "to": [
+        8.5,
+        14.5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1.5,
+            8.5,
+            4
+          ],
+          "texture": "#beam_edge"
+        },
+        "east": {
+          "uv": [
+            13,
+            1.5,
+            15,
+            4
+          ],
+          "texture": "#beam_edge"
+        },
+        "west": {
+          "uv": [
+            1,
+            1.5,
+            3,
+            4
+          ],
+          "texture": "#beam_edge"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            3
+          ],
+          "texture": "#beam_edge"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

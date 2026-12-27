@@ -1,0 +1,124 @@
+{
+ "variants": {
+  "facing=north,occupied=false,part=single": {
+   "model": "copperworks:block/train/station_signal_high_red"
+  },
+  "facing=north,occupied=false,part=low": {
+   "model": "copperworks:block/train/station_signal_low"
+  },
+  "facing=north,occupied=false,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid"
+  },
+  "facing=north,occupied=false,part=high": {
+   "model": "copperworks:block/train/station_signal_high_red"
+  },
+  "facing=north,occupied=true,part=single": {
+   "model": "copperworks:block/train/station_signal_high_green"
+  },
+  "facing=north,occupied=true,part=low": {
+   "model": "copperworks:block/train/station_signal_low"
+  },
+  "facing=north,occupied=true,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid"
+  },
+  "facing=north,occupied=true,part=high": {
+   "model": "copperworks:block/train/station_signal_high_green"
+  },
+  "facing=east,occupied=false,part=single": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 90
+  },
+  "facing=east,occupied=false,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 90
+  },
+  "facing=east,occupied=false,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 90
+  },
+  "facing=east,occupied=false,part=high": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 90
+  },
+  "facing=east,occupied=true,part=single": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 90
+  },
+  "facing=east,occupied=true,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 90
+  },
+  "facing=east,occupied=true,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 90
+  },
+  "facing=east,occupied=true,part=high": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 90
+  },
+  "facing=south,occupied=false,part=single": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 180
+  },
+  "facing=south,occupied=false,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 180
+  },
+  "facing=south,occupied=false,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 180
+  },
+  "facing=south,occupied=false,part=high": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 180
+  },
+  "facing=south,occupied=true,part=single": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 180
+  },
+  "facing=south,occupied=true,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 180
+  },
+  "facing=south,occupied=true,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 180
+  },
+  "facing=south,occupied=true,part=high": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 180
+  },
+  "facing=west,occupied=false,part=single": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 270
+  },
+  "facing=west,occupied=false,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 270
+  },
+  "facing=west,occupied=false,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 270
+  },
+  "facing=west,occupied=false,part=high": {
+   "model": "copperworks:block/train/station_signal_high_red",
+   "y": 270
+  },
+  "facing=west,occupied=true,part=single": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 270
+  },
+  "facing=west,occupied=true,part=low": {
+   "model": "copperworks:block/train/station_signal_low",
+   "y": 270
+  },
+  "facing=west,occupied=true,part=mid": {
+   "model": "copperworks:block/train/station_signal_mid",
+   "y": 270
+  },
+  "facing=west,occupied=true,part=high": {
+   "model": "copperworks:block/train/station_signal_high_green",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/beacon",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.guardian.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.guardian.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

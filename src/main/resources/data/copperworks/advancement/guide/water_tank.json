@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/water_pipe",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:water_tank"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:water_tank"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.water_tank.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.water_tank.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

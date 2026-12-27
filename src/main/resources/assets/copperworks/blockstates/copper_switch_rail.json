@@ -1,0 +1,604 @@
+{
+  "variants": {
+    "facing=north,shape=north_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=north_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=north_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=north_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=east_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=east_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=east_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=east_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=ascending_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=ascending_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=ascending_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=ascending_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=ascending_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=ascending_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=ascending_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=ascending_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=ascending_north,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=ascending_north,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=ascending_north,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=ascending_north,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=ascending_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=ascending_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=ascending_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=ascending_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=south_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=south_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=south_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=south_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=south_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 270
+    },
+    "facing=north,shape=south_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 270
+    },
+    "facing=north,shape=south_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 270
+    },
+    "facing=north,shape=south_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 270
+    },
+    "facing=north,shape=north_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_north",
+      "y": 270
+    },
+    "facing=north,shape=north_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_north_ox1",
+      "y": 270
+    },
+    "facing=north,shape=north_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_north_ox2",
+      "y": 270
+    },
+    "facing=north,shape=north_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_north_ox3",
+      "y": 270
+    },
+    "facing=north,shape=north_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_south",
+      "y": 270
+    },
+    "facing=north,shape=north_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_south_ox1",
+      "y": 270
+    },
+    "facing=north,shape=north_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_south_ox2",
+      "y": 270
+    },
+    "facing=north,shape=north_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_south_ox3",
+      "y": 270
+    },
+    "facing=east,shape=north_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=north_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=north_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=north_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=east_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=east_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=east_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=east_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=ascending_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=ascending_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=ascending_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=ascending_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=ascending_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=ascending_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=ascending_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=ascending_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=ascending_north,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=ascending_north,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=ascending_north,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=ascending_north,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=ascending_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=ascending_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=ascending_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=ascending_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=south_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_south"
+    },
+    "facing=east,shape=south_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_south_ox1"
+    },
+    "facing=east,shape=south_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_south_ox2"
+    },
+    "facing=east,shape=south_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_south_ox3"
+    },
+    "facing=east,shape=south_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=south_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=south_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=south_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=north_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight"
+    },
+    "facing=east,shape=north_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1"
+    },
+    "facing=east,shape=north_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2"
+    },
+    "facing=east,shape=north_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3"
+    },
+    "facing=east,shape=north_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_north"
+    },
+    "facing=east,shape=north_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_north_ox1"
+    },
+    "facing=east,shape=north_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_north_ox2"
+    },
+    "facing=east,shape=north_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_north_ox3"
+    },
+    "facing=south,shape=north_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=north_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=north_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=north_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=east_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=east_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=east_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=east_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=ascending_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=ascending_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=ascending_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=ascending_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=ascending_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=ascending_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=ascending_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=ascending_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=ascending_north,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=ascending_north,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=ascending_north,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=ascending_north,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=ascending_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=ascending_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=ascending_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=ascending_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=south_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_north",
+      "y": 90
+    },
+    "facing=south,shape=south_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_north_ox1",
+      "y": 90
+    },
+    "facing=south,shape=south_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_north_ox2",
+      "y": 90
+    },
+    "facing=south,shape=south_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_north_ox3",
+      "y": 90
+    },
+    "facing=south,shape=south_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_south",
+      "y": 90
+    },
+    "facing=south,shape=south_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_south_ox1",
+      "y": 90
+    },
+    "facing=south,shape=south_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_south_ox2",
+      "y": 90
+    },
+    "facing=south,shape=south_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_south_ox3",
+      "y": 90
+    },
+    "facing=south,shape=north_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=north_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=north_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=north_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=south,shape=north_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 90
+    },
+    "facing=south,shape=north_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 90
+    },
+    "facing=south,shape=north_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 90
+    },
+    "facing=south,shape=north_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 90
+    },
+    "facing=west,shape=north_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=north_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=north_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=north_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=east_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=east_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=east_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=east_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=ascending_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=ascending_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=ascending_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=ascending_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=ascending_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=ascending_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=ascending_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=ascending_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=ascending_north,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=ascending_north,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=ascending_north,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=ascending_north,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=ascending_south,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=ascending_south,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=ascending_south,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=ascending_south,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=south_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=south_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=south_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=south_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    },
+    "facing=west,shape=south_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_north",
+      "y": 180
+    },
+    "facing=west,shape=south_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_north_ox1",
+      "y": 180
+    },
+    "facing=west,shape=south_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_north_ox2",
+      "y": 180
+    },
+    "facing=west,shape=south_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_north_ox3",
+      "y": 180
+    },
+    "facing=west,shape=north_west,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_south",
+      "y": 180
+    },
+    "facing=west,shape=north_west,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_south_ox1",
+      "y": 180
+    },
+    "facing=west,shape=north_west,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_south_ox2",
+      "y": 180
+    },
+    "facing=west,shape=north_west,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_south_ox3",
+      "y": 180
+    },
+    "facing=west,shape=north_east,oxidation=0": {
+      "model": "copperworks:block/train/rail_switch_straight",
+      "y": 180
+    },
+    "facing=west,shape=north_east,oxidation=1": {
+      "model": "copperworks:block/train/rail_switch_straight_ox1",
+      "y": 180
+    },
+    "facing=west,shape=north_east,oxidation=2": {
+      "model": "copperworks:block/train/rail_switch_straight_ox2",
+      "y": 180
+    },
+    "facing=west,shape=north_east,oxidation=3": {
+      "model": "copperworks:block/train/rail_switch_straight_ox3",
+      "y": 180
+    }
+  }
+}

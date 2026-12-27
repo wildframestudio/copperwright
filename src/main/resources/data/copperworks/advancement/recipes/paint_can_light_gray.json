@@ -1,0 +1,60 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "copperworks:paint_can_light_gray"
+   }
+  },
+  "has_0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:glass_bottle"
+     }
+    ]
+   }
+  },
+  "has_1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:light_gray_dye"
+     }
+    ]
+   }
+  },
+  "has_2": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:honeycomb"
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_0"
+  ],
+  [
+   "has_the_recipe",
+   "has_1"
+  ],
+  [
+   "has_the_recipe",
+   "has_2"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "copperworks:paint_can_light_gray"
+  ]
+ }
+}

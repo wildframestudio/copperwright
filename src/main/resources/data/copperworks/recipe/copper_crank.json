@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "T": "minecraft:stick",
+    "C": "minecraft:copper_ingot",
+    "S": "copperworks:copper_shaft"
+  },
+  "pattern": [
+    "TTC",
+    "  S"
+  ],
+  "result": {
+    "id": "copperworks:copper_crank"
+  }
+}

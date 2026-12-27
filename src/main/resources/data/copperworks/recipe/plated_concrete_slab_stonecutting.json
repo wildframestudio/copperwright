@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "copperworks:plated_concrete",
+  "result": {
+    "id": "copperworks:plated_concrete_slab",
+    "count": 2
+  }
+}

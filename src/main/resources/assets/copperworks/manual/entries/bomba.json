@@ -1,0 +1,59 @@
+{
+ "category": "agua",
+ "icon": "copperworks:water_pump",
+ "order": 30,
+ "items": [
+  "water_pump"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "water_pump"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.bomba.1"
+  },
+  {
+   "type": "data",
+   "item": "water_pump",
+   "title": "manual.copperworks.entry.bomba.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "water",
+   "title": "manual.copperworks.entry.bomba.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.bomba.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/pump",
+     "text": "manual.copperworks.entry.bomba.5"
+    },
+    {
+     "advancement": "copperworks:guide/water_pipe",
+     "text": "manual.copperworks.entry.bomba.6"
+    },
+    {
+     "advancement": "copperworks:guide/water_tank",
+     "text": "manual.copperworks.entry.bomba.7"
+    },
+    {
+     "advancement": "copperworks:guide/water_tap",
+     "text": "manual.copperworks.entry.bomba.8"
+    },
+    {
+     "advancement": "copperworks:guide/air_tank",
+     "text": "manual.copperworks.entry.bomba.9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "tuberias"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "category": "energia",
+ "icon": "copperworks:redstone_engine",
+ "order": 10,
+ "items": [
+  "redstone_engine"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "redstone_engine"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.motor_redstone.1"
+  },
+  {
+   "type": "data",
+   "item": "redstone_engine",
+   "title": "manual.copperworks.entry.motor_redstone.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "redstone_engine",
+   "title": "manual.copperworks.entry.motor_redstone.3"
+  }
+ ],
+ "related": [
+  "regulador"
+ ]
+}

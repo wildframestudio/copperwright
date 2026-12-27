@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:red_dye",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "copperworks:paint_can_red",
+    "count": 1
+  }
+}

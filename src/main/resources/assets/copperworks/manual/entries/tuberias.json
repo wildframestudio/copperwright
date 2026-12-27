@@ -1,0 +1,29 @@
+{
+ "category": "agua",
+ "icon": "copperworks:water_pipe",
+ "order": 31,
+ "items": [
+  "water_pipe",
+  "water_tank",
+  "water_tap"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "water_pipe",
+    "water_tank",
+    "water_tap"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.tuberias.1"
+  }
+ ],
+ "related": [
+  "bomba",
+  "vapor",
+  "compresor"
+ ]
+}

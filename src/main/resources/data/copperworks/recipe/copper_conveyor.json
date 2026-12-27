@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "#copperworks:belt_material",
+    "C": "copperworks:copper_plate",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "LLL",
+    "CIC"
+  ],
+  "result": {
+    "id": "copperworks:copper_conveyor",
+    "count": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "copperworks:copper_plate",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "copperworks:belt_filter",
+    "count": 1
+  }
+}

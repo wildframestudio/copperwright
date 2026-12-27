@@ -1,0 +1,61 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:copper_quarry",
+ "order": 17,
+ "items": [
+  "copper_quarry",
+  "quarry_marker",
+  "quarry_beam",
+  "upgrade_diamond_bit",
+  "upgrade_silk_touch",
+  "upgrade_crusher"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_quarry",
+    "quarry_marker",
+    "quarry_beam"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.cantera.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_quarry",
+   "title": "manual.copperworks.entry.cantera.2"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "upgrade_diamond_bit",
+    "upgrade_silk_touch",
+    "upgrade_crusher"
+   ],
+   "title": "manual.copperworks.entry.cantera.3"
+  },
+  {
+   "type": "assembly",
+   "scene": "quarry",
+   "title": "manual.copperworks.entry.cantera.4"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.cantera.5",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/quarry_upgrade",
+     "text": "manual.copperworks.entry.cantera.6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "tubos",
+  "emparejador"
+ ],
+ "unlock": "copperworks:guide/drill"
+}

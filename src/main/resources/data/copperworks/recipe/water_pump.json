@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "B": "minecraft:bucket",
+    "G": "copperworks:copper_gearbox"
+  },
+  "pattern": [
+    "PBP",
+    "PGP"
+  ],
+  "result": {
+    "id": "copperworks:water_pump",
+    "count": 1
+  }
+}

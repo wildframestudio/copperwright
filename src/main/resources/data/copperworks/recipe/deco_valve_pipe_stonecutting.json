@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "copperworks:copper_plate",
+  "result": {
+    "id": "copperworks:deco_valve_pipe",
+    "count": 2
+  }
+}

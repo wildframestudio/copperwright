@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "R": "minecraft:redstone",
+    "C": "minecraft:comparator"
+  },
+  "pattern": [
+    " R ",
+    "PCP",
+    " P "
+  ],
+  "result": {
+    "id": "copperworks:regulator_remote",
+    "count": 1
+  }
+}

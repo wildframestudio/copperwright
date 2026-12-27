@@ -1,0 +1,50 @@
+{
+ "category": "inicio",
+ "icon": "copperworks:copper_shaft",
+ "order": 1,
+ "items": [],
+ "pages": [
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.primeros_pasos.1"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.primeros_pasos.2",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/shaft",
+     "text": "manual.copperworks.entry.primeros_pasos.3"
+    },
+    {
+     "advancement": "copperworks:guide/crank",
+     "text": "manual.copperworks.entry.primeros_pasos.4"
+    },
+    {
+     "advancement": "copperworks:guide/water_wheel",
+     "text": "manual.copperworks.entry.primeros_pasos.5"
+    },
+    {
+     "advancement": "copperworks:guide/press",
+     "text": "manual.copperworks.entry.primeros_pasos.6"
+    },
+    {
+     "advancement": "copperworks:guide/plates",
+     "text": "manual.copperworks.entry.primeros_pasos.7"
+    },
+    {
+     "advancement": "copperworks:guide/goggles",
+     "text": "manual.copperworks.entry.primeros_pasos.8"
+    },
+    {
+     "advancement": "copperworks:guide/wrench",
+     "text": "manual.copperworks.entry.primeros_pasos.9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "giro",
+  "eje"
+ ]
+}

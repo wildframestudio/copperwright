@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/root",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.wax.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.wax.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

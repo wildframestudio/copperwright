@@ -1,0 +1,74 @@
+{
+  "result": "copperworks:knight_boots",
+  "requires": "copperworks:knight_essence",
+  "ink": 3,
+  "order": 13,
+  "materials": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 4
+    },
+    {
+      "item": "copperworks:gold_plate",
+      "count": 2
+    }
+  ],
+  "points": [
+    [
+      30,
+      14
+    ],
+    [
+      54,
+      14
+    ],
+    [
+      54,
+      70
+    ],
+    [
+      22,
+      70
+    ],
+    [
+      22,
+      56
+    ],
+    [
+      32,
+      48
+    ],
+    [
+      30,
+      14
+    ],
+    [
+      86,
+      14
+    ],
+    [
+      110,
+      14
+    ],
+    [
+      108,
+      48
+    ],
+    [
+      118,
+      56
+    ],
+    [
+      118,
+      70
+    ],
+    [
+      86,
+      70
+    ],
+    [
+      86,
+      14
+    ]
+  ]
+}

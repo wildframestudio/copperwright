@@ -1,0 +1,72 @@
+{
+ "category": "energia",
+ "icon": "copperworks:copper_shaft",
+ "order": 3,
+ "items": [
+  "copper_shaft"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_shaft"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.eje.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "shaft",
+   "title": "manual.copperworks.entry.eje.2"
+  },
+  {
+   "type": "uses",
+   "item": "copper_shaft",
+   "title": "manual.copperworks.entry.eje.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.eje.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/gearbox",
+     "text": "manual.copperworks.entry.eje.5"
+    },
+    {
+     "advancement": "copperworks:guide/elbow",
+     "text": "manual.copperworks.entry.eje.6"
+    },
+    {
+     "advancement": "copperworks:guide/large_wheel",
+     "text": "manual.copperworks.entry.eje.7"
+    },
+    {
+     "advancement": "copperworks:guide/windmill",
+     "text": "manual.copperworks.entry.eje.8"
+    },
+    {
+     "advancement": "copperworks:guide/steam_engine",
+     "text": "manual.copperworks.entry.eje.9"
+    },
+    {
+     "advancement": "copperworks:guide/air_turbine",
+     "text": "manual.copperworks.entry.eje.10"
+    },
+    {
+     "advancement": "copperworks:guide/redstone_engine",
+     "text": "manual.copperworks.entry.eje.11"
+    },
+    {
+     "advancement": "copperworks:guide/flywheel",
+     "text": "manual.copperworks.entry.eje.12"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "codo",
+  "manivela"
+ ]
+}

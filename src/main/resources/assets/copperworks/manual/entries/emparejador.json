@@ -1,0 +1,29 @@
+{
+ "category": "herramientas",
+ "icon": "copperworks:copper_linker",
+ "order": 43,
+ "items": [
+  "copper_linker"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_linker"
+   ]
+  },
+  {
+   "type": "spotlight",
+   "item": "copper_linker"
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.emparejador.1"
+  }
+ ],
+ "related": [
+  "cantera",
+  "baliza",
+  "brazo"
+ ]
+}

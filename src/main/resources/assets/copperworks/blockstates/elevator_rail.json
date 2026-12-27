@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "copperworks:block/elevator_rail"
+  },
+  "facing=east": {
+   "model": "copperworks:block/elevator_rail",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "copperworks:block/elevator_rail",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "copperworks:block/elevator_rail",
+   "y": 270
+  }
+ }
+}

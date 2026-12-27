@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "copperworks:item/train_station"
+  },
+  "parent": "minecraft:item/generated"
+}

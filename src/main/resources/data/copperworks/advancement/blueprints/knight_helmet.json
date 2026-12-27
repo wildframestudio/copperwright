@@ -1,0 +1,28 @@
+{
+  "parent": "copperworks:blueprints/jetpack",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_essence_2"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_helmet"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.knight_helmet.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.knight_helmet.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

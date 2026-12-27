@@ -1,0 +1,29 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:item_pipe",
+ "order": 25,
+ "items": [
+  "item_pipe"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "item_pipe"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.tubos.1"
+  },
+  {
+   "type": "assembly",
+   "scene": "item_pipe",
+   "title": "manual.copperworks.entry.tubos.2"
+  }
+ ],
+ "related": [
+  "cantera",
+  "cinta"
+ ]
+}

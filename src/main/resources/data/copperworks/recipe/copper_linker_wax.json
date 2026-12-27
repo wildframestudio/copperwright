@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "copperworks:copper_linker",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:copper_linker",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

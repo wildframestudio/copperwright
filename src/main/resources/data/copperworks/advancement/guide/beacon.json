@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/charger",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:robot_beacon"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:robot_beacon"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.beacon.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.beacon.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

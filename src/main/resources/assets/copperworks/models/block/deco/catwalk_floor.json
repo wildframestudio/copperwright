@@ -1,0 +1,79 @@
+{
+  "credit": "Copperwright",
+  "textures": {
+    "metal_grate": "copperworks:block/deco/metal_grate",
+    "catwalk_edge": "copperworks:block/deco/catwalk_edge",
+    "particle": "copperworks:block/deco/metal_grate"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#catwalk_edge"
+        },
+        "south": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#catwalk_edge"
+        },
+        "east": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#catwalk_edge"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#catwalk_edge"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#metal_grate"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#metal_grate"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

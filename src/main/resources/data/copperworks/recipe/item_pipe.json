@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "copperworks:copper_plate",
+    "G": "minecraft:glass"
+  },
+  "pattern": [
+    "PGP"
+  ],
+  "result": {
+    "id": "copperworks:item_pipe",
+    "count": 6
+  }
+}

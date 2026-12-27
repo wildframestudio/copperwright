@@ -1,0 +1,1058 @@
+{
+ "format": "copperworks-keyframes-1",
+ "units": "time in seconds; position in model pixels; rotation in degrees; values exactly as in the Blockbench panel (project jugador). Bones: root, body, head, right_arm, left_arm, right_leg, left_leg, and sword (child of right_arm, pivot at the fist). fp_* animations are for first person and only use right_arm, left_arm and sword.",
+ "animations": {
+  "carga": {
+   "length": 1,
+   "loop": false,
+   "hold_last_frame": true,
+   "bones": {
+    "right_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        42,
+        8,
+        4
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        120,
+        20.785,
+        10.8
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        180,
+        2,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        176,
+        3.674,
+        21.547
+       ]
+      }
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        18,
+        0,
+        -8
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        120,
+        -20.785,
+        -10.8
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        180,
+        6,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        176,
+        0.326,
+        -21.547
+       ]
+      }
+     ]
+    },
+    "sword": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -82,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        -82,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        -82,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "body": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -4,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -6,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        6,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        6,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "right_leg": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -10,
+        0,
+        3
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -12,
+        0,
+        5
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        -12,
+        0,
+        5
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        -12,
+        0,
+        5
+       ]
+      }
+     ],
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0.029,
+        0.837
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        0.066,
+        1.254
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      }
+     ]
+    },
+    "left_leg": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        12,
+        0,
+        -3
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        14,
+        0,
+        -5
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        14,
+        0,
+        -5
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        14,
+        0,
+        -5
+       ]
+      }
+     ],
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0.029,
+        0.837
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        0.066,
+        1.254
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      }
+     ]
+    },
+    "head": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -4,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        -18,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        -18,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "root": {
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        -1.5,
+        0
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        0,
+        -0.5,
+        0
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "descarga": {
+   "length": 0.6,
+   "loop": false,
+   "hold_last_frame": false,
+   "bones": {
+    "right_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        176,
+        3.674,
+        21.547
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        190,
+        2,
+        21.272
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        42,
+        16.059,
+        -16.052
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        36,
+        14.107,
+        -17.475
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        42,
+        8,
+        4
+       ]
+      }
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        176,
+        0.326,
+        -21.547
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        190,
+        2,
+        -21.272
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        42,
+        -16.059,
+        16.052
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        36,
+        -14.107,
+        17.475
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        18,
+        0,
+        -8
+       ]
+      }
+     ]
+    },
+    "sword": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -82,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        -82,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        -76,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -74,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "body": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        6,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        10,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        -24,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -24,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        -4,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "head": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -18,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        -18,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        14,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        14,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "right_leg": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -12,
+        0,
+        5
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        -12,
+        0,
+        5
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        -22,
+        0,
+        4
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -22,
+        0,
+        4
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        -10,
+        0,
+        3
+       ]
+      }
+     ],
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        0,
+        0.182,
+        -2.084
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        0,
+        1.037,
+        4.881
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        1.037,
+        4.881
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0.029,
+        0.837
+       ]
+      }
+     ]
+    },
+    "left_leg": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        14,
+        0,
+        -5
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        14,
+        0,
+        -5
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        26,
+        0,
+        -4
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        26,
+        0,
+        -4
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        12,
+        0,
+        -3
+       ]
+      }
+     ],
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0.066,
+        -1.254
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        0,
+        0.182,
+        -2.084
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        0,
+        1.037,
+        4.881
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        1.037,
+        4.881
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0.029,
+        0.837
+       ]
+      }
+     ]
+    },
+    "root": {
+     "position": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        -0.5,
+        0
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        0,
+        -2.5,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        0,
+        -2.5,
+        0
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "fp_carga": {
+   "length": 1,
+   "loop": false,
+   "hold_last_frame": true,
+   "bones": {
+    "right_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        77.5,
+        -2,
+        9
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        77.5,
+        -1.5,
+        32
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        78,
+        -6.5,
+        50.5
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        77.5,
+        -7,
+        51
+       ]
+      }
+     ]
+    },
+    "sword": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -42.5,
+        -23.5,
+        32
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -39.5,
+        -29,
+        36
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        -31.5,
+        -33.5,
+        35
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        -31.5,
+        -34,
+        34
+       ]
+      }
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        75.5,
+        -58.5,
+        19
+       ]
+      },
+      {
+       "time": 0.75,
+       "value": [
+        74,
+        -59.5,
+        25.5
+       ]
+      },
+      {
+       "time": 1,
+       "value": [
+        72.5,
+        -59,
+        27
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "fp_descarga": {
+   "length": 0.6,
+   "loop": false,
+   "hold_last_frame": false,
+   "bones": {
+    "right_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        77.5,
+        -7,
+        51
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        77.5,
+        -9,
+        56
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        76.5,
+        26,
+        -21
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        73,
+        24.5,
+        -17
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        77.5,
+        -2,
+        9
+       ]
+      }
+     ]
+    },
+    "sword": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        -31.5,
+        -34,
+        34
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        -22.5,
+        -41.5,
+        20
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        -70,
+        -3.5,
+        18
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        -77,
+        -1,
+        18
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        -42.5,
+        -23.5,
+        32
+       ]
+      }
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      {
+       "time": 0,
+       "value": [
+        72.5,
+        -59,
+        27
+       ]
+      },
+      {
+       "time": 0.08,
+       "value": [
+        73.5,
+        -60,
+        28
+       ]
+      },
+      {
+       "time": 0.2,
+       "value": [
+        71.5,
+        -44,
+        31
+       ]
+      },
+      {
+       "time": 0.35,
+       "value": [
+        75,
+        -45.5,
+        19
+       ]
+      },
+      {
+       "time": 0.6,
+       "value": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "timings": {
+  "descarga": {
+   "impact": 0.2
+  },
+  "fp_descarga": {
+   "impact": 0.2
+  }
+ }
+}

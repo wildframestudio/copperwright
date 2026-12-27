@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "copperworks:knight_leggings",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:knight_leggings",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

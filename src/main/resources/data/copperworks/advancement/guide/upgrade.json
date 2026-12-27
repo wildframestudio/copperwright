@@ -1,0 +1,67 @@
+{
+  "parent": "copperworks:guide/charger",
+  "criteria": {
+    "has_upgrade_range": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_range"
+          }
+        ]
+      }
+    },
+    "has_upgrade_speed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_speed"
+          }
+        ]
+      }
+    },
+    "has_upgrade_battery": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_battery"
+          }
+        ]
+      }
+    },
+    "has_upgrade_autonomy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:upgrade_autonomy"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_upgrade_range",
+      "has_upgrade_speed",
+      "has_upgrade_battery",
+      "has_upgrade_autonomy"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:upgrade_speed"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.upgrade.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.upgrade.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

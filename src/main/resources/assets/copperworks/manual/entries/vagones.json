@@ -1,0 +1,53 @@
+{
+ "category": "logistica",
+ "icon": "copperworks:cargo_wagon",
+ "order": 28,
+ "items": [
+  "cargo_wagon",
+  "passenger_wagon",
+  "tank_wagon",
+  "route_sheet"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "cargo_wagon",
+    "passenger_wagon",
+    "tank_wagon"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.vagones.1"
+  },
+  {
+   "type": "crafting",
+   "recipes": [
+    "route_sheet"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.vagones.2"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.vagones.3",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/wagons",
+     "text": "manual.copperworks.entry.vagones.4"
+    },
+    {
+     "advancement": "copperworks:guide/route",
+     "text": "manual.copperworks.entry.vagones.5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "trenes",
+  "estacion"
+ ]
+}

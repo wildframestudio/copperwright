@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/drill",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_quarry"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_quarry"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.quarry.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.quarry.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

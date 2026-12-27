@@ -1,0 +1,82 @@
+{
+  "result": "copperworks:copper_gearbox",
+  "requires": "copperworks:copper_gearbox",
+  "ink": 1,
+  "order": 2,
+  "materials": [
+    {
+      "item": "#minecraft:planks",
+      "count": 4
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4
+    }
+  ],
+  "points": [
+    [
+      73,
+      5
+    ],
+    [
+      87,
+      5
+    ],
+    [
+      95,
+      18
+    ],
+    [
+      102,
+      26
+    ],
+    [
+      115,
+      33
+    ],
+    [
+      115,
+      47
+    ],
+    [
+      102,
+      55
+    ],
+    [
+      94,
+      62
+    ],
+    [
+      87,
+      75
+    ],
+    [
+      73,
+      75
+    ],
+    [
+      65,
+      62
+    ],
+    [
+      58,
+      54
+    ],
+    [
+      45,
+      47
+    ],
+    [
+      45,
+      33
+    ],
+    [
+      58,
+      25
+    ],
+    [
+      66,
+      18
+    ]
+  ]
+}

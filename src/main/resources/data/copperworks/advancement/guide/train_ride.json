@@ -1,0 +1,22 @@
+{
+  "parent": "copperworks:guide/locomotive",
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:saddle"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.train_ride.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.train_ride.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

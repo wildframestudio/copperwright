@@ -1,0 +1,41 @@
+{
+ "category": "maquinas",
+ "icon": "copperworks:crusher",
+ "order": 15,
+ "items": [
+  "crusher",
+  "crushed_copper",
+  "crushed_iron",
+  "crushed_gold"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "crusher"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.triturador.1"
+  },
+  {
+   "type": "machine",
+   "machine": "crusher",
+   "title": "manual.copperworks.entry.triturador.2"
+  },
+  {
+   "type": "data",
+   "item": "crusher",
+   "title": "manual.copperworks.entry.triturador.3"
+  },
+  {
+   "type": "assembly",
+   "scene": "crusher",
+   "title": "manual.copperworks.entry.triturador.4"
+  }
+ ],
+ "related": [
+  "prensa"
+ ]
+}

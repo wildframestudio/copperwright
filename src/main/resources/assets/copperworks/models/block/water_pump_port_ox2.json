@@ -1,0 +1,80 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "port": "copperworks:block/water_port_ox2",
+  "particle": "copperworks:block/water_port_ox2"
+ },
+ "elements": [
+  {
+   "name": "water_port_up",
+   "from": [
+    4,
+    13.5,
+    4
+   ],
+   "to": [
+    12,
+    16.5,
+    12
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      8,
+      8
+     ],
+     "texture": "#port"
+    },
+    "east": {
+     "uv": [
+      8,
+      8,
+      11,
+      16
+     ],
+     "texture": "#port",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      8,
+      8,
+      11,
+      16
+     ],
+     "texture": "#port",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      8,
+      8,
+      16,
+      11
+     ],
+     "texture": "#port"
+    },
+    "south": {
+     "uv": [
+      8,
+      8,
+      16,
+      11
+     ],
+     "texture": "#port"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      8,
+      8
+     ],
+     "texture": "#port"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/robots",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:armor_station"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:armor_station"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.armor_station.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.armor_station.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

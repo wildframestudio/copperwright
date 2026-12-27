@@ -1,0 +1,28 @@
+{
+  "parent": "copperworks:blueprints/jetpack",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:knight_essence_4"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:knight_chestplate"
+    },
+    "title": {
+      "translate": "advancements.copperworks.blueprints.knight_chestplate.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.blueprints.knight_chestplate.description"
+    },
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

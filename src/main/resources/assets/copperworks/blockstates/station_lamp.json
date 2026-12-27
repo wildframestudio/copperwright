@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "lit=true,part=single": {
+   "model": "copperworks:block/train/station_lamp_high"
+  },
+  "lit=true,part=low": {
+   "model": "copperworks:block/train/station_lamp_low"
+  },
+  "lit=true,part=mid": {
+   "model": "copperworks:block/train/station_lamp_mid"
+  },
+  "lit=true,part=high": {
+   "model": "copperworks:block/train/station_lamp_high"
+  },
+  "lit=false,part=single": {
+   "model": "copperworks:block/train/station_lamp_high_off"
+  },
+  "lit=false,part=low": {
+   "model": "copperworks:block/train/station_lamp_low"
+  },
+  "lit=false,part=mid": {
+   "model": "copperworks:block/train/station_lamp_mid"
+  },
+  "lit=false,part=high": {
+   "model": "copperworks:block/train/station_lamp_high_off"
+  }
+ }
+}

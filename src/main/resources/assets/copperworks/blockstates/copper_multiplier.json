@@ -1,0 +1,188 @@
+{
+ "variants": {
+  "facing=north,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier"
+  },
+  "facing=south,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 180
+  },
+  "facing=east,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 90
+  },
+  "facing=west,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 270
+  },
+  "facing=up,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier",
+   "x": 270
+  },
+  "facing=down,oxidation=0,waxed=true": {
+   "model": "copperworks:block/copper_multiplier",
+   "x": 90
+  },
+  "facing=north,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier"
+  },
+  "facing=south,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 180
+  },
+  "facing=east,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 90
+  },
+  "facing=west,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier",
+   "y": 270
+  },
+  "facing=up,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier",
+   "x": 270
+  },
+  "facing=down,oxidation=0,waxed=false": {
+   "model": "copperworks:block/copper_multiplier",
+   "x": 90
+  },
+  "facing=north,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1"
+  },
+  "facing=south,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 180
+  },
+  "facing=east,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 90
+  },
+  "facing=west,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 270
+  },
+  "facing=up,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "x": 270
+  },
+  "facing=down,oxidation=1,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "x": 90
+  },
+  "facing=north,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1"
+  },
+  "facing=south,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 180
+  },
+  "facing=east,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 90
+  },
+  "facing=west,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "y": 270
+  },
+  "facing=up,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "x": 270
+  },
+  "facing=down,oxidation=1,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox1",
+   "x": 90
+  },
+  "facing=north,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2"
+  },
+  "facing=south,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 180
+  },
+  "facing=east,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 90
+  },
+  "facing=west,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 270
+  },
+  "facing=up,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "x": 270
+  },
+  "facing=down,oxidation=2,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "x": 90
+  },
+  "facing=north,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2"
+  },
+  "facing=south,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 180
+  },
+  "facing=east,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 90
+  },
+  "facing=west,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "y": 270
+  },
+  "facing=up,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "x": 270
+  },
+  "facing=down,oxidation=2,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox2",
+   "x": 90
+  },
+  "facing=north,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3"
+  },
+  "facing=south,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 180
+  },
+  "facing=east,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 90
+  },
+  "facing=west,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 270
+  },
+  "facing=up,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "x": 270
+  },
+  "facing=down,oxidation=3,waxed=true": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "x": 90
+  },
+  "facing=north,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3"
+  },
+  "facing=south,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 180
+  },
+  "facing=east,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 90
+  },
+  "facing=west,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "y": 270
+  },
+  "facing=up,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "x": 270
+  },
+  "facing=down,oxidation=3,waxed=false": {
+   "model": "copperworks:block/copper_multiplier_ox3",
+   "x": 90
+  }
+ }
+}

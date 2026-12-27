@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "copperworks:block/deco/plated_concrete",
+    "top": "copperworks:block/deco/plated_concrete",
+    "side": "copperworks:block/deco/plated_concrete"
+  }
+}

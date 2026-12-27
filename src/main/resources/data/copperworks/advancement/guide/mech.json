@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/armor_station",
+  "criteria": {
+    "has_mech_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:mech_chestplate"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:mech_chestplate"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.mech.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.mech.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

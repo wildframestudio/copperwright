@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/crusher",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:compressor"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:compressor"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.compressor.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.compressor.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "copperworks:copper_plate",
+      "count": 6
+    }
+  ],
+  "result": {
+    "item": "copperworks:water_pipe",
+    "count": 12
+  },
+  "time": 80
+}

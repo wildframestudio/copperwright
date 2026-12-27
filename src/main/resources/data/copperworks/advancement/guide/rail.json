@@ -1,0 +1,30 @@
+{
+  "parent": "copperworks:guide/adventure",
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "copperworks:copper_rail"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:copper_rail"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.rail.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.rail.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

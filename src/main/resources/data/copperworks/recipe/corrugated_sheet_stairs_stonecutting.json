@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "copperworks:corrugated_sheet",
+  "result": {
+    "id": "copperworks:corrugated_sheet_stairs",
+    "count": 1
+  }
+}

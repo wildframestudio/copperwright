@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/splitter",
+  "criteria": {
+    "has_belt_filter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:belt_filter"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:smart_splitter"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.smart_splitter.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.smart_splitter.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

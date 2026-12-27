@@ -1,0 +1,29 @@
+{
+  "parent": "copperworks:guide/gearbox",
+  "criteria": {
+    "has_flywheel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:flywheel"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "copperworks:flywheel"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.flywheel.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.flywheel.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

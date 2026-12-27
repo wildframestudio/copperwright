@@ -1,0 +1,56 @@
+{
+  "parent": "copperworks:guide/locomotive",
+  "criteria": {
+    "has_cargo_wagon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:cargo_wagon"
+          }
+        ]
+      }
+    },
+    "has_passenger_wagon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:passenger_wagon"
+          }
+        ]
+      }
+    },
+    "has_tank_wagon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "copperworks:tank_wagon"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_cargo_wagon",
+      "has_passenger_wagon",
+      "has_tank_wagon"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "copperworks:cargo_wagon"
+    },
+    "title": {
+      "translate": "advancements.copperworks.guide.wagons.title"
+    },
+    "description": {
+      "translate": "advancements.copperworks.guide.wagons.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true
+  }
+}

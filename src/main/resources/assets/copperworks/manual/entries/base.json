@@ -1,0 +1,68 @@
+{
+ "category": "robots",
+ "icon": "copperworks:copper_charger",
+ "order": 34,
+ "items": [
+  "copper_charger"
+ ],
+ "pages": [
+  {
+   "type": "crafting",
+   "recipes": [
+    "copper_charger"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "manual.copperworks.entry.base.1"
+  },
+  {
+   "type": "data",
+   "item": "copper_charger",
+   "title": "manual.copperworks.entry.base.2"
+  },
+  {
+   "type": "assembly",
+   "scene": "robots",
+   "title": "manual.copperworks.entry.base.3"
+  },
+  {
+   "type": "quest",
+   "title": "manual.copperworks.entry.base.4",
+   "tasks": [
+    {
+     "advancement": "copperworks:guide/charger",
+     "text": "manual.copperworks.entry.base.5"
+    },
+    {
+     "advancement": "copperworks:guide/beacon",
+     "text": "manual.copperworks.entry.base.6"
+    },
+    {
+     "advancement": "copperworks:guide/upgrade",
+     "text": "manual.copperworks.entry.base.7"
+    },
+    {
+     "advancement": "copperworks:guide/harvester",
+     "text": "manual.copperworks.entry.base.8"
+    },
+    {
+     "advancement": "copperworks:guide/cleaner",
+     "text": "manual.copperworks.entry.base.9"
+    },
+    {
+     "advancement": "copperworks:guide/guardian",
+     "text": "manual.copperworks.entry.base.10"
+    },
+    {
+     "advancement": "copperworks:guide/mechanic",
+     "text": "manual.copperworks.entry.base.11"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "baliza",
+  "mejoras"
+ ]
+}

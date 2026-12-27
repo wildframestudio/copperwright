@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.copperworks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "InventoryMixin",
+    "LecternBlockEntityMixin",
+    "LevelChunkMixin",
+    "PlayerMixin",
+    "ServerPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

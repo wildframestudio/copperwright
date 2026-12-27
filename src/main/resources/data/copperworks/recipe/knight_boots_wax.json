@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "copperworks:knight_boots",
+  "material": "minecraft:honeycomb",
+  "result": {
+    "id": "copperworks:knight_boots",
+    "components": {
+      "copperworks:waxed": true
+    }
+  }
+}

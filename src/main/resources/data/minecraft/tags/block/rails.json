@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "copperworks:copper_rail",
+    "copperworks:copper_brake_rail",
+    "copperworks:copper_detector_rail",
+    "copperworks:copper_switch_rail"
+  ]
+}

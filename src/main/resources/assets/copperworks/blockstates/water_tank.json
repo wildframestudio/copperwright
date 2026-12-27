@@ -1,0 +1,572 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "oxidation": "0"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "up": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_top"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_bottom"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "up": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_top_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_bottom_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "up": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_top_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_bottom_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "up": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_top_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_bottom_ox3"
+   }
+  },
+  {
+   "when": {
+    "level": "1",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_1_00"
+   }
+  },
+  {
+   "when": {
+    "level": "1",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_1_01"
+   }
+  },
+  {
+   "when": {
+    "level": "1",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_1_10"
+   }
+  },
+  {
+   "when": {
+    "level": "1",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_1_11"
+   }
+  },
+  {
+   "when": {
+    "level": "2",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_2_00"
+   }
+  },
+  {
+   "when": {
+    "level": "2",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_2_01"
+   }
+  },
+  {
+   "when": {
+    "level": "2",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_2_10"
+   }
+  },
+  {
+   "when": {
+    "level": "2",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_2_11"
+   }
+  },
+  {
+   "when": {
+    "level": "3",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_3_00"
+   }
+  },
+  {
+   "when": {
+    "level": "3",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_3_01"
+   }
+  },
+  {
+   "when": {
+    "level": "3",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_3_10"
+   }
+  },
+  {
+   "when": {
+    "level": "3",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_3_11"
+   }
+  },
+  {
+   "when": {
+    "level": "4",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_4_00"
+   }
+  },
+  {
+   "when": {
+    "level": "4",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_4_01"
+   }
+  },
+  {
+   "when": {
+    "level": "4",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_4_10"
+   }
+  },
+  {
+   "when": {
+    "level": "4",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_4_11"
+   }
+  },
+  {
+   "when": {
+    "level": "5",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_5_00"
+   }
+  },
+  {
+   "when": {
+    "level": "5",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_5_01"
+   }
+  },
+  {
+   "when": {
+    "level": "5",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_5_10"
+   }
+  },
+  {
+   "when": {
+    "level": "5",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_5_11"
+   }
+  },
+  {
+   "when": {
+    "level": "6",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_6_00"
+   }
+  },
+  {
+   "when": {
+    "level": "6",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_6_01"
+   }
+  },
+  {
+   "when": {
+    "level": "6",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_6_10"
+   }
+  },
+  {
+   "when": {
+    "level": "6",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_6_11"
+   }
+  },
+  {
+   "when": {
+    "level": "7",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_7_00"
+   }
+  },
+  {
+   "when": {
+    "level": "7",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_7_01"
+   }
+  },
+  {
+   "when": {
+    "level": "7",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_7_10"
+   }
+  },
+  {
+   "when": {
+    "level": "7",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_7_11"
+   }
+  },
+  {
+   "when": {
+    "level": "8",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_8_00"
+   }
+  },
+  {
+   "when": {
+    "level": "8",
+    "up": "false",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_8_01"
+   }
+  },
+  {
+   "when": {
+    "level": "8",
+    "up": "true",
+    "down": "false"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_8_10"
+   }
+  },
+  {
+   "when": {
+    "level": "8",
+    "up": "true",
+    "down": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_8_11"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_north"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_south"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_east"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "0",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_west"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_north_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_south_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_east_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "1",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_west_ox1"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_north_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_south_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_east_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "2",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_west_ox2"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "port_north": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_north_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "port_south": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_south_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "port_east": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_east_ox3"
+   }
+  },
+  {
+   "when": {
+    "oxidation": "3",
+    "port_west": "true"
+   },
+   "apply": {
+    "model": "copperworks:block/water_tank_water_port_west_ox3"
+   }
+  }
+ ]
+}

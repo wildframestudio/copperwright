@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "copperworks:knight_ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 36,
+    "separation": 16,
+    "salt": 772193
+  }
+}
