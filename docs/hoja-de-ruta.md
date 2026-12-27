@@ -5,7 +5,7 @@ Estado a 27 de diciembre de 2026, versión 1.0.0 (commit `4f06413`). El mod se l
 ## Hecho
 
 ### Fase 1: base del proyecto
-- Proyecto Fabric para Minecraft 26.1.2 con Java 25, en el repositorio `migueljl4/copper-works`.
+- Proyecto Fabric para Minecraft 26.1.2 con Java 25, en el repositorio `wildframestudio/copperwright`.
 - Logo como icono del mod y banner en el README.
 
 ### Fase 2: red de giro
